@@ -911,5 +911,30 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-11-28T15:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "75f9c2f8bbaa5b366143548930b8e0db",
+  "topic": "Japan's Road That Plays a Song at the Speed Limit",
+  "angle": "Two cars cross the same grooved road. Only the one at the speed limit plays a clear tune.",
+  "brief": "Open on the line 'Only one of these cars plays the song.' Two cartoon cars drive side by side over grooved asphalt. One stays at the limit and a clean melody plays, while the speeding car turns it into fast, garbled notes. Show in simple animation that the gaps between the grooves set each note and the car's speed sets the tempo, so the tune only works at the intended speed. Close on why Japan built these roads: to keep drivers alert and at the limit, with no fines involved.",
+  "reason": "It is the only idea with a true side-by-side visible-and-audible result, matching this channel's best format, and it rides the Japan hidden-design pattern behind the 66K and 25K Shorts on this subject.",
+  "evidence": [
+   {
+    "title": "Groovy Roads Turn Functional Rumble Strips into Musical Highways (99% Invisible)",
+    "url": "https://99percentinvisible.org/article/groovy-roads-musical-highways-can-fun-functional/"
+   },
+   {
+    "title": "Songs of the Road (Porsche Christophorus)",
+    "url": "https://christophorus.porsche.com/en/2018/386/porsche-melody-roads-japan-speed-limit-christophorus-386-15159.html"
+   },
+   {
+    "title": "The melody roads (Japan Experience)",
+    "url": "https://www.japan-experience.com/plan-your-trip/to-know/travelling-in-japan-a-comprehensive-guide/the-melody-roads"
+   }
+  ],
+  "createdAt": 1795879528.6404078,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-11-28T18:00+02:00#t5v2oo5"
  }
 ]
