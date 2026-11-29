@@ -973,5 +973,26 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-11-29T15:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "dbb9cd021e5408b6fd63a1e4c2d68518",
+  "topic": "Ribbed Soup Can vs Smooth Can: One Gets Crushed",
+  "angle": "The smooth can crumples. The ribbed one holds.",
+  "brief": "Open on two identical cans side by side under the same stack of heavy books. The smooth one buckles in the first 3 seconds, and the opening line is 'The ridged can survives the crush.' Explain that soup and bean cans aren't pressurised inside, so the ribs (called beads) stiffen the thin steel wall. They also help the can survive heat sterilisation, stacking and shipping. Finish with a fizzy-drink can, which is smooth because the gas pushes out and stiffens it. Aim for about 31 seconds.",
+  "reason": "It is the channel's proven format: two identical household objects side by side, one fails dramatically within 3 seconds. That format gave the top film 824.1/day, and the 'hidden purpose of everyday things' Short reached 17K views in this niche.",
+  "evidence": [
+   {
+    "title": "The Manufacturing Reason Canned Foods Are Ribbed (Tasting Table)",
+    "url": "https://www.tastingtable.com/1354743/manufacturing-reason-canned-foods-ribbed"
+   },
+   {
+    "title": "Why Canned Goods Are Ribbed (Food Republic)",
+    "url": "https://www.foodrepublic.com/1516548/why-canned-goods-ribbed/"
+   }
+  ],
+  "createdAt": 1795967121.9608128,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-11-29T18:00+02:00#t5v2oo5"
  }
 ]
