@@ -948,5 +948,30 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-11-29T09:00+02:00#main"
+ },
+ {
+  "jobId": "4d087d4179fed4e0033b1eca8ba300e8",
+  "topic": "Japan's Green Traffic Lights Are Blue",
+  "angle": "Two traffic lights side by side: the usual green, and Japan's clearly bluish 'go' light, which exists because of a word.",
+  "brief": "Open with: 'Japan's go light is actually blue.' Show a standard green light next to Japan's blue-green one. Explain that Japanese long used 'ao' (blue) for green things too, so the go light was called 'ao'. In 1973 the government settled on the bluest shade that still counts as green. Finish with on-screen labels: 'ao' covering both colors, 'midori' as the newer word.",
+  "reason": "It is an everyday object with a hidden reason you can see side by side in the first second, the same format as the top Short in this niche (66K views).",
+  "evidence": [
+   {
+    "title": "Red for Stop, Grue for Go (99% Invisible)",
+    "url": "https://99percentinvisible.org/article/stop-at-red-go-on-grue-how-language-turned-traffic-lights-bleen-in-japan/"
+   },
+   {
+    "title": "Why Does Japan Have Blue Traffic Lights Instead of Green? (Mental Floss)",
+    "url": "https://www.mentalfloss.com/article/515205/why-does-japan-have-blue-traffic-lights-instead-green"
+   },
+   {
+    "title": "Why Japan Has Blue Traffic Lights Instead Of Green (Jalopnik)",
+    "url": "https://www.jalopnik.com/1979625/why-japan-has-blue-traffic-lights-instead-of-green/"
+   }
+  ],
+  "createdAt": 1795955018.7065022,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-11-29T15:00+02:00#t5v2oo5"
  }
 ]
