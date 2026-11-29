@@ -917,5 +917,92 @@
   "source": "claude",
   "createdAt": 1795869810,
   "lane": "t5v2oo5"
+ },
+ {
+  "id": "88fb01c6e12e",
+  "topic": "Ribbed Soup Can vs Smooth Can: One Gets Crushed",
+  "angle": "The smooth can crumples. The ribbed one holds.",
+  "brief": "Open on two identical cans side by side under the same stack of heavy books. The smooth one buckles in the first 3 seconds, and the opening line is 'The ridged can survives the crush.' Explain that soup and bean cans aren't pressurised inside, so the ribs (called beads) stiffen the thin steel wall. They also help the can survive heat sterilisation, stacking and shipping. Finish with a fizzy-drink can, which is smooth because the gas pushes out and stiffens it. Aim for about 31 seconds.",
+  "reason": "Everyone has a ribbed can in the cupboard and has never asked why. It fits the channel's best 'side-by-side household object' pattern.",
+  "score": 84,
+  "evidence": [
+   {
+    "title": "The Manufacturing Reason Canned Foods Are Ribbed (Tasting Table)",
+    "url": "https://www.tastingtable.com/1354743/manufacturing-reason-canned-foods-ribbed"
+   },
+   {
+    "title": "Why Canned Goods Are Ribbed (Food Republic)",
+    "url": "https://www.foodrepublic.com/1516548/why-canned-goods-ribbed/"
+   }
+  ],
+  "signal": "Similar Short: '5 Everyday Things You NEVER Knew the Real Purpose Of!' got 17K views in 3 weeks",
+  "hashtags": [
+   "#everydayobjects",
+   "#didyouknow",
+   "#interestingfacts",
+   "#everydayfacts",
+   "#kitchenphysics"
+  ],
+  "source": "claude",
+  "createdAt": 1795955614,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "63b9ed7850dc",
+  "topic": "Cracker With Holes vs Without: One Puffs Into a Pillow",
+  "angle": "Skip the holes and your cracker turns into a balloon.",
+  "brief": "Show two identical squares of cracker dough going into the oven. One is pricked with holes and one is plain. Within 3 seconds the plain one swells into a puffy pillow while the pricked one stays flat, and the opening line is 'The cracker without holes puffs up.' Explain that the holes, called docking holes, let steam escape during baking. Too few holes leaves blisters and too many dries the cracker out. Puffy snack crackers get their shape by leaving the holes out. Aim for about 31 seconds.",
+  "reason": "Shows a hidden purpose in a snack people eat every day, with a strong before-and-after shape change.",
+  "score": 82,
+  "evidence": [
+   {
+    "title": "Ever wondered why biscuits have those tiny holes? (Onmanorama, Nov 2026)",
+    "url": "https://www.onmanorama.com/food/features/2026/11/14/why-biscuits-have-holes.html"
+   },
+   {
+    "title": "Here's Why Crackers Have Holes In Them (Tasting Table)",
+    "url": "https://www.tastingtable.com/781211/heres-why-crackers-have-holes-in-them"
+   }
+  ],
+  "signal": "Cracker and biscuit holes explainer published 14 Nov 2026 (Onmanorama); 'hidden purpose' Shorts reached 17K views",
+  "hashtags": [
+   "#everydayobjects",
+   "#didyouknow",
+   "#everydayfacts",
+   "#hiddensecrets",
+   "#foodscience"
+  ],
+  "source": "claude",
+  "createdAt": 1795955614,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "2a2d139c2833",
+  "topic": "Japan's Rice Ball Wrapper Keeps Seaweed Crisp",
+  "angle": "Same rice ball, same seaweed. Only one stays crunchy.",
+  "brief": "Show two identical Japanese convenience-store rice balls side by side. One is wrapped straight in seaweed and one is in the numbered pull-tab film. Hours later the first is soggy and the second snaps, and the opening line is 'Only the wrapped seaweed stays crisp.' Animate the hidden layer: the seaweed sits between two plastic sheets, so moisture from the rice can't reach it. Then show tabs 1, 2 and 3 pulling the film out and folding the seaweed on. Aim for about 32 seconds.",
+  "reason": "Japanese everyday design is the most-viewed pattern in this niche, and this one has a satisfying mechanism you can see.",
+  "score": 80,
+  "evidence": [
+   {
+    "title": "Onigiri (RecipeTin Japan)",
+    "url": "https://japan.recipetineats.com/onigiri-japanese-rice-ball/"
+   },
+   {
+    "title": "What is onigiri (byFood)",
+    "url": "https://www.byfood.com/blog/what-is-onigiri-p-856"
+   }
+  ],
+  "signal": "Top Short in niche: '3 Everyday Things in Japan That Have Hidden Meanings' at 66K views",
+  "hashtags": [
+   "#everydayobjects",
+   "#didyouknow",
+   "#interestingfacts",
+   "#hiddensecrets",
+   "#japan"
+  ],
+  "source": "claude",
+  "createdAt": 1795955614,
+  "lane": "t5v2oo5"
  }
 ]
