@@ -936,5 +936,17 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-11-28T18:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "2b7a90a2d71e1c073308f1bba96a1e63",
+  "topic": "Soup Can Race: Liquid Beats Solid",
+  "angle": "Two cans of the same size and weight roll down a ramp, and the can full of broth beats the can of thick, solid filling every time.",
+  "brief": "Start on a cutting-board ramp, with a can of broth and a can of dense, set filling released together. The broth can pulls ahead. First line: 'Same size, same weight, and the liquid can wins every time.' Show the solid filling turning with its can, so some of the falling energy goes into spinning it. The broth mostly slides inside without turning, so more energy goes into rolling forward. Replay the finish side by side to end.",
+  "reason": "The soup can race fits the channel's proven format exactly: two identical household setups side by side with a counterintuitive winner visible in 3 seconds (swirled bottle 222.5/day, raisin 198.2/day, folded paper 199.4/day), and the 'everyone picks wrong' hook invites comments.",
+  "evidence": [],
+  "createdAt": 1795934160.0319393,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-11-29T09:00+02:00#main"
  }
 ]
