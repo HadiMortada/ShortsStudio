@@ -994,5 +994,26 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-11-29T18:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "7df499f5016ac6dbb8c9efe1f00be4e3",
+  "topic": "Cracker With Holes vs Without: One Puffs Into a Pillow",
+  "angle": "Skip the holes and your cracker turns into a balloon.",
+  "brief": "Show two identical squares of cracker dough going into the oven. One is pricked with holes and one is plain. Within 3 seconds the plain one swells into a puffy pillow while the pricked one stays flat, and the opening line is 'The cracker without holes puffs up.' Explain that the holes, called docking holes, let steam escape during baking. Too few holes leaves blisters and too many dries the cracker out. Puffy snack crackers get their shape by leaving the holes out. Aim for about 31 seconds.",
+  "reason": "It is the only idea that is a side-by-side kitchen demo with everyday objects and a dramatic visible shape change, which is the format behind this channel's best results (566.0, 183.3 and 162.2 views/day), and 'hidden purpose' Shorts reached 17K in the niche.",
+  "evidence": [
+   {
+    "title": "Ever wondered why biscuits have those tiny holes? (Onmanorama, Nov 2026)",
+    "url": "https://www.onmanorama.com/food/features/2026/11/14/why-biscuits-have-holes.html"
+   },
+   {
+    "title": "Here's Why Crackers Have Holes In Them (Tasting Table)",
+    "url": "https://www.tastingtable.com/781211/heres-why-crackers-have-holes-in-them"
+   }
+  ],
+  "createdAt": 1796041698.7389321,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-11-30T15:00+02:00#t5v2oo5"
  }
 ]
