@@ -1,5 +1,9 @@
 {
- "state": "upload_started",
+ "state": "posted",
  "startedAt": 1796042301.928427,
- "privacy": "public"
+ "privacy": "public",
+ "url": "https://www.youtube.com/shorts/h_DRwxPW0yw",
+ "videoId": "h_DRwxPW0yw",
+ "finishedAt": 1796042304.2673645,
+ "scheduledFor": null
 }
