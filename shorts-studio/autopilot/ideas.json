@@ -919,35 +919,6 @@
   "lane": "t5v2oo5"
  },
  {
-  "id": "63b9ed7850dc",
-  "topic": "Cracker With Holes vs Without: One Puffs Into a Pillow",
-  "angle": "Skip the holes and your cracker turns into a balloon.",
-  "brief": "Show two identical squares of cracker dough going into the oven. One is pricked with holes and one is plain. Within 3 seconds the plain one swells into a puffy pillow while the pricked one stays flat, and the opening line is 'The cracker without holes puffs up.' Explain that the holes, called docking holes, let steam escape during baking. Too few holes leaves blisters and too many dries the cracker out. Puffy snack crackers get their shape by leaving the holes out. Aim for about 31 seconds.",
-  "reason": "Shows a hidden purpose in a snack people eat every day, with a strong before-and-after shape change.",
-  "score": 82,
-  "evidence": [
-   {
-    "title": "Ever wondered why biscuits have those tiny holes? (Onmanorama, Nov 2026)",
-    "url": "https://www.onmanorama.com/food/features/2026/11/14/why-biscuits-have-holes.html"
-   },
-   {
-    "title": "Here's Why Crackers Have Holes In Them (Tasting Table)",
-    "url": "https://www.tastingtable.com/781211/heres-why-crackers-have-holes-in-them"
-   }
-  ],
-  "signal": "Cracker and biscuit holes explainer published 14 Nov 2026 (Onmanorama); 'hidden purpose' Shorts reached 17K views",
-  "hashtags": [
-   "#everydayobjects",
-   "#didyouknow",
-   "#everydayfacts",
-   "#hiddensecrets",
-   "#foodscience"
-  ],
-  "source": "claude",
-  "createdAt": 1795955614,
-  "lane": "t5v2oo5"
- },
- {
   "id": "2a2d139c2833",
   "topic": "Japan's Rice Ball Wrapper Keeps Seaweed Crisp",
   "angle": "Same rice ball, same seaweed. Only one stays crunchy.",
