@@ -917,5 +917,104 @@
   "source": "claude",
   "createdAt": 1795869810,
   "lane": "t5v2oo5"
+ },
+ {
+  "id": "fa1c685b7230",
+  "topic": "The Match That Only Lights on Its Box",
+  "angle": "Two identical-looking matches hit the same brick wall: one bursts into flame, the other just scrapes.",
+  "brief": "Open on a safety match and a strike-anywhere match side by side. Both get swiped across a brick, and only one lights. First line: \"Only one of these matches lights.\" Halfway through, rub the 'dead' match on its own box strip and it flares instantly, then show that the red phosphorus sits in the strip, not the head, and friction briefly turns a trace of it into the touchy white form. Keep it to about 30 seconds, using real close-up footage of the strikes.",
+  "reason": "Everyone has struck a match, but few know half the chemistry is on the box, so the split design is a real reveal.",
+  "score": 88,
+  "evidence": [
+   {
+    "title": "How do safety matches work (Reagecon)",
+    "url": "https://www.reagent.co.uk/how-do-safety-matches-work/"
+   },
+   {
+    "title": "The Chemistry of Matches (Compound Interest)",
+    "url": "https://www.compoundchem.com/2014/11/20/matches/"
+   },
+   {
+    "title": "Match (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Match"
+   }
+  ],
+  "signal": "Similar Short: 25K views in last 3 weeks (\"The Match Head Missing Its Secret Half\")",
+  "hashtags": [
+   "#didyouknow",
+   "#everydaythings",
+   "#science",
+   "#hiddensecrets",
+   "#sciencefacts"
+  ],
+  "source": "claude",
+  "createdAt": 1796326113,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "03f418aa1241",
+  "topic": "Your Hand Warmer Is Secretly Rusting",
+  "angle": "Two identical hand warmer packets: the opened one gets hot, and the sealed one stays cold for months.",
+  "brief": "Open on two identical air-activated hand warmers, one torn open and one still sealed, with a thermometer or thermal camera on each. One climbs while the other stays flat. First line: \"Only the opened warmer gets hot.\" In the middle, seal the hot packet in a zip bag, press out the air and watch it cool, which shows the heat comes from iron powder rusting with oxygen, sped up by salt and water. End at about 31 seconds with the packet reopened and warming again.",
+  "reason": "It's a winter object people use without knowing it's rust making heat, and pausing the packet in a bag is a usable takeaway.",
+  "score": 85,
+  "evidence": [
+   {
+    "title": "Hand warmer (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hand_warmer"
+   },
+   {
+    "title": "How hand warmers work: It's all science (The Weather Network)",
+    "url": "https://www.theweathernetwork.com/en/news/science/explainers/how-hand-warmers-work"
+   },
+   {
+    "title": "How Disposable Hand Warmers Work (HowStuffWorks)",
+    "url": "https://science.howstuffworks.com/disposable-hand-warmers.htm"
+   }
+  ],
+  "signal": "Seasonal: December cold-weather item; channel's twin-object demos reach 1-2K",
+  "hashtags": [
+   "#didyouknow",
+   "#everydayobjects",
+   "#science",
+   "#sciencefacts",
+   "#lifehacks"
+  ],
+  "source": "claude",
+  "createdAt": 1796326113,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "9c95fe89de13",
+  "topic": "The Tiny Arrow That Finds Your Gas Cap",
+  "angle": "Two dashboards with nearly identical fuel gauges: a tiny arrow points opposite ways, and each car's fuel door is on that side.",
+  "brief": "Open on two real car dashboards side by side, zoomed in on the fuel gauges, then cut to each car's fuel door on the side its arrow points to. First line: \"This tiny arrow points to your fuel door.\" For the mid-film twist, show that the hose on the pump icon can point the wrong way in some cars, so the arrow is the one to trust. Hold the length near 30 seconds and end on a pump with the car pulled up on the right side.",
+  "reason": "Nearly every driver has stopped at the wrong side of a pump, and this hidden dashboard hint fixes it for good.",
+  "score": 82,
+  "evidence": [
+   {
+    "title": "What That Little Arrow Next To The Fuel Gauge Actually Means (Motor1)",
+    "url": "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/"
+   },
+   {
+    "title": "Gas tank indicator arrow: A car's best secret (ABC7)",
+    "url": "https://abc7ny.com/post/gas-tank-indicator-arrow-a-cars-best-secret/2163426/"
+   },
+   {
+    "title": "Did you know why fuel tank arrows exist on your dashboard (Business Today, July 2026)",
+    "url": "https://www.businesstoday.in/latest/trends/photo/did-you-know-why-fuel-tank-arrows-exist-on-your-dashboard-540593-2026-07-02"
+   }
+  ],
+  "signal": "Gas-pump themed Short: 19K views in last 3 weeks (\"Why Does GTA 6 Make You Buy Gas?\")",
+  "hashtags": [
+   "#didyouknow",
+   "#hiddensecrets",
+   "#lifehacks",
+   "#everydaythings",
+   "#facts"
+  ],
+  "source": "claude",
+  "createdAt": 1796326113,
+  "lane": "t5v2oo5"
  }
 ]
