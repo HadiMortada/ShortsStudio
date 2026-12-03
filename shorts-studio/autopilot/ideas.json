@@ -917,34 +917,5 @@
   "source": "claude",
   "createdAt": 1795869810,
   "lane": "t5v2oo5"
- },
- {
-  "id": "2a2d139c2833",
-  "topic": "Japan's Rice Ball Wrapper Keeps Seaweed Crisp",
-  "angle": "Same rice ball, same seaweed. Only one stays crunchy.",
-  "brief": "Show two identical Japanese convenience-store rice balls side by side. One is wrapped straight in seaweed and one is in the numbered pull-tab film. Hours later the first is soggy and the second snaps, and the opening line is 'Only the wrapped seaweed stays crisp.' Animate the hidden layer: the seaweed sits between two plastic sheets, so moisture from the rice can't reach it. Then show tabs 1, 2 and 3 pulling the film out and folding the seaweed on. Aim for about 32 seconds.",
-  "reason": "Japanese everyday design is the most-viewed pattern in this niche, and this one has a satisfying mechanism you can see.",
-  "score": 80,
-  "evidence": [
-   {
-    "title": "Onigiri (RecipeTin Japan)",
-    "url": "https://japan.recipetineats.com/onigiri-japanese-rice-ball/"
-   },
-   {
-    "title": "What is onigiri (byFood)",
-    "url": "https://www.byfood.com/blog/what-is-onigiri-p-856"
-   }
-  ],
-  "signal": "Top Short in niche: '3 Everyday Things in Japan That Have Hidden Meanings' at 66K views",
-  "hashtags": [
-   "#everydayobjects",
-   "#didyouknow",
-   "#interestingfacts",
-   "#hiddensecrets",
-   "#japan"
-  ],
-  "source": "claude",
-  "createdAt": 1795955614,
-  "lane": "t5v2oo5"
  }
 ]
