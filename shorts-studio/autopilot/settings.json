@@ -101,7 +101,7 @@
         "15:00",
         "18:00"
       ],
-      "publish": false,
+      "publish": true,
       "privacy": "public",
       "instagram": [],
       "youtube": ""
