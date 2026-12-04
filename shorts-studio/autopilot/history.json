@@ -1061,5 +1061,30 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-04T15:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "6612b804b0f98c0ced92b87fb12971f1",
+  "topic": "The Tiny Arrow That Finds Your Gas Cap",
+  "angle": "Two dashboards with nearly identical fuel gauges: a tiny arrow points opposite ways, and each car's fuel door is on that side.",
+  "brief": "Open on two real car dashboards side by side, zoomed in on the fuel gauges, then cut to each car's fuel door on the side its arrow points to. First line: \"This tiny arrow points to your fuel door.\" For the mid-film twist, show that the hose on the pump icon can point the wrong way in some cars, so the arrow is the one to trust. Hold the length near 30 seconds and end on a pump with the car pulled up on the right side.",
+  "reason": "It is a hidden reason behind an everyday design, the type behind the channel's top films (2044/day and 1600/day), and it fits the twin-object opening and the mid-film check that worked here.",
+  "evidence": [
+   {
+    "title": "What That Little Arrow Next To The Fuel Gauge Actually Means (Motor1)",
+    "url": "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/"
+   },
+   {
+    "title": "Gas tank indicator arrow: A car's best secret (ABC7)",
+    "url": "https://abc7ny.com/post/gas-tank-indicator-arrow-a-cars-best-secret/2163426/"
+   },
+   {
+    "title": "Did you know why fuel tank arrows exist on your dashboard (Business Today, July 2026)",
+    "url": "https://www.businesstoday.in/latest/trends/photo/did-you-know-why-fuel-tank-arrows-exist-on-your-dashboard-540593-2026-07-02"
+   }
+  ],
+  "createdAt": 1796408956.9308407,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-04T21:00+02:00#t5v2oo5"
  }
 ]
