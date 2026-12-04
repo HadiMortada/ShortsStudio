@@ -919,39 +919,6 @@
   "lane": "t5v2oo5"
  },
  {
-  "id": "fa1c685b7230",
-  "topic": "The Match That Only Lights on Its Box",
-  "angle": "Two identical-looking matches hit the same brick wall: one bursts into flame, the other just scrapes.",
-  "brief": "Open on a safety match and a strike-anywhere match side by side. Both get swiped across a brick, and only one lights. First line: \"Only one of these matches lights.\" Halfway through, rub the 'dead' match on its own box strip and it flares instantly, then show that the red phosphorus sits in the strip, not the head, and friction briefly turns a trace of it into the touchy white form. Keep it to about 30 seconds, using real close-up footage of the strikes.",
-  "reason": "Everyone has struck a match, but few know half the chemistry is on the box, so the split design is a real reveal.",
-  "score": 88,
-  "evidence": [
-   {
-    "title": "How do safety matches work (Reagecon)",
-    "url": "https://www.reagent.co.uk/how-do-safety-matches-work/"
-   },
-   {
-    "title": "The Chemistry of Matches (Compound Interest)",
-    "url": "https://www.compoundchem.com/2014/11/20/matches/"
-   },
-   {
-    "title": "Match (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Match"
-   }
-  ],
-  "signal": "Similar Short: 25K views in last 3 weeks (\"The Match Head Missing Its Secret Half\")",
-  "hashtags": [
-   "#didyouknow",
-   "#everydaythings",
-   "#science",
-   "#hiddensecrets",
-   "#sciencefacts"
-  ],
-  "source": "claude",
-  "createdAt": 1796326113,
-  "lane": "t5v2oo5"
- },
- {
   "id": "03f418aa1241",
   "topic": "Your Hand Warmer Is Secretly Rusting",
   "angle": "Two identical hand warmer packets: the opened one gets hot, and the sealed one stays cold for months.",
