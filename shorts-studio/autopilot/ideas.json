@@ -815,39 +815,6 @@
   "createdAt": 1795625003
  },
  {
-  "id": "a85fefad0c67",
-  "topic": "The Bird Beak That Silenced Japan's Bullet Train",
-  "angle": "Two bullet train noses enter the same tunnel. The blunt one blasts a boom out of the far end, and the beak-shaped one slips out quietly.",
-  "brief": "Open with: 'Only one of these trains booms.' Show two identical tunnels side by side. A round-nosed train pushes a visible pressure wave that bursts out of the exit and rattles house windows, while a long kingfisher-shaped nose exits smoothly. Cut to a kingfisher diving into water with barely a splash, then explain that a birdwatching engineer named Eiji Nakatsu shaped the 500 Series nose after its beak. Keep it to about 31 seconds.",
-  "reason": "It rides the proven Japan-train-plus-nature pattern and has a clear before-and-after you can see.",
-  "score": 90,
-  "evidence": [
-   {
-    "title": "How one engineer's birdwatching made Japan's bullet train better (Trellis)",
-    "url": "https://trellis.net/article/how-one-engineers-birdwatching-made-japans-bullet-train-better"
-   },
-   {
-    "title": "Why do Shinkansen have such long noses? (JRPass)",
-    "url": "https://www.jrpass.com/blog/why-do-shinkansen-have-such-long-noses-the-design-story"
-   },
-   {
-    "title": "Kingfisher Saved Rattled Homes from Japan's Bullet Train (A-Z Animals)",
-    "url": "https://a-z-animals.com/blog/kingfisher-saved-rattled-homes-from-japans-bullet-train/"
-   }
-  ],
-  "signal": "Similar Short: 'The Owl Hidden on Japan's Fastest Train' 25K views; #japan 91K, #engineering 55K",
-  "hashtags": [
-   "#japan",
-   "#engineering",
-   "#didyouknow",
-   "#bullettrain",
-   "#biomimicry"
-  ],
-  "source": "claude",
-  "lane": "t5v2oo5",
-  "createdAt": 1795707511
- },
- {
   "id": "cf7e394aedc6",
   "topic": "Coin Disappears When You Fill the Glass",
   "angle": "Add water and the coin vanishes.",
