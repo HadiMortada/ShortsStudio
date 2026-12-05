@@ -1086,5 +1086,30 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-04T21:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "e84485cc6b3841c4daf34ca18b81e8f4",
+  "topic": "The Bird Beak That Silenced Japan's Bullet Train",
+  "angle": "Two bullet train noses enter the same tunnel. The blunt one blasts a boom out of the far end, and the beak-shaped one slips out quietly.",
+  "brief": "Open with: 'Only one of these trains booms.' Show two identical tunnels side by side. A round-nosed train pushes a visible pressure wave that bursts out of the exit and rattles house windows, while a long kingfisher-shaped nose exits smoothly. Cut to a kingfisher diving into water with barely a splash, then explain that a birdwatching engineer named Eiji Nakatsu shaped the 500 Series nose after its beak. Keep it to about 31 seconds.",
+  "reason": "It rides the proven Japan-train-plus-nature pattern and has a clear before-and-after you can see.",
+  "evidence": [
+   {
+    "title": "How one engineer's birdwatching made Japan's bullet train better (Trellis)",
+    "url": "https://trellis.net/article/how-one-engineers-birdwatching-made-japans-bullet-train-better"
+   },
+   {
+    "title": "Why do Shinkansen have such long noses? (JRPass)",
+    "url": "https://www.jrpass.com/blog/why-do-shinkansen-have-such-long-noses-the-design-story"
+   },
+   {
+    "title": "Kingfisher Saved Rattled Homes from Japan's Bullet Train (A-Z Animals)",
+    "url": "https://a-z-animals.com/blog/kingfisher-saved-rattled-homes-from-japans-bullet-train/"
+   }
+  ],
+  "createdAt": 1796474004.7381604,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-05T15:00+02:00#t5v2oo5"
  }
 ]
