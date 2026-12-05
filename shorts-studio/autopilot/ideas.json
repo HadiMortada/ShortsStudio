@@ -917,5 +917,101 @@
   "source": "claude",
   "createdAt": 1796326113,
   "lane": "t5v2oo5"
+ },
+ {
+  "id": "1a273ab1cee3",
+  "topic": "Diet Can Floats, Regular Can Sinks",
+  "angle": "Two identical soda cans go into water and one floats while the other sinks.",
+  "brief": "Open on two matching cans, one diet and one regular, dropped into a clear tank. Start with \"The diet can floats. Regular sinks.\" Explain the cause: a regular can holds about 39 g of dissolved sugar, which makes it slightly denser than water, while the diet can's sweetener weighs almost nothing. For the middle, stir salt into the tank and watch the sunken regular can rise to the surface.",
+  "reason": "Everyone has both cans at home, the result is instant and easy to see, and the salt rescue adds a second surprise.",
+  "score": 88,
+  "evidence": [
+   {
+    "title": "Video: Here's why a can of Diet Coke floats while regular Coke sinks (AJC)",
+    "url": "https://www.ajc.com/news/world/video-here-why-can-diet-coke-floats-while-regular-coke-sinks/LdeKdfD1ut7PvV915HmWRP/new.html"
+   },
+   {
+    "title": "2B40.57 Coke vs. Diet Coke (SFU Physics)",
+    "url": "https://sfu.ca/physics/demos/demos-experiments/coke-diet-coke-burnaby.html"
+   },
+   {
+    "title": "The Scientific Reason Why Diet Coke Cans Float But Regular Coke Sinks",
+    "url": "https://www.thedailymeal.com/stories/the-scientific-reason-why-diet-coke-cans-float-but-regular-coke-sinks/"
+   }
+  ],
+  "signal": "A standard demo in university physics departments, also covered by news explainers",
+  "hashtags": [
+   "#science",
+   "#experiment",
+   "#density",
+   "#physics"
+  ],
+  "source": "claude",
+  "createdAt": 1796474294,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "2b30e6faa5bc",
+  "topic": "The Fruit That Bounces Like a Ball",
+  "angle": "Drop two cranberries: the fresh one bounces and the soft one goes splat.",
+  "brief": "Show two cranberries side by side and drop them onto a hard counter. The fresh one bounces and the old one stays flat. Start with \"The fresh cranberry bounces back.\" In the middle, slice one open to show its four air pockets, then cut to real footage of a flooded bog where growers make millions of berries float up to harvest them.",
+  "reason": "Seasonal, very visual and surprising: one air-pocket design explains both the bounce test and the flooded harvest.",
+  "score": 85,
+  "evidence": [
+   {
+    "title": "YouTube Short: cranberry bounce sorting",
+    "url": "https://www.youtube.com/shorts/6AimerTqptA"
+   },
+   {
+    "title": "Cranberries can bounce, float, and pollinate themselves (Popular Science)",
+    "url": "https://www.popsci.com/environment/cranberries-bounce-float/"
+   },
+   {
+    "title": "How Cranberries Grow: Fall",
+    "url": "https://www.cranberries.org/fall"
+   }
+  ],
+  "signal": "Similar Short on cranberry bounce sorting: about 669K views, posted Nov 9, 2026",
+  "hashtags": [
+   "#cranberries",
+   "#foodscience",
+   "#didyouknow",
+   "#harvest"
+  ],
+  "source": "claude",
+  "createdAt": 1796474294,
+  "lane": "t5v2oo5"
+ },
+ {
+  "id": "541df6455ce7",
+  "topic": "The Hot Chocolate Mug That Changes Its Note",
+  "angle": "Tap two identical mugs: one note stays put and the other climbs higher with every tap.",
+  "brief": "Put two identical mugs of hot water side by side, stir cocoa powder into one, and tap both with a spoon. Start with \"This mug's note keeps rising.\" Explain that stirring traps tiny bubbles, which slow sound in the liquid and lower the note. As the bubbles rise and escape, the pitch climbs. In the middle, stir again and the note drops right back down, then starts climbing again.",
+  "reason": "A winter drink everyone knows, with a sound most people have never noticed. It works with sound on and invites viewers to test it at home.",
+  "score": 80,
+  "evidence": [
+   {
+    "title": "Hot chocolate effect (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hot_chocolate_effect"
+   },
+   {
+    "title": "The Hot Chocolate Effect Explained (Hackaday)",
+    "url": "https://hackaday.com/2023/12/17/the-hot-chocolate-effect-explained"
+   },
+   {
+    "title": "Why your hot chocolate is singing (Gizmodo)",
+    "url": "https://gizmodo.com/5880403/why-your-hot-chocolate-is-singing"
+   }
+  ],
+  "signal": "Seasonal winter drink; the effect has a named physics paper from 1982",
+  "hashtags": [
+   "#hotchocolate",
+   "#physics",
+   "#science",
+   "#winter"
+  ],
+  "source": "claude",
+  "createdAt": 1796474294,
+  "lane": "t5v2oo5"
  }
 ]
