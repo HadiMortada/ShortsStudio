@@ -194,14 +194,22 @@ jobs:
           done < "$RUNNER_TEMP/tries.txt"
       # Autopilot picks its subject from what people watch most: the topic's most-viewed recent Shorts.
       # The YouTube sign-in is used only in this step, never given to Claude or the renderer.
+      # The same for a film the owner asked for (a YouTube search for its subject), so its format can be
+      # studied from the winners too.
       - name: Find the Shorts people watch most on this topic
-        if: inputs.slot != '' && inputs.resume_run == ''
+        if: inputs.resume_run == ''
         continue-on-error: true
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           YOUTUBE_ACCOUNTS_JSON: ${{ secrets.YOUTUBE_ACCOUNTS_JSON }}
           SLOT: ${{ inputs.slot }}
-        run: timeout 120 python shorts-studio/cloud/trends.py --slot "$SLOT" --out "$RUNNER_TEMP/views.json"
+          BRIEF: ${{ inputs.brief }}
+        run: |
+          if [ -n "$SLOT" ]; then
+            timeout 120 python shorts-studio/cloud/trends.py --slot "$SLOT" --out "$RUNNER_TEMP/views.json"
+          else
+            timeout 120 python shorts-studio/cloud/trends.py --query "$BRIEF" --out "$RUNNER_TEMP/views.json"
+          fi
       # Before every film the AI studies the channel's latest numbers (views, likes, comments and,
       # with the analytics permission, how much people watched). This step only reads them: the
       # owner's GitHub token (for the private film library) and the YouTube sign-ins stay here.

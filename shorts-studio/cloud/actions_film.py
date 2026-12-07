@@ -266,6 +266,22 @@ def earlier_timeout(folder):
     return False
 
 
+def make_studier(binary, env, run=run_process):
+    """Ask the chosen AI one question about pictures (the study of the most-viewed Shorts); text only, no web."""
+    engine = ai.engine_for(binary)
+
+    async def ask(prompt, images):
+        args, stdin = engine.question(binary, prompt, images=images, research='off', effort='medium',
+                                      workdir=env.get('HOME') or tempfile.gettempdir())
+        code, out, _ = await run(args, env=env, stdin=stdin, timeout=240)
+        if code:
+            raise RuntimeError(f'{engine.name} could not answer (exit {code})')
+        result, _ = engine.unpack(out)
+        return result
+    ask.ai_name = engine.name
+    return ask
+
+
 def make_review(binary, env, run=run_process):
     engine = ai.engine_for(binary)
 
@@ -487,6 +503,12 @@ def summary_lines(state, design, quality, delivery):
              '**Written by:** ' + writer]
     if delivery.get('fallbackReason'):
         lines.append('**Why the backup was used:** ' + delivery['fallbackReason'])
+    winners = delivery.get('study') or {}
+    if winners.get('blueprint'):
+        lines.append(f'**How the most-viewed Shorts on this subject are made ({winners.get("by") or "the AI"} studied '
+                     f'{len(winners.get("studied") or [])}):**')
+        lines += ['- ' + x for x in winners.get('findings') or []]
+        lines += ['- Our film: ' + x for x in winners['blueprint']]
     review = delivery.get('review') or {}
     if review.get('mistakes') or review.get('fixes'):
         lines.append(f'**Before this film, {review.get("by") or "the AI"} studied the latest numbers:**')
@@ -541,7 +563,7 @@ async def produce(root, author, review, render, brief, seconds, voice, job_id, o
     return manager.status(job_id)
 
 
-async def create(args, *, author, review, render, writers=None, now=None, chooser=None, **overrides):
+async def create(args, *, author, review, render, writers=None, now=None, chooser=None, studier=None, **overrides):
     """The chosen AI (Claude or ChatGPT) first; the free backup writer takes over whenever it cannot finish.
     overrides (synth, probe) are passed to ProductionManager; tests replace narration."""
     from backup import BackupAuthor, WriterUnavailable, choose_topic, writers_from_env
@@ -641,6 +663,22 @@ async def create(args, *, author, review, render, writers=None, now=None, choose
     options['avoid'] = avoid_list(studio)
     from analytics import lessons_block, review_block
     options['lessons'] = (review_block(study, study.get('by', 'The AI')) if study else '') + lessons_block(lessons_path)
+    # How the most-viewed Shorts on this subject are made: the AI studies their previews and numbers,
+    # and the writer makes this film the same way (format only, never their content).
+    blueprint = None
+    winners_seen = options.get('viewData') or load_views(getattr(args, 'views', ''))
+    if studier is not None and winners_seen and not saved and not getattr(args, 'resume', False):
+        from study import study_block, study_winners
+        subject = (idea or {}).get('topic') or (options.get('autonomous') or {}).get('domain') or brief
+        with tempfile.TemporaryDirectory(prefix='study-') as workdir:
+            blueprint = await study_winners(studier, winners_seen, str(subject)[:200], workdir)
+        if blueprint:
+            blueprint['by'] = getattr(studier, 'ai_name', 'The AI')
+            for line in blueprint['findings']:
+                print('The winners: ' + line, file=sys.stderr, flush=True)
+            for line in blueprint['blueprint']:
+                print('Blueprint: ' + line, file=sys.stderr, flush=True)
+            options['lessons'] = study_block(blueprint, blueprint['by']) + options['lessons']
     settings = options.get('autonomous') or {}
     if idea or saved:
         options = {k: v for k, v in options.items() if k != 'autonomous'}
@@ -742,6 +780,7 @@ async def create(args, *, author, review, render, writers=None, now=None, choose
                 'instagram': instagram, 'youtubeChannel': channel,
                 'ideasRemoved': removed, 'ideaChoice': picked_why if idea else '',
                 'review': {k: study.get(k) for k in ('by', 'mistakes', 'fixes', 'direction')} if study else None,
+                'study': {k: blueprint.get(k) for k in ('by', 'findings', 'blueprint', 'titleExample', 'studied')} if blueprint else None,
                 'spend': overrides['connectors'].summary() if overrides.get('connectors') else {},
                 'instagramAt': publish_at(slot, datetime.fromtimestamp(now, timezone.utc) if now else None) if instagram else None,
                 # YouTube publishes a private upload at this time; only public posts are scheduled.
@@ -807,7 +846,7 @@ def main(argv=None):
           file=sys.stderr, flush=True)
     render = LocalRenderer(args.renderer, sandbox=os.environ.get('STUDIO_RENDER_SANDBOX', ''))
     with tempfile.TemporaryDirectory(prefix=engine.key + '-home-') as home:
-        author = review = chooser = None
+        author = review = chooser = studier = None
         if args.writer != 'backup' and signed_in and binary:
             env = engine.env(home)
             # Autopilot topic selection always needs live web research.
@@ -817,6 +856,7 @@ def main(argv=None):
             author, review = make_author(binary, env, research, effort=effort), make_review(binary, env)
             # A short, separate call for choosing the idea, so it can never use the film's time.
             chooser = make_author(binary, env, 'off', timeout=240, budget=300, effort='medium')
+            studier = make_studier(binary, env)
         connectors = None
         try:
             from connectors import from_environment
@@ -825,7 +865,8 @@ def main(argv=None):
         except (OSError, ValueError) as error:
             print('Connectors are off for this film:', str(error)[:200], file=sys.stderr)
         extra = {'connectors': connectors} if connectors else {}
-        result = asyncio.run(create(args, author=author, review=review, render=render, chooser=chooser, **extra))
+        result = asyncio.run(create(args, author=author, review=review, render=render, chooser=chooser,
+                                    studier=studier, **extra))
     if result.get('state') == 'ready':
         refresh_usage()
     print(json.dumps(result, ensure_ascii=False))
