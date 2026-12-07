@@ -158,8 +158,9 @@ def lane_signals(settings, token, avoid=(), own=(), opener=urlopen, now=None):
     from content import find
     videos = [v for v in videos if not find(v['title'], avoid)]
     return {'updatedAt': int(time.time()), 'queries': queries, 'language': language,
-            'top': [{'title': v['title'], 'views': v['views'], 'likes': v['likes'], 'channel': v['channel'],
-                     'published': v['published'], 'url': 'https://www.youtube.com/shorts/' + v['id']} for v in videos[:15]],
+            'top': [{'title': v['title'], 'views': v['views'], 'likes': v['likes'], 'comments': v.get('comments', 0),
+                     'seconds': v.get('seconds', 0), 'channel': v['channel'], 'published': v['published'],
+                     'url': 'https://www.youtube.com/shorts/' + v['id']} for v in videos[:15]],
             'hashtags': rank_hashtags(videos, avoid),
             'own': [{'title': v['title'], 'views': v['views'], 'likes': v['likes'], 'published': v['published']}
                     for v in own][:12]}
@@ -224,6 +225,30 @@ def topic_views(settings_path, slot, source, trends_path=TRENDS, fresh_hours=12,
     return lane_signals(settings, token, avoid_list(settings), opener=opener, now=now)
 
 
+def search_phrase(brief, words=8):
+    """A short YouTube search for a film brief: its first sentence, at most `words` words."""
+    first = re.split(r'(?<=[.!?؟])\s|[,;:\n]', str(brief or '').strip())[0]
+    return ' '.join(first.split()[:words])[:100]
+
+
+def query_views(brief, source, opener=urlopen, now=None):
+    """The most-viewed recent Shorts for a film the owner asked for (None without a sign-in)."""
+    phrase = search_phrase(brief)
+    sign_in = (source.get('YOUTUBE_OAUTH_JSON') or '').strip()
+    if not sign_in:
+        try:
+            accounts = json.loads(source.get('YOUTUBE_ACCOUNTS_JSON') or '{}')
+            sign_in = next((v for v in accounts.values() if isinstance(v, dict) and v.get('refresh_token')), None)
+        except (ValueError, AttributeError):
+            sign_in = None
+    if not phrase or not sign_in:
+        return None
+    token = access_token(sign_in, opener)
+    language = 'ar' if re.search(r'[\u0600-\u06ff]', phrase) else ''
+    signals = lane_signals({'domain': phrase, 'language': language}, token, opener=opener, now=now)
+    return signals if signals.get('top') else None
+
+
 def main(argv=None):
     """Film job step: save the topic's most-viewed Shorts for the writer. Never fails the film."""
     import argparse
@@ -232,10 +257,14 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description='Most-viewed Shorts for an autopilot post time')
     parser.add_argument('--settings', default='shorts-studio/autopilot/settings.json')
     parser.add_argument('--slot', default='')
+    parser.add_argument('--query', default='', help="A film the owner asked for: search its own subject")
     parser.add_argument('--out', required=True)
     args = parser.parse_args(argv)
     try:
-        signals = topic_views(args.settings, args.slot, os.environ)
+        if args.query.strip():
+            signals = query_views(args.query, os.environ)
+        else:
+            signals = topic_views(args.settings, args.slot, os.environ)
     except Exception as error:
         print('View data unavailable; the topic is researched on the web only:', str(error)[:200], file=sys.stderr)
         return 0
