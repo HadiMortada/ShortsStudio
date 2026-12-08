@@ -671,150 +671,6 @@
   "createdAt": 1795035180
  },
  {
-  "id": "0940f803e2e0",
-  "topic": "Square Windows Brought Down Jets",
-  "angle": "Plane windows used to be square, until jets started breaking apart in the sky.",
-  "brief": "Show a square window turning into a rounded one. Tell the story of the de Havilland Comet, the early jetliner that suffered fatal mid-air breakups in 1953-54. Use a stress-color map: stress piles up at sharp corners, and repeated pressurizing on each flight grows fatigue cracks there. Curves spread the load evenly, which is why every passenger window today is rounded. Briefly note that investigators found more than one factor. 30-36 seconds.",
-  "reason": "Everyday technology explained through one surprising effect, with real stakes.",
-  "score": 50,
-  "evidence": [
-   {
-    "title": "Why Are Airplane Windows Round? (HowStuffWorks)",
-    "url": "https://science.howstuffworks.com/transport/flight/modern/airplane-windows-round.htm"
-   },
-   {
-    "title": "There's a Very Good Reason Airplanes Have Rounded Windows (AFAR)",
-    "url": "https://www.afar.com/magazine/the-real-reason-airplanes-have-rounded-windows"
-   },
-   {
-    "title": "Why are airplane windows round? The deadly lesson behind their shape (Business Today)",
-    "url": "https://www.businesstoday.in/latest/trends/photo/why-are-airplane-windows-round-the-deadly-lesson-behind-their-shape-542288-2026-07-10"
-   }
-  ],
-  "signal": "",
-  "hashtags": [
-   "#metalfatigue",
-   "#airplanewindows",
-   "#engineering",
-   "#physics",
-   "#science"
-  ],
-  "source": "claude",
-  "lane": "main",
-  "createdAt": 1795192997
- },
- {
-  "id": "f16c3a506ec9",
-  "topic": "Headphones That Cancel Sound With Sound",
-  "angle": "Noise-cancelling headphones block noise by adding more noise.",
-  "brief": "Start with a loud engine hum, then silence as the headphones turn on. Show a microphone picking up the incoming sound wave and a speaker playing its mirror image, with peaks meeting troughs, so the two cancel (destructive interference). Explain why steady hums vanish best and sudden sounds like voices get through more. 28-34 seconds.",
-  "reason": "A device people use every day, built on a counterintuitive wave trick.",
-  "score": 50,
-  "evidence": [],
-  "signal": "",
-  "hashtags": [
-   "#noisecancelling",
-   "#soundwaves",
-   "#technology",
-   "#physics",
-   "#science"
-  ],
-  "source": "claude",
-  "lane": "main",
-  "createdAt": 1795192997
- },
- {
-  "id": "fc4d9d256f27",
-  "topic": "Why Ketchup Won't Move, Then Floods Out",
-  "angle": "A ketchup bottle turned upside down drips nothing, then one sharp tap sends out a flood.",
-  "brief": "Open on an upside-down glass ketchup bottle with nothing coming out. Then a tap on the neck, and a big glob drops onto the plate. First line: 'Ketchup acts like a solid until you hit it hard enough.' Animate a pressure gauge climbing to a threshold. Below that point the ketchup holds still. Above it the ketchup suddenly gets runnier and flows. Close with the same bottle and a slow, steady tap so it flows smoothly.",
-  "reason": "Everyone has fought a ketchup bottle, and the explanation pays off with a trick they can use at their next meal.",
-  "score": 87,
-  "evidence": [
-   {
-    "title": "Viral ketchup bottle hack (Fox News)",
-    "url": "https://www.foxnews.com/lifestyle/viral-ketchup-bottle-hack-shows-funny-way-people-getting-every-last-drop-want-the-last-bit.print"
-   },
-   {
-    "title": "Why is ketchup so hard to pour? (Let's Talk Science)",
-    "url": "https://letstalkscience.ca/educational-resources/stem-explained/why-ketchup-so-hard-pour"
-   },
-   {
-    "title": "What's the secret to pouring ketchup? (NPR)",
-    "url": "https://www.npr.org/sections/thesalt/2014/04/29/306911004/whats-the-secret-to-pouring-ketchup-know-your-physics"
-   }
-  ],
-  "signal": "TikTok ketchup-bottle physics hack: 22.6M views (reported 2023)",
-  "hashtags": [
-   "#physics",
-   "#sciencefacts",
-   "#everydayscience",
-   "#physicsinreallife",
-   "#NonNewtonianFluid"
-  ],
-  "source": "claude",
-  "lane": "main",
-  "createdAt": 1795625003
- },
- {
-  "id": "361e2c86ee9f",
-  "topic": "Why Your Pour Dribbles Down the Side",
-  "angle": "Pour slowly from a bowl and the liquid wraps around the rim and runs down the outside. Pour faster and it lands cleanly.",
-  "brief": "Use a split screen. On the left, a slow pour of soup clings to the rim and runs down the outside of the bowl. On the right, a confident fast pour lands cleanly in the pot. First line: 'Pouring slowly is what makes the mess.' Show that a slow stream doesn't have enough momentum to break away from the curved rim, so it stays stuck to the surface and follows it. End with the fix: pour faster, or use a thin, sharp edge.",
-  "reason": "It's an everyday kitchen annoyance, and it continues the 'liquid follows a curve' idea behind the channel's best-performing film.",
-  "score": 85,
-  "evidence": [
-   {
-    "title": "TikTok hack claims to prevent kitchen food spills (Fox News)",
-    "url": "https://www.foxnews.com/food-drink/tiktok-hack-kitchen-spills-viral"
-   }
-  ],
-  "signal": "TikTok no-drip pouring trick: 1.2M+ views; this channel's Coanda spoon film: 2K views (its best)",
-  "hashtags": [
-   "#physics",
-   "#physicsinreallife",
-   "#everydayscience",
-   "#learnphysics",
-   "#KitchenPhysics"
-  ],
-  "source": "claude",
-  "lane": "main",
-  "createdAt": 1795625003
- },
- {
-  "id": "11b2574a35f7",
-  "topic": "Two Notebooks You Can't Pull Apart",
-  "angle": "Two notebooks with their pages shuffled together, held only by friction, survive a tug-of-war.",
-  "brief": "Open on two notebooks with their pages laid alternately over each other, then hands pulling hard as nothing moves. First line: 'No glue, no tape, and these notebooks won't come apart.' Animate the pages bending slightly as you pull, which presses them together harder. More pressure means more friction, so pulling harder makes them hold tighter. End with the easy way out: lift the pages straight up and they separate instantly.",
-  "reason": "A 'pulling harder makes it worse' twist is satisfying, and viewers can test it with stuff on their desks.",
-  "score": 78,
-  "evidence": [
-   {
-    "title": "Why can't you separate interleaved books? (Physics Today)",
-    "url": "https://physicstoday.aip.org/quick-study/why-cant-you-separate-interleaved-books"
-   },
-   {
-    "title": "Solved: why it's impossible to pull apart interleaved phone books (The Conversation)",
-    "url": "https://theconversation.com/solved-the-mystery-of-why-its-impossible-to-pull-apart-interleaved-phone-books-46697"
-   },
-   {
-    "title": "Notepad friction (Science Buddies)",
-    "url": "https://www.sciencebuddies.org/stem-activities/notepad-friction"
-   }
-  ],
-  "signal": "TikTok friction trick (objects stuck to a wall): 91.2K likes",
-  "hashtags": [
-   "#physics",
-   "#physicsfacts",
-   "#scienceshorts",
-   "#learnphysics",
-   "#Friction"
-  ],
-  "source": "claude",
-  "lane": "main",
-  "createdAt": 1795625003
- },
- {
   "id": "cf7e394aedc6",
   "topic": "Coin Disappears When You Fill the Glass",
   "angle": "Add water and the coin vanishes.",
@@ -882,8 +738,8 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1795869810,
-  "lane": "t5v2oo5"
+  "lane": "t5v2oo5",
+  "createdAt": 1795869810
  },
  {
   "id": "03f418aa1241",
@@ -915,8 +771,8 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1796326113,
-  "lane": "t5v2oo5"
+  "lane": "t5v2oo5",
+  "createdAt": 1796326113
  },
  {
   "id": "1a273ab1cee3",
@@ -947,8 +803,8 @@
    "#physics"
   ],
   "source": "claude",
-  "createdAt": 1796474294,
-  "lane": "t5v2oo5"
+  "lane": "t5v2oo5",
+  "createdAt": 1796474294
  },
  {
   "id": "2b30e6faa5bc",
@@ -979,8 +835,8 @@
    "#harvest"
   ],
   "source": "claude",
-  "createdAt": 1796474294,
-  "lane": "t5v2oo5"
+  "lane": "t5v2oo5",
+  "createdAt": 1796474294
  },
  {
   "id": "541df6455ce7",
@@ -1011,7 +867,7 @@
    "#winter"
   ],
   "source": "claude",
-  "createdAt": 1796474294,
-  "lane": "t5v2oo5"
+  "lane": "t5v2oo5",
+  "createdAt": 1796474294
  }
 ]
