@@ -1,6 +1,6 @@
 {
- "updatedAt": 1796474294,
- "problem": "YouTube view data unavailable: HTTP Error 400: Bad Request",
+ "updatedAt": 1796733184,
+ "problem": "",
  "lanes": {
   "t5gm1mx": {
    "updatedAt": 1795035091,
@@ -1270,213 +1270,358 @@
    ]
   },
   "t6zbmxb": {
-   "updatedAt": 1795816364,
+   "updatedAt": 1796733084,
    "queries": [
+    "Science and general knowledge",
     "Default"
    ],
    "language": "en",
    "top": [
     {
-     "title": "Авава: дефолтное млекопитающее",
-     "views": 2552334,
-     "likes": 167490,
-     "channel": "i11ushenka",
-     "published": "2026-11-24",
-     "url": "https://www.youtube.com/shorts/MuvCuV7RqrY"
-    },
-    {
      "title": "Bro accepted the default settings 💔🥀",
-     "views": 2198450,
-     "likes": 57333,
+     "views": 3093001,
+     "likes": 70491,
+     "comments": 555,
+     "seconds": 18,
      "channel": "Sir Gronk",
      "published": "2026-11-21",
      "url": "https://www.youtube.com/shorts/hRBC3BH9s3g"
     },
     {
+     "title": "WHEN PHYSICS MEETS MATHEMATICS! 🌌 #Physics #Maths #Science #Scientist",
+     "views": 2662847,
+     "likes": 27927,
+     "comments": 536,
+     "seconds": 17,
+     "channel": "UniversalAura",
+     "published": "2026-11-25",
+     "url": "https://www.youtube.com/shorts/CyNOx2n-Y6o"
+    },
+    {
      "title": "Like I thought we were automatically sweet by default? 😭😭",
-     "views": 2160180,
-     "likes": 92770,
+     "views": 2372167,
+     "likes": 97667,
+     "comments": 427,
+     "seconds": 7,
      "channel": "Jordi ",
      "published": "2026-11-17",
      "url": "https://www.youtube.com/shorts/IHyOSrmPTU4"
     },
     {
-     "title": "What’s The Default Food?",
-     "views": 1839690,
-     "likes": 67886,
-     "channel": "Sambucha",
-     "published": "2026-11-15",
-     "url": "https://www.youtube.com/shorts/VX5dixGPUiY"
+     "title": "fortnite default dance #CORTIS #코르티스",
+     "views": 1751648,
+     "likes": 147549,
+     "comments": 2259,
+     "seconds": 10,
+     "channel": "CORTIS",
+     "published": "2026-12-02",
+     "url": "https://www.youtube.com/shorts/nqkq4gNmEgA"
     },
     {
-     "title": "Default Controllers SUCK 😤",
-     "views": 1751358,
-     "likes": 60045,
-     "channel": "Garett",
-     "published": "2026-11-26",
-     "url": "https://www.youtube.com/shorts/kr3cQkJfPUE"
+     "title": "AMERICAN V8 WINS BY DEFAULT",
+     "views": 1479938,
+     "likes": 6052,
+     "comments": 538,
+     "seconds": 6,
+     "channel": "PORSHE LIFE",
+     "published": "2026-12-06",
+     "url": "https://www.youtube.com/shorts/wi24iUWOTBE"
     },
     {
-     "title": "the default object",
-     "views": 1076204,
-     "likes": 52134,
-     "channel": "terid",
-     "published": "2026-11-11",
-     "url": "https://www.youtube.com/shorts/xDFqoBudCwc"
+     "title": "#generalknowledge #fact #technology #science #machine #marathiculture #maharashtra",
+     "views": 1217739,
+     "likes": 8998,
+     "comments": 2,
+     "seconds": 32,
+     "channel": "Sachin thorve _07",
+     "published": "2026-11-30",
+     "url": "https://www.youtube.com/shorts/fmWUM12aV3g"
     },
     {
-     "title": "Rich vs Poor MURDERER… Bro Only Has The DEFAULT Knife 💀 | MM2",
-     "views": 953283,
-     "likes": 7183,
-     "channel": "Kimoji",
-     "published": "2026-11-11",
-     "url": "https://www.youtube.com/shorts/IzWo8S1wmgU"
+     "title": "Periods Mein Achaar Chhoone Se Kharab Hota Hai? 🫙 Science Ka Sach | Achaar Ho Ya Mandir",
+     "views": 1109044,
+     "likes": 26860,
+     "comments": 341,
+     "seconds": 165,
+     "channel": "The Unlearning Dad",
+     "published": "2026-12-06",
+     "url": "https://www.youtube.com/shorts/LzQx20F9HcA"
     },
     {
-     "title": "No parent should be the default parent! #boundaries #parentingstruggles #storytime #skit #fictional",
-     "views": 641615,
-     "likes": 28516,
-     "channel": "Danielle Ryan",
-     "published": "2026-11-13",
-     "url": "https://www.youtube.com/shorts/YyCmieoh70U"
+     "title": "Venom vs Poison #gyrussulcus #dharmendrasir #science #education #biology #neet #health #upsc",
+     "views": 884371,
+     "likes": 31704,
+     "comments": 50,
+     "seconds": 107,
+     "channel": "GYRUS SULCUS",
+     "published": "2026-11-27",
+     "url": "https://www.youtube.com/shorts/VftSSyZX45Q"
+    },
+    {
+     "title": "how to adjust default RPM? #shorts",
+     "views": 718028,
+     "likes": 2229,
+     "comments": 25,
+     "seconds": 16,
+     "channel": "Expert Mechanic Shorts",
+     "published": "2026-12-02",
+     "url": "https://www.youtube.com/shorts/HQ0NpqGxmRQ"
     },
     {
      "title": "MATCHING DEFAULT AVATARS!👀✨ #roblox #brookhaven",
-     "views": 583065,
-     "likes": 11630,
+     "views": 658857,
+     "likes": 12828,
+     "comments": 45,
+     "seconds": 47,
      "channel": "bloxxedout",
      "published": "2026-11-21",
      "url": "https://www.youtube.com/shorts/174o776PRF8"
     },
     {
-     "title": "HSR Aha skin vs default outfit animations showcase #hsr #aha #honkaistarrail",
-     "views": 439252,
-     "likes": 13538,
-     "channel": "Nine's Own Wish ",
-     "published": "2026-11-11",
-     "url": "https://www.youtube.com/shorts/ITfQx-UptLI"
+     "title": "#generalknowledge #fact #technology #science #machine #marathiculture #maharashtra",
+     "views": 641580,
+     "likes": 3420,
+     "comments": 11,
+     "seconds": 22,
+     "channel": "Sachin thorve _07",
+     "published": "2026-11-21",
+     "url": "https://www.youtube.com/shorts/8ynk4VTLLhM"
     },
     {
-     "title": "Banco do Brasil em alerta: inadimplência e juros pressionam resultados",
-     "views": 347221,
-     "likes": 18965,
-     "channel": "EBRADI",
-     "published": "2026-11-13",
-     "url": "https://www.youtube.com/shorts/72pB1fgWsmk"
+     "title": "The Default One",
+     "views": 429666,
+     "likes": 12418,
+     "comments": 151,
+     "seconds": 135,
+     "channel": "KirbyFloats",
+     "published": "2026-12-02",
+     "url": "https://www.youtube.com/shorts/vtd237YFy3U"
     },
     {
-     "title": "DARKMATTER DEFAULT LOADOUT!?",
-     "views": 258586,
-     "likes": 6988,
-     "channel": "8sty",
-     "published": "2026-11-09",
-     "url": "https://www.youtube.com/shorts/YmZ72DTDTEE"
+     "title": "UPSC SSC interview mai puchhe gye ..most important gk gs questions answers #gk #gs#viral#short#ssc",
+     "views": 425546,
+     "likes": 10730,
+     "comments": 693,
+     "seconds": 70,
+     "channel": "Moond",
+     "published": "2026-11-21",
+     "url": "https://www.youtube.com/shorts/1BSkA-50f6o"
     },
     {
-     "title": "Hiyuki: New Skin vs Default Skin #wutheringwaves #wuwa #wuwacreator #fyp #wuwacontest38",
-     "views": 205802,
-     "likes": 6495,
-     "channel": "F2pgacha",
-     "published": "2026-11-13",
-     "url": "https://www.youtube.com/shorts/7lJECWpZu-o"
-    },
-    {
-     "title": "the default hood white family archetype #archetypes #hood",
-     "views": 164786,
-     "likes": 7267,
+     "title": "every race has their default nerdy names (male) #archetypes #names",
+     "views": 411943,
+     "likes": 11958,
+     "comments": 289,
+     "seconds": 68,
      "channel": "JEMAREE JAY",
-     "published": "2026-11-20",
-     "url": "https://www.youtube.com/shorts/72KTb6zkwew"
+     "published": "2026-11-18",
+     "url": "https://www.youtube.com/shorts/Sv829dRnL7k"
     },
     {
-     "title": "the default art school teacher archetypes #archetypes #artschool",
-     "views": 161971,
-     "likes": 8383,
-     "channel": "JEMAREE JAY",
-     "published": "2026-11-24",
-     "url": "https://www.youtube.com/shorts/W-dgroFcH90"
+     "title": "15 most important GK questions and answers of Science #facts #facts #generalknowledge",
+     "views": 367179,
+     "likes": 11641,
+     "comments": 18,
+     "seconds": 54,
+     "channel": "Knowledge om ",
+     "published": "2026-11-27",
+     "url": "https://www.youtube.com/shorts/--wAfAWXkgM"
     }
    ],
    "hashtags": [
     {
-     "tag": "#roblox",
+     "tag": "#science",
+     "videos": 16,
+     "channels": 13,
+     "views": 7714094
+    },
+    {
+     "tag": "#generalknowledge",
+     "videos": 13,
+     "channels": 9,
+     "views": 4221185
+    },
+    {
+     "tag": "#fact",
+     "videos": 6,
+     "channels": 3,
+     "views": 2647056
+    },
+    {
+     "tag": "#technology",
+     "videos": 6,
+     "channels": 3,
+     "views": 2647056
+    },
+    {
+     "tag": "#machine",
+     "videos": 6,
+     "channels": 3,
+     "views": 2647056
+    },
+    {
+     "tag": "#marathiculture",
+     "videos": 6,
+     "channels": 3,
+     "views": 2647056
+    },
+    {
+     "tag": "#maharashtra",
+     "videos": 6,
+     "channels": 3,
+     "views": 2647056
+    },
+    {
+     "tag": "#gk",
+     "videos": 6,
+     "channels": 6,
+     "views": 1219129
+    },
+    {
+     "tag": "#upsc",
+     "videos": 4,
+     "channels": 4,
+     "views": 1643879
+    },
+    {
+     "tag": "#education",
+     "videos": 4,
+     "channels": 4,
+     "views": 1350409
+    },
+    {
+     "tag": "#ssc",
      "videos": 3,
      "channels": 3,
-     "views": 1794934
+     "views": 759508
+    },
+    {
+     "tag": "#facts",
+     "videos": 3,
+     "channels": 3,
+     "views": 693183
+    },
+    {
+     "tag": "#quiz",
+     "videos": 3,
+     "channels": 3,
+     "views": 616596
+    },
+    {
+     "tag": "#gkquiz",
+     "videos": 3,
+     "channels": 3,
+     "views": 625341
+    },
+    {
+     "tag": "#marathisciencewala",
+     "videos": 3,
+     "channels": 2,
+     "views": 570544
+    },
+    {
+     "tag": "#usa",
+     "videos": 2,
+     "channels": 2,
+     "views": 3286142
+    },
+    {
+     "tag": "#funny",
+     "videos": 2,
+     "channels": 2,
+     "views": 3245518
+    },
+    {
+     "tag": "#relatable",
+     "videos": 2,
+     "channels": 2,
+     "views": 3214612
+    },
+    {
+     "tag": "#maths",
+     "videos": 2,
+     "channels": 2,
+     "views": 2794923
+    },
+    {
+     "tag": "#biology",
+     "videos": 2,
+     "channels": 2,
+     "views": 1096244
     }
    ],
    "own": [
     {
-     "title": "Coanda Effect: Why a Spoon Swings Into Water #CoandaEffect #FluidDynamics",
-     "views": 1643,
-     "likes": 15,
-     "published": "2026-11-19"
+     "title": "Japan's Green Traffic Lights Are Actually Blue #japan #trafficlight",
+     "views": 1743,
+     "likes": 57,
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Shuffled Books Won't Pull Apart #InterleavedBooks #Friction",
+     "views": 1546,
+     "likes": 24,
+     "published": "2026-11-27"
     },
     {
      "title": "Water Bottle Vortex Makes Water Drain Faster #WaterBottleVortex #KitchenPhysics",
-     "views": 1276,
+     "views": 1283,
      "likes": 13,
      "published": "2026-11-23"
     },
     {
-     "title": "Impulse: Why Catching a Thrown Brick Doesn't Hurt #impulse #momentum",
-     "views": 1250,
-     "likes": 8,
-     "published": "2026-11-18"
+     "title": "Your Hand Warmer Is Secretly Rusting #handwarmer #rust",
+     "views": 1247,
+     "likes": 20,
+     "published": "2026-12-05"
     },
     {
-     "title": "Hammer vs Feather on the Moon: Which Lands First? #Apollo15 #HammerAndFeather",
-     "views": 1243,
-     "likes": 24,
-     "published": "2026-11-17"
+     "title": "Your Fuel Gauge Has a Hidden Arrow #fuelgauge #cartips",
+     "views": 1227,
+     "likes": 9,
+     "published": "2026-12-05"
     },
     {
-     "title": "Static Shock: Why Doorknobs Zap You in Winter #staticelectricity #staticshock",
-     "views": 1188,
-     "likes": 13,
-     "published": "2026-11-17"
+     "title": "Cracker Without Holes Puffs Into a Pillow #kitchenphysics #crackers",
+     "views": 1163,
+     "likes": 21,
+     "published": "2026-11-30"
     },
     {
-     "title": "Why Is Ice Slippery? It's Not Pressure #icephysics #whyiceisslippery",
-     "views": 1161,
-     "likes": 13,
-     "published": "2026-11-18"
-    },
-    {
-     "title": "Raw or Boiled Egg? The Spin Test Never Lies #eggspintest #inertia",
-     "views": 1136,
-     "likes": 34,
-     "published": "2026-11-19"
+     "title": "Ribbed Can Holds, Smooth Can Crumples #everydayobjects #kitchenscience",
+     "views": 1106,
+     "likes": 16,
+     "published": "2026-12-01"
     },
     {
      "title": "Why a Raisin Rises in Sparkling Water #DancingRaisins #SparklingWaterExperiment",
-     "views": 1090,
+     "views": 1097,
      "likes": 13,
      "published": "2026-11-23"
     },
     {
+     "title": "This Match Only Lights on Its Own Box #safetymatch #matches",
+     "views": 1062,
+     "likes": 18,
+     "published": "2026-12-04"
+    },
+    {
      "title": "Frozen Windshield? Why Hot Water Can Crack It #FrozenWindshield #ThermalShock",
-     "views": 1057,
+     "views": 1059,
      "likes": 18,
      "published": "2026-11-22"
     },
     {
      "title": "Starship Landed in Midair. How? #Starship #StarshipFlight15",
-     "views": 1019,
-     "likes": 14,
+     "views": 1027,
+     "likes": 15,
      "published": "2026-11-24"
     },
     {
-     "title": "Paper Bridge Test: How Much Can a Fold Hold? #PaperBridge #CorrugatedCardboard",
-     "views": 989,
+     "title": "A Tiny Hole Keeps Plane Windows Clear #airplanewindow #howitworks",
+     "views": 1012,
      "likes": 8,
-     "published": "2026-11-24"
-    },
-    {
-     "title": "Water Lasts Longer on a Hotter Pan #LeidenfrostEffect #KitchenPhysics",
-     "views": 981,
-     "likes": 9,
-     "published": "2026-11-20"
+     "published": "2026-12-01"
     }
    ]
   }
