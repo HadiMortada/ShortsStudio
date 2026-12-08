@@ -671,26 +671,6 @@
   "createdAt": 1795035180
  },
  {
-  "id": "93a19db6e321",
-  "topic": "Diet Can Floats, Regular Can Sinks",
-  "angle": "Two identical soda cans go into the same tank of water. One bobs at the surface and the other drops to the bottom.",
-  "brief": "Open on two unopened cans of the same brand and size, one regular and one diet, dropped into a clear tank of water at the same moment. First line: \"The diet can floats; the regular sinks.\" The regular can holds about 39 g of dissolved sugar, which makes it a little denser than water. The diet can uses only a pinch of sweetener, so with its small pocket of gas it ends up slightly lighter than water. For the mid-film test, stir lots of salt into the tank so the regular can rises and floats too. Use real footage and keep it to about 30 seconds.",
-  "reason": "Everyone has both cans at home, and the result is visible in the first second, which matches this channel's twin-object buoyancy wins.",
-  "score": 88,
-  "evidence": [],
-  "signal": "This channel's buoyancy twin demo (rising raisin): 1K views",
-  "hashtags": [
-   "#kitchenscience",
-   "#everydayobjects",
-   "#soda",
-   "#density",
-   "#relatable"
-  ],
-  "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
- },
- {
   "id": "7701e3f99386",
   "topic": "Scraped Ribbon Curls, Its Twin Stays Flat",
   "angle": "Two identical gift ribbons: one gets a quick scissor scrape and springs into a tight curl.",
@@ -706,8 +686,8 @@
    "#kitchenscience"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "8f2c3953d49b",
@@ -726,8 +706,8 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "d80c80ca364e",
@@ -745,8 +725,8 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "8bf07b69f7e5",
@@ -769,8 +749,8 @@
    "#satisfying"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "53b96cf637ae",
@@ -801,8 +781,8 @@
    "#science"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "39c76484a6a4",
@@ -820,8 +800,8 @@
    "#satisfying"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "cdfb9d7ee911",
@@ -839,8 +819,8 @@
    "#kitchenphysics"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "bdff560186c5",
@@ -858,8 +838,8 @@
    "#science"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  },
  {
   "id": "5f8ca7553ce9",
@@ -886,7 +866,7 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1796760839,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1796760839
  }
 ]
