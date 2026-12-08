@@ -669,5 +669,224 @@
   "source": "claude",
   "lane": "t5gm1mx",
   "createdAt": 1795035180
+ },
+ {
+  "id": "93a19db6e321",
+  "topic": "Diet Can Floats, Regular Can Sinks",
+  "angle": "Two identical soda cans go into the same tank of water. One bobs at the surface and the other drops to the bottom.",
+  "brief": "Open on two unopened cans of the same brand and size, one regular and one diet, dropped into a clear tank of water at the same moment. First line: \"The diet can floats; the regular sinks.\" The regular can holds about 39 g of dissolved sugar, which makes it a little denser than water. The diet can uses only a pinch of sweetener, so with its small pocket of gas it ends up slightly lighter than water. For the mid-film test, stir lots of salt into the tank so the regular can rises and floats too. Use real footage and keep it to about 30 seconds.",
+  "reason": "Everyone has both cans at home, and the result is visible in the first second, which matches this channel's twin-object buoyancy wins.",
+  "score": 88,
+  "evidence": [],
+  "signal": "This channel's buoyancy twin demo (rising raisin): 1K views",
+  "hashtags": [
+   "#kitchenscience",
+   "#everydayobjects",
+   "#soda",
+   "#density",
+   "#relatable"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "7701e3f99386",
+  "topic": "Scraped Ribbon Curls, Its Twin Stays Flat",
+  "angle": "Two identical gift ribbons: one gets a quick scissor scrape and springs into a tight curl.",
+  "brief": "Open on two identical strips of plastic gift ribbon side by side. One gets pulled over a scissor blade and coils right away. First line: \"The scraped ribbon curls. Its twin doesn't.\" Scraping stretches the plastic on one face only, so that side becomes longer than the other and the strip has to coil. For the mid-film test, scrape the opposite face of the curled ribbon and watch it straighten or curl the other way. Use only neutral, non-religious gift wrap and keep it to about 30 seconds.",
+  "reason": "It's gift-wrapping season, and it answers a hidden 'why' behind something people do every year without thinking about it.",
+  "score": 84,
+  "evidence": [],
+  "signal": "Gift Shorts in the data: 8.4M and 4.6M views in the last 3 weeks",
+  "hashtags": [
+   "#giftwrapping",
+   "#everydayobjects",
+   "#lifehacks",
+   "#kitchenscience"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "8f2c3953d49b",
+  "topic": "Soaped Half of the Mirror Stays Clear",
+  "angle": "Hot shower steam fogs a mirror except for one half that was wiped with a drop of dish soap.",
+  "brief": "Open on a bathroom mirror split down the middle with tape. The left half was wiped with a little dish soap and the right half is untouched. Steam rolls in and only the right half fogs. First line: \"The soaped half of the mirror stays clear.\" Fog is millions of tiny droplets that scatter light. Soap lowers the surface tension, so the water spreads into a thin clear film. For the mid-film test, take two pairs of glasses (one soaped) from a cold windowsill and breathe on both.",
+  "reason": "Foggy mirrors and glasses are a daily winter annoyance, and the clear-versus-fogged split is obvious within seconds.",
+  "score": 81,
+  "evidence": [],
+  "signal": "",
+  "hashtags": [
+   "#everydayobjects",
+   "#kitchenscience",
+   "#winter",
+   "#relatable",
+   "#lifehacks"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "d80c80ca364e",
+  "topic": "Gift Wrap Tears Straight One Way Only",
+  "angle": "The same sheet of wrapping paper rips in a clean straight line one way and a jagged mess when turned sideways.",
+  "brief": "Open on two squares cut from the same roll of wrapping paper, one turned 90 degrees. Both get torn at once: one rips in a neat line and the other zigzags. First line: \"This sheet tears straight. Turned sideways, it doesn't.\" At the paper mill, the fibers line up in the direction the machine runs, so a tear follows them easily one way and has to cross them the other way. For the mid-film test, lay two strips cut in different directions on water and watch them curl differently. Use real paper footage and avoid any religious prints.",
+  "reason": "The holiday wrapping rush makes this instantly relatable, and it reveals a hidden structure in something people handle all month.",
+  "score": 79,
+  "evidence": [],
+  "signal": "Gift Shorts in the data: 8.4M and 4.6M views in the last 3 weeks",
+  "hashtags": [
+   "#giftwrapping",
+   "#everydayobjects",
+   "#paper",
+   "#lifehacks"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "8bf07b69f7e5",
+  "topic": "Ice Cream Scoops That Seem to Swap Flavors",
+  "angle": "Rub a chocolate scoop against a vanilla scoop and each seems to end up coated in the other flavor.",
+  "brief": "Open on a chocolate scoop and a vanilla scoop that slide past each other once and come apart, each wearing a patch of the other flavor. First line: \"These two scoops look like they swapped.\" They didn't actually mix. Each scoop tears off the other's overhanging edge and presses it onto itself, so they are 'taking bites out of each other.' For the mid-film test, use slow-motion close-ups of a second swipe to show the chunks being gouged off rather than blending.",
+  "reason": "It's a recently viral 'impossible' trick with a satisfying explanation and a strong twin-object visual.",
+  "score": 77,
+  "evidence": [
+   {
+    "title": "Chemical engineer breaks down the science behind the 'impossible' ice cream transfer trick",
+    "url": "https://www.upworthy.com/scientist-explains-the-physics-of-the-viral-ice-cream-transfer-mystery/?nb=1"
+   }
+  ],
+  "signal": "Viral trick explained by a chemical engineer, March 2026",
+  "hashtags": [
+   "#kitchenscience",
+   "#icecream",
+   "#kitchenphysics",
+   "#satisfying"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "53b96cf637ae",
+  "topic": "How Do You Grab Dirt From a Tiny Asteroid?",
+  "angle": "China's Tianwen-2 just sampled a rock only about 20 meters wide, where a gentle push can send you floating away.",
+  "brief": "Open on two trays of sand. One sits on the table (Earth) and the other hangs from a string (the tiny asteroid). A spoon scoops the fixed tray easily but just shoves the hanging tray away. First line: \"China just grabbed dirt from a tiny asteroid.\" On December 5, 2026, Tianwen-2 collected its first sample from Kamoʻoalewa, the smallest object anyone has tried to sample. Gravity there is so weak that the probe had to touch down, grab material and lift off without pushing itself away. For the mid-film test, show a quick tap with sticky tape picking grains off the swinging tray without moving it. End on the capsule's planned landing in the Gobi Desert in late 2027.",
+  "reason": "It's this week's space news explained with a household analogy, the same pattern as this channel's Starship-catch film.",
+  "score": 75,
+  "evidence": [
+   {
+    "title": "Tianwen-2 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tianwen-2"
+   },
+   {
+    "title": "Tianwen-2 lands autonomously from 30 meters above surface, collects samples and lifts off",
+    "url": "https://biz.heraldcorp.com/article/10960401"
+   },
+   {
+    "title": "Tianwen-2 arrives at target asteroid Kamoʻoalewa",
+    "url": "https://www.astronomy.com/space-exploration/tianwen-2-arrives-at-target-asteroid-kamo%CA%BBoalewa/"
+   }
+  ],
+  "signal": "News: Tianwen-2 collected its first asteroid sample on Dec 5, 2026",
+  "hashtags": [
+   "#space",
+   "#tianwen2",
+   "#asteroid",
+   "#science"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "39c76484a6a4",
+  "topic": "The Candle That Relights Through Its Smoke",
+  "angle": "Two candles are blown out, and one reignites when a flame touches only its rising smoke, from a few centimeters away.",
+  "brief": "Open on two identical plain candles blown out at the same moment. A lit match is held in the smoke above one of them and the flame jumps down the trail to the wick. First line: \"This candle relights without touching the flame.\" The 'smoke' right after blowing out is mostly wax vapor, which is still fuel, so the fire travels down it like a fuse. For the mid-film test, wait about ten seconds and try the second candle: the vapor has stopped rising and nothing happens. Keep the scene neutral, with no religious or holiday-ritual candles.",
+  "reason": "Fire seeming to jump through the air is a strong stop-the-scroll moment, and candles are everywhere this month.",
+  "score": 73,
+  "evidence": [],
+  "signal": "",
+  "hashtags": [
+   "#candle",
+   "#kitchenscience",
+   "#everydayobjects",
+   "#satisfying"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "cdfb9d7ee911",
+  "topic": "A Pinch of Salt Lets String Lift Ice",
+  "angle": "Two ice cubes each get a string laid across them, and only the salted one can be lifted out of the glass.",
+  "brief": "Open on two glasses, each with one ice cube and a wet string draped across the top. One cube gets a pinch of salt. First line: \"This string lifts an ice cube.\" Salt lowers the melting point, so the surface melts briefly and then refreezes around the string. For the mid-film test, try to lift the unsalted cube: the string slides off. Then lift the salted one cleanly out of the glass. Link it to why roads get salted in winter.",
+  "reason": "It's a twin-object demo with a clear 'how?' payoff and a natural winter-road connection.",
+  "score": 71,
+  "evidence": [],
+  "signal": "",
+  "hashtags": [
+   "#kitchenscience",
+   "#ice",
+   "#winter",
+   "#kitchenphysics"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "bdff560186c5",
+  "topic": "Round Paper Columns Hold Books, Square Ones Buckle",
+  "angle": "Two sheets of the same paper are rolled and folded into columns, and only the round one holds up a stack of books.",
+  "brief": "Open on two columns made from identical printer paper, one rolled into a tube and one folded into a square. Books are stacked on each. First line: \"The round paper column holds; the square buckles.\" A circle spreads the weight evenly all the way around, while the flat sides of a square bow outward and collapse. For the mid-film test, add a triangular column and then keep stacking books on the round one until it finally crumples.",
+  "reason": "Paper strength tests already work on this channel, and a growing book stack builds suspense to the end.",
+  "score": 69,
+  "evidence": [],
+  "signal": "",
+  "hashtags": [
+   "#paperchallenge",
+   "#everydayobjects",
+   "#engineering",
+   "#science"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "5f8ca7553ce9",
+  "topic": "The Tiny Hole Under Every Padlock",
+  "angle": "Water poured into a padlock's keyhole drains straight out a tiny hole underneath, a feature most people never notice.",
+  "brief": "Open on two identical padlocks, one with its bottom hole taped over. Water is poured onto both and only the open one drips out underneath. First line: \"Every padlock has a hidden drain.\" Outdoor locks get rained on, and water trapped inside can rust the parts or freeze and jam the mechanism, so the hole lets it run out. The same hole is also a handy spot for adding lubricant. For the mid-film test, shake both locks: water rattles inside the taped one.",
+  "reason": "It's a design secret hiding in plain sight, the same pattern as this channel's traffic-light and cracker films.",
+  "score": 66,
+  "evidence": [
+   {
+    "title": "30 Mind-Blowing Hidden Features of Everyday Objects",
+    "url": "https://www.aol.com/30-mind-blowing-hidden-features-214500339.html"
+   },
+   {
+    "title": "Most People Don't Know About These 50 Hidden Features In Things Of Everyday Use",
+    "url": "https://boredpanda.com/hidden-features-everyday-items"
+   }
+  ],
+  "signal": "Hidden-feature lists of everyday objects cite the padlock drain hole",
+  "hashtags": [
+   "#everydayobjects",
+   "#hiddenfeatures",
+   "#design",
+   "#lifehacks"
+  ],
+  "source": "claude",
+  "createdAt": 1796760839,
+  "lane": "t6zbmxb"
  }
 ]
