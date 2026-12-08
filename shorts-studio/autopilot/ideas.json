@@ -669,5 +669,215 @@
   "source": "claude",
   "lane": "t5gm1mx",
   "createdAt": 1795035180
+ },
+ {
+  "id": "cb169f3c4d66",
+  "topic": "Ice Melts Slower in Salt Water",
+  "angle": "Two identical ice cubes go into two clear glasses. The one in plain water vanishes first, the opposite of what most people expect.",
+  "brief": "Open on two identical glasses and two identical ice cubes, with a few drops of food colouring on each cube. First line: \"The ice in salt water melts last.\" In the middle, the coloured meltwater visibly sinks in the fresh glass and stays as a layer on top in the salty glass. Explain that cold fresh meltwater sinks and gets replaced by warmer water, while in salt water it floats and shields the cube. Keep it to about 30 seconds, using real footage.",
+  "reason": "It goes against the 'salt melts ice' rule people know from icy roads, so viewers stop scrolling to see why.",
+  "score": 88,
+  "evidence": [],
+  "signal": "Matches this channel's best format: twin-object fluid demos (raisin, vortex ~1K each). #science is behind 7.7M views in the data.",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#kitchenscience",
+   "#generalknowledge",
+   "#education"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "8a8a910e7ddc",
+  "topic": "Diet Can Floats, Regular Can Sinks",
+  "angle": "Two same-size soda cans go into a tub of water. One bobs at the surface and the other drops to the bottom.",
+  "brief": "Open on two unbranded cans of the same size dropped into a clear tub at the same moment. First line: \"Same can, but only one floats.\" The middle test: stir salt into the water until the sunken regular can slowly rises. Explain that the sugar in regular soda makes the can denser than water, while the tiny amount of sweetener in diet soda doesn't. About 31 seconds, real footage.",
+  "reason": "It's an instant visual mystery using something in almost every fridge, and the second test answers it on screen.",
+  "score": 85,
+  "evidence": [],
+  "signal": "Buoyancy twin demo, like this channel's 'Why a Raisin Rises' (1K views)",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#facts",
+   "#kitchenscience",
+   "#generalknowledge"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "e2a66bd5fa11",
+  "topic": "Soap Makes Pepper Run Away",
+  "angle": "Two bowls of water with pepper sprinkled on top. A plain finger does nothing, and a soapy finger sends the pepper rushing to the edges.",
+  "brief": "Open on two identical bowls with black pepper floating on the water. First line: \"The pepper flees from one finger.\" Dip a plain finger first and nothing happens. Then dip a finger touched to dish soap and the pepper scatters at once. Explain that soap lowers the surface tension where it touches, so the stronger surface tension around the edge pulls the pepper outward. About 30 seconds.",
+  "reason": "It's a famous viral kitchen demo with a satisfying, instant change and a surprising reason behind it.",
+  "score": 82,
+  "evidence": [
+   {
+    "title": "Viral Hand-Washing Experiment With Pepper and Water Shows Kids the Power of Using Soap",
+    "url": "https://www.theepochtimes.com/article/viral-hand-washing-experiment-with-pepper-and-water-shows-kids-the-power-of-using-soap-3273495"
+   }
+  ],
+  "signal": "The pepper-and-soap demo has already gone viral as a handwashing experiment",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#education",
+   "#kitchenscience",
+   "#generalknowledge"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "0efccf532aef",
+  "topic": "Those Lines on Your Rear Window Are Heaters",
+  "angle": "Two frosted car windows. On one, frost melts off in neat stripes along the thin lines.",
+  "brief": "Open on a frosted rear windshield next to a frosted side window. First line: \"These thin lines melt the frost.\" Show stripes of clear glass appearing along the lines while the side window stays white. Then show a close-up of the lines and the defrost button. Explain that they are printed electrical heating elements: current runs through them and warms the glass. About 31 seconds, real footage.",
+  "reason": "It's a hidden-design reveal about something drivers see every winter morning, with a seasonal hook for December frost.",
+  "score": 80,
+  "evidence": [],
+  "signal": "Hidden-design pattern behind this channel's top film, Japan's traffic lights (2K views)",
+  "hashtags": [
+   "#cartips",
+   "#science",
+   "#fact",
+   "#technology",
+   "#generalknowledge"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "eaa7838a1a64",
+  "topic": "Punch It and It's Solid",
+  "angle": "Two bowls of the same cornstarch mix. A slow finger sinks in, and a fast punch bounces off.",
+  "brief": "Open on two identical bowls of cornstarch and water side by side. First line: \"Punch it and it turns solid.\" A finger slowly sinks into one bowl while a fist bounces off the other. In the middle, squeeze a handful into a ball that holds its shape until you stop squeezing, then it melts through your fingers. Explain that it's a shear-thickening fluid: sudden force jams the starch grains together. About 32 seconds.",
+  "reason": "It flips between liquid and solid on camera, which is very rewatchable, and the twin bowls make the contrast clear.",
+  "score": 78,
+  "evidence": [],
+  "signal": "Matches the channel's winning 'simple fluid tricks' category",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#facts",
+   "#kitchenscience",
+   "#education"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "5f600197cfd3",
+  "topic": "Lift an Ice Cube With Just a String",
+  "angle": "Two ice cubes with a string laid across each. Salt on one cube lets the string lift it right out of the glass.",
+  "brief": "Open on two glasses of water with an ice cube and a loose string on each. First line: \"Salt lets this string lift ice.\" Sprinkle salt on one, wait, then lift. One cube rises with the string and the other string slips off. Explain that salt lowers the freezing point, the surface melts, and then the water refreezes around the string. Link it to salted winter roads. About 30 seconds.",
+  "reason": "It looks like a magic trick, ties in to winter road salt, and pays off at the end.",
+  "score": 76,
+  "evidence": [
+   {
+    "title": "Think you know winter? Let's clear up these common myths",
+    "url": "https://www.theweathernetwork.com/en/news/weather/seasonal/common-winter-myths-debunked-ahead-of-first-day-of-winter"
+   }
+  ],
+  "signal": "Seasonal winter-salt angle; the winter-myth roundups are evergreen December content",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#generalknowledge",
+   "#kitchenscience",
+   "#education"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "e4037000ed0b",
+  "topic": "You Can't Crush an Egg in Your Fist",
+  "angle": "Two identical eggs. A light tap on the bowl cracks one, and a full-strength squeeze can't break the other.",
+  "brief": "Open with one egg tapped on a bowl rim, cracking instantly, next to a hand squeezing an identical egg end to end without breaking it. First line: \"This egg survives a full squeeze.\" The middle test: carefully stand on a carton of eggs. Explain that the egg's curved arch shape spreads even pressure across the whole shell, while a sharp edge concentrates force on one spot. About 31 seconds. Note: the hand must be ring-free and the squeeze even.",
+  "reason": "A strength test with suspense, where the viewer expects a mess and gets a surprise.",
+  "score": 74,
+  "evidence": [],
+  "signal": "Matches the channel's 'strength tests' category (paper bridge, ribbed can)",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#facts",
+   "#generalknowledge",
+   "#education"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "a96f9a58c4b4",
+  "topic": "The Candle-Under-a-Glass Myth",
+  "angle": "The water rises when a glass covers a candle, but not mainly because the oxygen gets used up.",
+  "brief": "Open on two plates of coloured water, each with a tealight. Cover one with a glass. The flame dies and the water climbs inside. First line: \"It's not the oxygen being used up.\" The middle test: a glass with several candles makes the water rise much higher, which oxygen alone can't explain. Explain that the flame heats the air, the hot air cools and contracts after the flame goes out, and the lower pressure lets the water get pushed in. About 33 seconds.",
+  "reason": "It overturns a school-textbook explanation, and myth-busting drives watch time.",
+  "score": 72,
+  "evidence": [],
+  "signal": "Myth-busting format; science myth Short 'Achaar' got 1.1M views in the data",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#generalknowledge",
+   "#education",
+   "#gk"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "e321229634b0",
+  "topic": "Baking Soda Turns Turmeric Red",
+  "angle": "Two yellow turmeric spots. One drop of baking-soda water turns one of them blood red.",
+  "brief": "Open on two identical turmeric-yellow spots on white paper. First line: \"One drop turns turmeric red.\" Drip baking-soda solution on one and it turns red-brown, then add lemon juice and it goes back to yellow. Explain that curcumin is a natural pH indicator that changes colour in basic (alkaline) solutions. About 30 seconds, real footage.",
+  "reason": "A dramatic colour change using an everyday spice, which appeals strongly to the big Indian GK and science audience in the data.",
+  "score": 70,
+  "evidence": [],
+  "signal": "Indian GK/science Shorts dominate the data (#generalknowledge 4.2M, #upsc 1.6M)",
+  "hashtags": [
+   "#science",
+   "#generalknowledge",
+   "#gk",
+   "#fact",
+   "#kitchenscience"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "5be8429490d1",
+  "topic": "Pinecones Close When They Get Wet",
+  "angle": "Two open pinecones. Dunk one in water and it clamps shut like a fist.",
+  "brief": "Open on two identical open pinecones, one going into a bowl of water. First line: \"This pinecone closes itself in water.\" Use a time-lapse in the middle as the wet cone tightens while its twin stays open, then dries and reopens. Explain that the two layers of each scale absorb water differently, so the scale bends, and that this keeps the seeds in during wet weather. About 32 seconds.",
+  "reason": "A natural object 'moves on its own'. It's a seasonal winter-decoration object and adds variety to the subjects.",
+  "score": 66,
+  "evidence": [],
+  "signal": "",
+  "hashtags": [
+   "#science",
+   "#fact",
+   "#facts",
+   "#biology",
+   "#generalknowledge"
+  ],
+  "source": "claude",
+  "createdAt": 1796733183,
+  "lane": "t6zbmxb"
  }
 ]
