@@ -1111,5 +1111,17 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-05T15:00+02:00#t5v2oo5"
+ },
+ {
+  "jobId": "7df47576234c5fd3c80ea4ae1734596e",
+  "topic": "Scraped Ribbon Curls, Its Twin Stays Flat",
+  "angle": "Two identical gift ribbons: one gets a quick scissor scrape and springs into a tight curl.",
+  "brief": "Open on two identical strips of plastic gift ribbon side by side. One gets pulled over a scissor blade and coils right away. First line: \"The scraped ribbon curls. Its twin doesn't.\" Scraping stretches the plastic on one face only, so that side becomes longer than the other and the strip has to coil. For the mid-film test, scrape the opposite face of the curled ribbon and watch it straighten or curl the other way. Use only neutral, non-religious gift wrap and keep it to about 30 seconds.",
+  "reason": "It's gift-wrapping season, and it answers a hidden 'why' behind something people do every year without thinking about it.",
+  "evidence": [],
+  "createdAt": 1796762687.2166293,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-08T22:30+02:00#t6zbmxb"
  }
 ]
