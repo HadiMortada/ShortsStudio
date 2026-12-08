@@ -669,43 +669,5 @@
   "source": "claude",
   "lane": "t5gm1mx",
   "createdAt": 1795035180
- },
- {
-  "id": "cf7e394aedc6",
-  "topic": "Coin Disappears When You Fill the Glass",
-  "angle": "Add water and the coin vanishes.",
-  "brief": "Two identical glasses stand on two coins. Pour water into one, and from the side its coin disappears while the empty glass still shows its coin. Animated light rays show why: light leaving the coin bends at the water's surface and reflects off the glass wall (total internal reflection), so it never reaches your eye from the side. Finish by looking straight down to show the coin was there all along.",
-  "reason": "It looks like a magic trick, it's simple to try at home with a glass and a coin, and the payoff is instant.",
-  "score": 86,
-  "evidence": [],
-  "signal": "Channel's own household-object Shorts lead its views (top film 2K)",
-  "hashtags": [
-   "#refraction",
-   "#opticalillusion",
-   "#lightphysics",
-   "#scienceexperiment"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1795816460
- },
- {
-  "id": "45a4b71c52af",
-  "topic": "Water Lasts Longer on the Hotter Pan",
-  "angle": "The hotter pan keeps the water drop longer.",
-  "brief": "Two identical pans side by side: on the warm pan a drop of water hisses and boils off in a moment, while on the much hotter pan the drop beads up and skates around for a long time. Show the Leidenfrost effect: below the drop, a thin layer of vapor forms a cushion that holds it off the metal and slows the heat getting in. Add a short safety line about hot pans and end on the drop gliding across the hotter pan.",
-  "reason": "It breaks the obvious rule that hotter means faster, and people see it happen in their own kitchens.",
-  "score": 84,
-  "evidence": [],
-  "signal": "Fits the channel's 'objects behave opposite to intuition' pattern",
-  "hashtags": [
-   "#LeidenfrostEffect",
-   "#kitchenphysics",
-   "#physics",
-   "#cookingscience"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1795816460
  }
 ]
