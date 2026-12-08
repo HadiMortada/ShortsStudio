@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "domain": "Physics in everyday life",
   "audience": "General audience",
   "language": "Arabic",
@@ -62,7 +62,7 @@
     {
       "id": "t6zbmxb",
       "name": "Default",
-      "domain": "",
+      "domain": "Science and general knowledge",
       "audience": "General audience",
       "language": "English",
       "tone": "Clear, engaging and factual",
