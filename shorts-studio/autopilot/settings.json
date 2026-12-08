@@ -60,53 +60,6 @@
   },
   "topics": [
     {
-      "id": "main",
-      "name": "Physics in everyday life",
-      "domain": "Physics in everyday life, Technology and inventions",
-      "audience": "General audience",
-      "language": "English",
-      "tone": "Clear, engaging and factual",
-      "seconds": 45,
-      "voice": "auto",
-      "days": [
-        6
-      ],
-      "times": [
-        "09:00"
-      ],
-      "publish": true,
-      "privacy": "public",
-      "instagram": [],
-      "youtube": ""
-    },
-    {
-      "id": "t5v2oo5",
-      "name": "The hidden story behind everyday things",
-      "domain": "The hidden story behind everyday things",
-      "audience": "General audience",
-      "language": "English",
-      "tone": "Clear, engaging and factual",
-      "seconds": 45,
-      "voice": "auto",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "times": [
-        "15:00",
-        "21:00"
-      ],
-      "publish": true,
-      "privacy": "public",
-      "instagram": [],
-      "youtube": ""
-    },
-    {
       "id": "t6zbmxb",
       "name": "Default",
       "domain": "",
@@ -125,7 +78,7 @@
         6
       ],
       "times": [
-        "18:00"
+        "14:30"
       ],
       "publish": false,
       "privacy": "public",
