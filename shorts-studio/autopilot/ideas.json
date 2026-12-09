@@ -727,44 +727,6 @@
   "createdAt": 1796760839
  },
  {
-  "id": "39c76484a6a4",
-  "topic": "The Candle That Relights Through Its Smoke",
-  "angle": "Two candles are blown out, and one reignites when a flame touches only its rising smoke, from a few centimeters away.",
-  "brief": "Open on two identical plain candles blown out at the same moment. A lit match is held in the smoke above one of them and the flame jumps down the trail to the wick. First line: \"This candle relights without touching the flame.\" The 'smoke' right after blowing out is mostly wax vapor, which is still fuel, so the fire travels down it like a fuse. For the mid-film test, wait about ten seconds and try the second candle: the vapor has stopped rising and nothing happens. Keep the scene neutral, with no religious or holiday-ritual candles.",
-  "reason": "Fire seeming to jump through the air is a strong stop-the-scroll moment, and candles are everywhere this month.",
-  "score": 73,
-  "evidence": [],
-  "signal": "",
-  "hashtags": [
-   "#candle",
-   "#kitchenscience",
-   "#everydayobjects",
-   "#satisfying"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1796760839
- },
- {
-  "id": "cdfb9d7ee911",
-  "topic": "A Pinch of Salt Lets String Lift Ice",
-  "angle": "Two ice cubes each get a string laid across them, and only the salted one can be lifted out of the glass.",
-  "brief": "Open on two glasses, each with one ice cube and a wet string draped across the top. One cube gets a pinch of salt. First line: \"This string lifts an ice cube.\" Salt lowers the melting point, so the surface melts briefly and then refreezes around the string. For the mid-film test, try to lift the unsalted cube: the string slides off. Then lift the salted one cleanly out of the glass. Link it to why roads get salted in winter.",
-  "reason": "It's a twin-object demo with a clear 'how?' payoff and a natural winter-road connection.",
-  "score": 71,
-  "evidence": [],
-  "signal": "",
-  "hashtags": [
-   "#kitchenscience",
-   "#ice",
-   "#winter",
-   "#kitchenphysics"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1796760839
- },
- {
   "id": "bdff560186c5",
   "topic": "Round Paper Columns Hold Books, Square Ones Buckle",
   "angle": "Two sheets of the same paper are rolled and folded into columns, and only the round one holds up a stack of books.",
