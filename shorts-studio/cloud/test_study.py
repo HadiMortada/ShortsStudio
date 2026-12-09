@@ -24,8 +24,9 @@ VIEWS = {'top': [
     {'title': 'Spoon in the stream', 'views': 100_000, 'likes': 0, 'seconds': 0, 'channel': 'D',
      'published': '2026-12-06', 'url': 'https://www.youtube.com/shorts/ddddddddddd'}]}
 ANSWER = {'findings': ['4 of 4 open on real footage of the object', '3 of 4 are under 22 seconds'],
-          'blueprint': ['Open on the object already doing the surprising thing', 'Keep it under 22 seconds', ''],
-          'titleExample': 'The swirled bottle empties first', 'bestSeconds': 20}
+          'blueprint': ['Open on the object already doing the surprising thing', 'Keep it under 22 seconds', '',
+                        'On-screen text: one bold caption box with the first line'],
+          'titleExample': 'The swirled bottle empties first', 'relevant': True}
 
 
 class StudyTests(unittest.TestCase):
@@ -57,12 +58,18 @@ class StudyTests(unittest.TestCase):
         self.assertIn('30.0 likes per 1,000 views, 21 s long', prompt)
         self.assertIn('Never copy anyone', prompt)
         self.assertEqual(result['blueprint'], ['Open on the object already doing the surprising thing', 'Keep it under 22 seconds'])
-        self.assertEqual(result['bestSeconds'], 20)
+        self.assertTrue(result['relevant'])
+        self.assertIn('automatic word-by-word captions', prompt)  # never a second copy of the captions
+        self.assertIn('animated motion graphics', prompt)
         self.assertEqual(len(result['studied']), 4)
         block = study.study_block({**result}, 'Claude')
         self.assertIn('Claude studied 4 of them just now', block)
         self.assertIn('- Keep it under 22 seconds', block)
         self.assertIn('never copy their content', block)
+        self.assertIn("lessons or the rules above, those win", block)
+        self.assertNotIn('caption box', block)  # caption advice is dropped: our films already have captions
+        off = study.study_block({**result, 'relevant': False}, 'Claude')
+        self.assertIn('not about this subject, so only their general format applies', off)
 
     def test_nothing_to_study_or_a_failed_answer_changes_nothing(self):
         async def ask(prompt, images):
@@ -130,3 +137,19 @@ class StudyTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class CaptionTests(unittest.TestCase):
+    def test_the_writer_never_puts_a_second_copy_of_the_captions_on_screen(self):
+        from production import author_prompt
+        prompt = author_prompt('Candles', 30)
+        self.assertIn('Never show the narration as on-screen text anywhere else', prompt)
+        self.assertIn('a second copy of the captions', prompt)
+
+    def test_a_long_concept_note_is_trimmed_instead_of_failing_the_film(self):
+        # Seen in a real run: "direction: String should have at most 1500 characters" failed a finished film.
+        from production import parse_design
+        from test_production import design
+        film = parse_design(json.dumps({**design(), 'direction': 'A dark macro tabletop. ' * 120}))
+        self.assertLessEqual(len(film['direction']), 1500)
+        self.assertTrue(film['direction'].endswith('…'))

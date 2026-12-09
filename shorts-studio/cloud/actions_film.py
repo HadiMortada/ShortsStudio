@@ -605,6 +605,9 @@ async def create(args, *, author, review, render, writers=None, now=None, choose
         if saved and saved[1]:
             # The first try at this post time already chose its idea: keep that one.
             idea = next((x for x in pool if x.get('topic') == saved[1].get('topic')), None)
+        elif saved:
+            # The saved film did not record its topic: it is about its own title, not the top idea.
+            idea = None
         elif not saved:
             # Before making the film, the AI studies the latest numbers: it names the mistakes and fixes,
             # picks the idea most likely to get views, deletes the ones people are not interested in,
@@ -788,6 +791,10 @@ async def create(args, *, author, review, render, writers=None, now=None, choose
                              if publish and options['privacy'] == 'public' else None}
     if automation is not None and (idea or saved) and ready:
         automation.remember({'jobId': job_id, **topic, 'createdAt': time.time(), 'state': 'ready', 'writer': used})
+        (out / 'topic.json').write_text(json.dumps(topic, ensure_ascii=False))
+    elif automation is not None and idea and topic and not (out / 'topic.json').exists():
+        # The film did not finish: keep which idea it was, so a retry that reuses its saved design
+        # posts it as that idea (and takes the right one off Up next).
         (out / 'topic.json').write_text(json.dumps(topic, ensure_ascii=False))
     if automation is not None:
         entries = automation.history()
