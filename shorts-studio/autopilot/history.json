@@ -1123,5 +1123,17 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-08T22:30+02:00#t6zbmxb"
+ },
+ {
+  "jobId": "4cf5c309a15bc5b81992d8285a78efbe",
+  "topic": "A Pinch of Salt Lets String Lift Ice",
+  "angle": "Two ice cubes each get a string laid across them, and only the salted one can be lifted out of the glass.",
+  "brief": "Open on two glasses, each with one ice cube and a wet string draped across the top. One cube gets a pinch of salt. First line: \"This string lifts an ice cube.\" Salt lowers the melting point, so the surface melts briefly and then refreezes around the string. For the mid-film test, try to lift the unsalted cube: the string slides off. Then lift the salted one cleanly out of the glass. Link it to why roads get salted in winter.",
+  "reason": "It is a twin-object kitchen demo where one copy does the impossible (the string lifts the ice), the same format as the two best films at 1282.9–1562.0 views/day, with a natural mid-film retest and an everyday winter payoff.",
+  "evidence": [],
+  "createdAt": 1796847048.3289554,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-09T22:30+02:00#t6zbmxb"
  }
 ]
