@@ -1135,5 +1135,22 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-09T22:30+02:00#t6zbmxb"
+ },
+ {
+  "jobId": "1414fa38c6d5f79168c6d65c128c857a",
+  "topic": "Ice Cream Scoops That Seem to Swap Flavors",
+  "angle": "Rub a chocolate scoop against a vanilla scoop and each seems to end up coated in the other flavor.",
+  "brief": "Open on a chocolate scoop and a vanilla scoop that slide past each other once and come apart, each wearing a patch of the other flavor. First line: \"These two scoops look like they swapped.\" They didn't actually mix. Each scoop tears off the other's overhanging edge and presses it onto itself, so they are 'taking bites out of each other.' For the mid-film test, use slow-motion close-ups of a second swipe to show the chunks being gouged off rather than blending.",
+  "reason": "It's a recently viral 'impossible' trick with a satisfying explanation and a strong twin-object visual.",
+  "evidence": [
+   {
+    "title": "Chemical engineer breaks down the science behind the 'impossible' ice cream transfer trick",
+    "url": "https://www.upworthy.com/scientist-explains-the-physics-of-the-viral-ice-cream-transfer-mystery/?nb=1"
+   }
+  ],
+  "createdAt": 1796933345.929724,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-10T22:30+02:00#t6zbmxb"
  }
 ]
