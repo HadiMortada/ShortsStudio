@@ -671,30 +671,6 @@
   "createdAt": 1795035180
  },
  {
-  "id": "8bf07b69f7e5",
-  "topic": "Ice Cream Scoops That Seem to Swap Flavors",
-  "angle": "Rub a chocolate scoop against a vanilla scoop and each seems to end up coated in the other flavor.",
-  "brief": "Open on a chocolate scoop and a vanilla scoop that slide past each other once and come apart, each wearing a patch of the other flavor. First line: \"These two scoops look like they swapped.\" They didn't actually mix. Each scoop tears off the other's overhanging edge and presses it onto itself, so they are 'taking bites out of each other.' For the mid-film test, use slow-motion close-ups of a second swipe to show the chunks being gouged off rather than blending.",
-  "reason": "It's a recently viral 'impossible' trick with a satisfying explanation and a strong twin-object visual.",
-  "score": 77,
-  "evidence": [
-   {
-    "title": "Chemical engineer breaks down the science behind the 'impossible' ice cream transfer trick",
-    "url": "https://www.upworthy.com/scientist-explains-the-physics-of-the-viral-ice-cream-transfer-mystery/?nb=1"
-   }
-  ],
-  "signal": "Viral trick explained by a chemical engineer, March 2026",
-  "hashtags": [
-   "#kitchenscience",
-   "#icecream",
-   "#kitchenphysics",
-   "#satisfying"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1796760839
- },
- {
   "id": "53b96cf637ae",
   "topic": "How Do You Grab Dirt From a Tiny Asteroid?",
   "angle": "China's Tianwen-2 just sampled a rock only about 20 meters wide, where a gentle push can send you floating away.",
