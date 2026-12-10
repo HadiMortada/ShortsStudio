@@ -20,6 +20,7 @@ from urllib.request import Request, urlopen
 
 VIDEO_ID = re.compile(r'(?:shorts/|v=|youtu\.be/)([\w-]{11})')
 MAX_WINNERS = 8
+CAPTION_ADVICE = re.compile(r'caption|subtitle|on-screen text|text on screen|burned.in text|text box', re.I)
 TILE = (270, 480)  # each preview in the contact sheet (portrait, like a Short)
 
 
@@ -105,9 +106,16 @@ style. Count how many of them share each pattern (e.g. "6 of 8 open on real foot
 Then write the blueprint our next film should follow to be made the same way.
 Rules: copy only the format. Never copy anyone's script, characters, footage, music, logo or title.
 If the pictures are too small to judge something, say so instead of guessing.
-Return ONLY JSON: {{"findings": [up to 6 short patterns with counts], "blueprint": [up to 6 concrete
-instructions for our film: the first second, length, title, visual style, pace, on-screen text],
-"titleExample": one example title for our own film in that style, "bestSeconds": a length in seconds or null}}'''
+What OUR films are, so the blueprint fits them: animated motion graphics (with real archive photos when
+useful), not camera footage, so turn what you see into what animation can do (e.g. a large realistic
+drawing of the object already moving). Our films already get automatic word-by-word captions of the
+narration, so never ask for subtitles, caption boxes or text that repeats the narration. The length is
+decided by our channel's own numbers, so do not give one.
+If most of these Shorts are not about this subject, set "relevant" to false and keep the blueprint to
+general format patterns (the first second and the pace).
+Return ONLY JSON: {{"relevant": true or false, "findings": [up to 6 short patterns with counts],
+"blueprint": [up to 5 concrete instructions for our film: the first second, title, visual style, pace],
+"titleExample": one example title for our own film in that style}}'''
 
 
 def clean_study(raw, found):
@@ -118,16 +126,13 @@ def clean_study(raw, found):
     def items(key, limit):
         value = raw.get(key)
         return [text(x, 240) for x in (value if isinstance(value, list) else []) if isinstance(x, str) and x.strip()][:limit]
-    blueprint = items('blueprint', 6)
+    # Our films already carry the captions: advice to add subtitles would put them on screen twice.
+    blueprint = [x for x in items('blueprint', 6) if not CAPTION_ADVICE.search(x)][:5]
     if not blueprint:
         raise ValueError('The study has no blueprint')
-    try:
-        best = int(raw.get('bestSeconds')) if raw.get('bestSeconds') is not None else None
-        best = best if best and 10 <= best <= 60 else None
-    except (TypeError, ValueError):
-        best = None
-    return {'findings': items('findings', 6), 'blueprint': blueprint, 'titleExample': text(raw.get('titleExample'), 100),
-            'bestSeconds': best, 'studied': [f'https://www.youtube.com/shorts/{v["id"]}' for v in found]}
+    return {'relevant': raw.get('relevant') is not False, 'findings': items('findings', 6), 'blueprint': blueprint,
+            'titleExample': text(raw.get('titleExample'), 100),
+            'studied': [f'https://www.youtube.com/shorts/{v["id"]}' for v in found]}
 
 
 def study_block(study, by='The AI'):
@@ -135,14 +140,15 @@ def study_block(study, by='The AI'):
     if not study or not study.get('blueprint'):
         return ''
     lines = [f"\nHOW THE MOST-VIEWED SHORTS ON THIS SUBJECT ARE MADE ({by} studied {len(study.get('studied', []))} of them just now)."]
+    if study.get('relevant') is False:
+        lines.append('They are not about this subject, so only their general format applies.')
     if study.get('findings'):
         lines.append('What they share: ' + ' | '.join(study['findings']))
-    lines.append('Make this film the same way, with your own script and visuals (never copy their content):')
+    lines.append('Make this film the same way, with your own script and visuals (never copy their content). '
+                 "Where this conflicts with the channel's own lessons or the rules above, those win:")
     lines += ['- ' + x for x in study['blueprint']]
     if study.get('titleExample'):
         lines.append(f'A title in that style: "{study["titleExample"]}"')
-    if study.get('bestSeconds'):
-        lines.append(f'Their typical length: about {study["bestSeconds"]} seconds.')
     return '\n'.join(lines) + '\n'
 
 

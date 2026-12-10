@@ -217,5 +217,50 @@ class IdeaFilmTests(unittest.TestCase):
             self.assertIn('If you choose the topic: Everyday things that behave differently in space', author.prompts[0])
 
 
+    def test_a_retry_posts_the_saved_film_as_its_own_idea_not_the_top_one(self):
+        # Seen in a real run: the first try (a candle film) failed after writing its design; the retry
+        # posted the candle film but recorded the top Up next idea (a ribbon film) and removed it.
+        with tempfile.TemporaryDirectory() as root:
+            settings = Path(root) / 'settings.json'
+            settings.write_text(json.dumps({'enabled': True, 'domain': 'Physics'}))
+            queue = Path(root) / 'ideas.json'
+            queue.write_text(json.dumps([{'id': 'ribbon', 'topic': 'Curling ribbon', 'brief': 'Ribbon curls.'}]))
+            previous = Path(root) / 'previous'
+            previous.mkdir()
+            (previous / 'design.json').write_text(json.dumps({**DESIGN, 'title': 'This Candle Relights'}))
+            args = af.parse_args(['--renderer', root, '--out', str(Path(root) / 'out'), '--seed', 'r',
+                                  '--autopilot', str(settings), '--history', str(Path(root) / 'h.json'), '--ideas', str(queue),
+                                  '--slot', '2026-12-08T22:30+02:00', '--previous', str(previous)])
+            result = asyncio.run(af.create(args, author=fake_author(DESIGN), review=review_result(True), render=fake_render(),
+                                           writers=[], synth=fake_synth, probe=lambda f: 3.0, join=fake_join))
+            self.assertEqual(result['state'], 'ready', result)
+            self.assertIsNone(result['ideaId'])
+            self.assertNotIn('Ribbon', result['brief'])
+            # With the idea recorded by the first try, the retry knows it.
+            (previous / 'topic.json').write_text(json.dumps({'topic': 'Curling ribbon', 'brief': 'Ribbon curls.', 'angle': ''}))
+            args.out = str(Path(root) / 'out2')
+            result = asyncio.run(af.create(args, author=fake_author(DESIGN), review=review_result(True), render=fake_render(),
+                                           writers=[], synth=fake_synth, probe=lambda f: 3.0, join=fake_join))
+            self.assertEqual(result['ideaId'], 'ribbon')
+
+    def test_a_failed_first_try_records_its_idea_for_the_retry(self):
+        with tempfile.TemporaryDirectory() as root:
+            settings = Path(root) / 'settings.json'
+            settings.write_text(json.dumps({'enabled': True, 'domain': 'Physics'}))
+            queue = Path(root) / 'ideas.json'
+            queue.write_text(json.dumps([{'id': 'candle', 'topic': 'Candle relights', 'brief': 'A candle relights.'}]))
+
+            async def broken(prompt):
+                raise RuntimeError('no')
+            broken.audit, broken.failure = {}, ''
+            args = af.parse_args(['--renderer', root, '--out', str(Path(root) / 'out'), '--seed', 'f',
+                                  '--autopilot', str(settings), '--history', str(Path(root) / 'h.json'), '--ideas', str(queue),
+                                  '--writer', 'claude', '--scheduled'])
+            result = asyncio.run(af.create(args, author=broken, review=review_result(True), render=fake_render(),
+                                           writers=[], synth=fake_synth, probe=lambda f: 3.0, join=fake_join))
+            self.assertEqual(result['state'], 'failed')
+            self.assertEqual(json.loads((Path(root) / 'out' / 'topic.json').read_text())['topic'], 'Candle relights')
+
+
 if __name__ == '__main__':
     unittest.main()

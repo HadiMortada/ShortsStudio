@@ -133,6 +133,11 @@ def parse_design(output):
         if unused:
             print('Ignoring design fields the studio does not use:', ', '.join(unused)[:200], file=sys.stderr)
         data = {k: v for k, v in data.items() if k in Design.model_fields}
+        # The concept note and description are not shown or spoken as written: trim them instead of
+        # throwing away a finished film for being a little long.
+        for key, limit in (('direction', 1500), ('description', 2000)):
+            if isinstance(data.get(key), str) and len(data[key]) > limit:
+                data[key] = data[key][:limit - 1].rstrip() + '…'
         for key, model in (('sources', Source), ('assets', Asset)):
             if isinstance(data.get(key), list):
                 data[key] = [{k: v for k, v in x.items() if k in model.model_fields} if isinstance(x, dict) else x
@@ -268,7 +273,10 @@ Use spring/interpolate with safe clamped ranges; obey React hooks rules. Avoid h
 or conditionals; split animated elements into components. Do not import Easing from other packages.
 No imposed watermark, progress bar, branding, scene counter, canned orbit decoration or style picker.
 Word-by-word captions of the narration are burned in at y=1390..1530: keep that band and everything
-below y=1390 free of important text. RETENTION: frame 0 must already show the hook (a genuine question
+below y=1390 free of important text. Never show the narration as on-screen text anywhere else: no
+subtitles, caption boxes or sentences that repeat what the voice says (a second copy of the captions
+is a defect, even if another instruction below asks for on-screen text). Text in the animation is
+limited to short labels of a few words that add something the voice does not say. RETENTION: frame 0 must already show the hook (a genuine question
 or surprising claim, on screen and spoken in the first beat). Refresh visual information as each idea
 develops, not by forced cuts every 2-3 seconds; hold a clear composition for 3-6 seconds or longer
 when needed for comprehension. Never make the viewer track unrelated moving things.
