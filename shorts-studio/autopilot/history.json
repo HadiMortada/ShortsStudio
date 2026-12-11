@@ -1152,5 +1152,17 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-10T22:30+02:00#t6zbmxb"
+ },
+ {
+  "jobId": "196029369a73455242a5313fda36ab79",
+  "topic": "Round Paper Columns Hold Books, Square Ones Buckle",
+  "angle": "Two sheets of the same paper are rolled and folded into columns, and only the round one holds up a stack of books.",
+  "brief": "Open on two columns made from identical printer paper, one rolled into a tube and one folded into a square. Books are stacked on each. First line: \"The round paper column holds; the square buckles.\" A circle spreads the weight evenly all the way around, while the flat sides of a square bow outward and collapse. For the mid-film test, add a triangular column and then keep stacking books on the round one until it finally crumples.",
+  "reason": "It combines the two strongest patterns, a twin-object test where one fails and a paper strength test, and the growing book stack gives a built-in mid-film change and a reason to watch to the end.",
+  "evidence": [],
+  "createdAt": 1797019082.3859828,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-11T22:30+02:00#t6zbmxb"
  }
 ]
