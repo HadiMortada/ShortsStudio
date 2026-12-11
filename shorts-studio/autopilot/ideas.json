@@ -701,52 +701,5 @@
   "source": "claude",
   "lane": "t6zbmxb",
   "createdAt": 1796760839
- },
- {
-  "id": "bdff560186c5",
-  "topic": "Round Paper Columns Hold Books, Square Ones Buckle",
-  "angle": "Two sheets of the same paper are rolled and folded into columns, and only the round one holds up a stack of books.",
-  "brief": "Open on two columns made from identical printer paper, one rolled into a tube and one folded into a square. Books are stacked on each. First line: \"The round paper column holds; the square buckles.\" A circle spreads the weight evenly all the way around, while the flat sides of a square bow outward and collapse. For the mid-film test, add a triangular column and then keep stacking books on the round one until it finally crumples.",
-  "reason": "Paper strength tests already work on this channel, and a growing book stack builds suspense to the end.",
-  "score": 69,
-  "evidence": [],
-  "signal": "",
-  "hashtags": [
-   "#paperchallenge",
-   "#everydayobjects",
-   "#engineering",
-   "#science"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1796760839
- },
- {
-  "id": "5f8ca7553ce9",
-  "topic": "The Tiny Hole Under Every Padlock",
-  "angle": "Water poured into a padlock's keyhole drains straight out a tiny hole underneath, a feature most people never notice.",
-  "brief": "Open on two identical padlocks, one with its bottom hole taped over. Water is poured onto both and only the open one drips out underneath. First line: \"Every padlock has a hidden drain.\" Outdoor locks get rained on, and water trapped inside can rust the parts or freeze and jam the mechanism, so the hole lets it run out. The same hole is also a handy spot for adding lubricant. For the mid-film test, shake both locks: water rattles inside the taped one.",
-  "reason": "It's a design secret hiding in plain sight, the same pattern as this channel's traffic-light and cracker films.",
-  "score": 66,
-  "evidence": [
-   {
-    "title": "30 Mind-Blowing Hidden Features of Everyday Objects",
-    "url": "https://www.aol.com/30-mind-blowing-hidden-features-214500339.html"
-   },
-   {
-    "title": "Most People Don't Know About These 50 Hidden Features In Things Of Everyday Use",
-    "url": "https://boredpanda.com/hidden-features-everyday-items"
-   }
-  ],
-  "signal": "Hidden-feature lists of everyday objects cite the padlock drain hole",
-  "hashtags": [
-   "#everydayobjects",
-   "#hiddenfeatures",
-   "#design",
-   "#lifehacks"
-  ],
-  "source": "claude",
-  "lane": "t6zbmxb",
-  "createdAt": 1796760839
  }
 ]
