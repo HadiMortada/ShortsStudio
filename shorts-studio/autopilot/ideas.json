@@ -671,34 +671,6 @@
   "createdAt": 1795035180
  },
  {
-  "id": "4fd1a15afdfa",
-  "topic": "A Fork Lifts a Whole Jar of Rice",
-  "angle": "This fork lifts the whole rice jar.",
-  "brief": "First frame: two identical jars of uncooked rice, each with a fork pushed in. One fork lifts its entire jar off the table, and the other slides straight out. In the middle, show the second test: tap and pack the loose jar, then stab it again and lift it, so viewers see that packing the grains causes the hold. Explain that packed grains press hard against the fork from every side, and all that friction adds up to more than the jar's weight. Keep it to about 30 seconds.",
-  "reason": "Same friction surprise as the shuffled books, the channel's most-viewed film, using a jar everyone owns.",
-  "score": 88,
-  "evidence": [
-   {
-    "title": "Rice Vice – Questacon",
-    "url": "https://www.questacon.edu.au/learn-and-play/activities/rice-vice"
-   },
-   {
-    "title": "Rice friction booklet – Otago Museum",
-    "url": "https://www.otagomuseum.nz/assets/showoffs/rice-friction-booklet-a4.pdf"
-   }
-  ],
-  "signal": "Channel's friction twin demo (shuffled books): 2K views, the channel's best",
-  "hashtags": [
-   "#friction",
-   "#kitchenscience",
-   "#science",
-   "#kitchenphysics"
-  ],
-  "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
- },
- {
   "id": "d0fb4db1a68f",
   "topic": "The Balloon That Won't Pop Over a Flame",
   "angle": "Only one balloon pops over the flame.",
@@ -723,8 +695,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "366be00bef87",
@@ -742,8 +714,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "7a9ecd051034",
@@ -770,8 +742,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "7f3187ec0916",
@@ -798,8 +770,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "d59ab5dfdc4c",
@@ -826,8 +798,8 @@
    "#lifehacks"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "dc46e0693e79",
@@ -845,8 +817,8 @@
    "#everydayobjects"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "32d09240dbc0",
@@ -873,8 +845,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "106cd24e494b",
@@ -892,8 +864,8 @@
    "#experiment"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  },
  {
   "id": "97a7aad4bef7",
@@ -920,7 +892,7 @@
    "#mercury"
   ],
   "source": "claude",
-  "createdAt": 1797113531,
-  "lane": "t6zbmxb"
+  "lane": "t6zbmxb",
+  "createdAt": 1797113531
  }
 ]
