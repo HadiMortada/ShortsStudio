@@ -1164,5 +1164,22 @@
   "state": "ready",
   "writer": "claude",
   "slot": "2026-12-11T22:30+02:00#t6zbmxb"
+ },
+ {
+  "jobId": "4eb8b32cb267fbbbf16853384a97419e",
+  "topic": "Diet Can Floats, Regular Can Sinks",
+  "angle": "Two cola cans of the same size go into a tub of water. One bobs at the top and the other drops to the bottom.",
+  "brief": "Open with the line \"The diet can floats. The regular sinks.\" and show it happening right away. Explain that the regular drink holds a lot of dissolved sugar, which makes the can heavier than the water it pushes aside. The diet sweetener is used in tiny amounts, so it adds almost no weight. In the middle, stir handfuls of salt into the water until the regular can slowly rises too. Don't show brand names. Use real footage and keep it 30-33 seconds.",
+  "reason": "It is a twin-object buoyancy demo with a hidden everyday reason and a built-in mid-film salt twist. That combines the channel's best formats: the Shuffled Books, Raisin and Broth Can films, and the hidden reasons in the Cracker and Traffic Light films.",
+  "evidence": [
+   {
+    "title": "Theory Of Physics: Shorts and view counts (vidIQ)",
+    "url": "https://vidiq.com/youtube-stats/channel/@theory_of_physics/videos/"
+   }
+  ],
+  "createdAt": 1797105767.5529878,
+  "state": "ready",
+  "writer": "claude",
+  "slot": "2026-12-12T22:30+02:00#t6zbmxb"
  }
 ]
