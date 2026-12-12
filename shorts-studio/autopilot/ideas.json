@@ -669,5 +669,258 @@
   "source": "claude",
   "lane": "t5gm1mx",
   "createdAt": 1795035180
+ },
+ {
+  "id": "4fd1a15afdfa",
+  "topic": "A Fork Lifts a Whole Jar of Rice",
+  "angle": "This fork lifts the whole rice jar.",
+  "brief": "First frame: two identical jars of uncooked rice, each with a fork pushed in. One fork lifts its entire jar off the table, and the other slides straight out. In the middle, show the second test: tap and pack the loose jar, then stab it again and lift it, so viewers see that packing the grains causes the hold. Explain that packed grains press hard against the fork from every side, and all that friction adds up to more than the jar's weight. Keep it to about 30 seconds.",
+  "reason": "Same friction surprise as the shuffled books, the channel's most-viewed film, using a jar everyone owns.",
+  "score": 88,
+  "evidence": [
+   {
+    "title": "Rice Vice – Questacon",
+    "url": "https://www.questacon.edu.au/learn-and-play/activities/rice-vice"
+   },
+   {
+    "title": "Rice friction booklet – Otago Museum",
+    "url": "https://www.otagomuseum.nz/assets/showoffs/rice-friction-booklet-a4.pdf"
+   }
+  ],
+  "signal": "Channel's friction twin demo (shuffled books): 2K views, the channel's best",
+  "hashtags": [
+   "#friction",
+   "#kitchenscience",
+   "#science",
+   "#kitchenphysics"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "d0fb4db1a68f",
+  "topic": "The Balloon That Won't Pop Over a Flame",
+  "angle": "Only one balloon pops over the flame.",
+  "brief": "First frame: two identical balloons held over two candles. The air-filled one bursts at once, and the other, holding a little water, just sits in the flame and blackens. Halfway through, swap in two paper cups, one empty and one with water: the empty cup catches fire and the cup with water doesn't. The water soaks up the heat and carries it away, so the rubber or paper never gets hot enough to fail. Show it as a demo, not a safety warning, at 30–32 seconds.",
+  "reason": "A balloon sitting in a flame without popping is impossible to scroll past, and the reason is simple.",
+  "score": 85,
+  "evidence": [
+   {
+    "title": "Stop the Pop – Questacon",
+    "url": "https://www.questacon.edu.au/learn-and-play/activities/stop-the-pop"
+   },
+   {
+    "title": "The Fireproof Balloon – Purdue",
+    "url": "https://www.chem.purdue.edu/bcce/The_Fireproof_Balloon.pdf"
+   }
+  ],
+  "signal": "Fits the channel's twin-object pattern (twin-object films reach 1K–2K here)",
+  "hashtags": [
+   "#science",
+   "#kitchenscience",
+   "#physics",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "366be00bef87",
+  "topic": "Upside-Down Glass That Doesn't Spill",
+  "angle": "This upside-down glass keeps its water.",
+  "brief": "First frame: two full glasses flipped upside down at the same moment. One empties onto the table, and the other stays full under a thin card. In the middle, flip a glass covered only by a piece of mesh: the water still stays in, even with holes in the cover. Air pressure pushing up on the surface is far stronger than the weight of the water, and surface tension seals the tiny gaps. Keep it to about 30 seconds.",
+  "reason": "Water defying gravity in a glass anyone can grab, with a mesh twist most people haven't seen.",
+  "score": 82,
+  "evidence": [],
+  "signal": "Fits the channel's simple fluid tricks (vortex bottle: 1K views)",
+  "hashtags": [
+   "#science",
+   "#kitchenphysics",
+   "#airpressure",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "7a9ecd051034",
+  "topic": "Squeeze the Bottle, the Ketchup Packet Dives",
+  "angle": "Squeeze one bottle and the packet sinks.",
+  "brief": "First frame: two identical water bottles, each with a ketchup packet floating at the top. One hand squeezes one bottle and its packet drops to the bottom, while the twin stays afloat. In the middle, release and squeeze again to show the packet rising and sinking on command, with a close-up of the air bubble inside the packet shrinking. Squeezing compresses the trapped air, so the packet becomes denser than water and sinks. Keep it to 30–33 seconds.",
+  "reason": "Same buoyancy idea as the rising raisin, with the viewer's own hand as the trigger.",
+  "score": 79,
+  "evidence": [
+   {
+    "title": "Condiment Diver – Exploratorium",
+    "url": "https://annex.exploratorium.edu/wsw/progress_snacks/condiment_diver/"
+   },
+   {
+    "title": "Ketchup Packet Cartesian Diver – Instructables",
+    "url": "https://www.instructables.com/Ketchup-Packet-Cartesian-Diver"
+   }
+  ],
+  "signal": "Channel's buoyancy twin demo (rising raisin): 1K views",
+  "hashtags": [
+   "#kitchenscience",
+   "#buoyancy",
+   "#science",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "7f3187ec0916",
+  "topic": "Pepper Runs From a Soapy Finger",
+  "angle": "The pepper flees from just one finger.",
+  "brief": "First frame: two plates of water dusted with black pepper, with a finger touching the middle of each. On one plate nothing happens, and on the other the pepper shoots to the rim at once. In the middle, add a second test: a small paper boat with a dab of soap on its back zooms across clean water. Soap breaks the water's surface tension where it touches, and the stronger tension around it pulls everything outward. Keep it to about 30 seconds.",
+  "reason": "An instant, dramatic reaction with no wait, and it's already proven as a viral clip with parents and teachers.",
+  "score": 76,
+  "evidence": [
+   {
+    "title": "Simple viral experiment – IFLScience",
+    "url": "https://www.iflscience.com/simple-viral-experiment-will-trick-your-kid-into-washing-the-hell-out-of-their-hands-55351"
+   },
+   {
+    "title": "Fascinating experiment demonstrates the magic of soap – AOL",
+    "url": "https://www.aol.com/article/lifestyle/2020/03/19/fascinating-experiment-demonstrates-the-magic-of-soap/23955436"
+   }
+  ],
+  "signal": "The pepper-and-soap demo went viral widely in 2020 (coverage gives no view counts)",
+  "hashtags": [
+   "#science",
+   "#kitchenscience",
+   "#surfacetension",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "d59ab5dfdc4c",
+  "topic": "Your Tape Measure's Loose Hook Is On Purpose",
+  "angle": "The wobbly tape measure hook isn't broken.",
+  "brief": "First frame: two identical tape measures on the same board. One is hooked over the edge and the other is pushed against a wall, and both read exactly the same number. Midway, a macro shot shows the hook sliding back and forth by exactly its own thickness, then show the first inch is short by that same amount. The slide makes both kinds of measurement come out correct, so 'fixing' the wobble would make the tape wrong. Keep it to 29–32 seconds.",
+  "reason": "Hidden-reason design in a tool millions think is broken, like the fuel gauge arrow.",
+  "score": 73,
+  "evidence": [
+   {
+    "title": "Why Are the Ends of Measuring Tapes So Loose? – Mental Floss",
+    "url": "https://www.mentalfloss.com/culture/design/why-are-ends-of-measuring-tapes-loose"
+   },
+   {
+    "title": "Why Do Tape Measures Have Loose Ends? – SlashGear",
+    "url": "https://www.slashgear.com/1823604/tape-measures-loose-ends-use-explained-what-for"
+   }
+  ],
+  "signal": "Channel's hidden-design films: fuel gauge arrow 1K, traffic lights 2K",
+  "hashtags": [
+   "#everydayobjects",
+   "#tapemeasure",
+   "#diy",
+   "#lifehacks"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "dc46e0693e79",
+  "topic": "One Tiny Hole Makes a Straw Useless",
+  "angle": "This straw can't drink anything.",
+  "brief": "First frame: two identical straws in two glasses of juice. One glass drains fast, and the other straw sucks only air because of a pinhole near the top. In the middle, a second test: two straws in the mouth at once, one in the glass and one outside it, and nothing comes up. A straw works because you lower the air pressure inside it and the air pushing on the drink forces liquid up; any leak lets air rush in instead. Keep it to about 30 seconds.",
+  "reason": "It flips the idea that you 'suck' a drink up, and it's easy to try at home.",
+  "score": 70,
+  "evidence": [],
+  "signal": "Fits the channel's twin-object household pattern (1K–2K views)",
+  "hashtags": [
+   "#science",
+   "#airpressure",
+   "#kitchenphysics",
+   "#everydayobjects"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "32d09240dbc0",
+  "topic": "Ball Floats in a Tilted Hair Dryer Stream",
+  "angle": "This ball hovers even when the air tilts.",
+  "brief": "First frame: two hair dryers side by side, one pointing straight up and one tilted sideways, and both hold a ping-pong ball hovering in midair. In the middle, nudge the ball out of the stream: it snaps back, then a second ball goes in and both hover together. The fast airflow wraps around the curved ball, and the slower air outside the jet pushes it back whenever it drifts, until the tilt is too steep and it drops. Keep it to 30–33 seconds.",
+  "reason": "Floating looks like levitation, and the nudge-and-snap-back moment keeps people watching.",
+  "score": 68,
+  "evidence": [
+   {
+    "title": "Hair Dryer Levitator – Questacon",
+    "url": "https://questacon.edu.au/learn-and-play/activities/hair-dryer-levitator"
+   },
+   {
+    "title": "Hair Dryer Levitation – UCSB Physics Circus",
+    "url": "https://circus.physics.ucsb.edu/?p=768"
+   }
+  ],
+  "signal": "Fits the channel's simple fluid tricks (vortex, Coanda spoon)",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#coandaeffect",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "106cd24e494b",
+  "topic": "Paper-Pulp Ice Survives the Hammer",
+  "angle": "One ice block shatters, the other doesn't.",
+  "brief": "First frame: two identical frozen blocks hit by the same hammer. The plain ice explodes into shards, and the block frozen with wet paper pulp just dents. In the middle, set both on a plate side by side: the pulp block is visibly melting more slowly. The fibres stop cracks from running through the ice and insulate it, the same trick behind 'pykrete'. Present it as a kitchen demo, not invention history, at 30–32 seconds.",
+  "reason": "A hammer hit is an instant stop-scroll, and the 'reinforced ice' idea surprises most people.",
+  "score": 64,
+  "evidence": [],
+  "signal": "Fits the channel's twin-object strength tests (ribbed can: 1K views)",
+  "hashtags": [
+   "#science",
+   "#ice",
+   "#kitchenscience",
+   "#experiment"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
+ },
+ {
+  "id": "97a7aad4bef7",
+  "topic": "Why the Mercury Probe Had to Hit the Brakes",
+  "angle": "Reaching Mercury means braking the whole way.",
+  "brief": "First frame: two marbles rolled into a salad bowl. The fast one whips straight up and out the other side, and the one slowed by a hand settles into a circle at the bottom. In the middle, show a ruler 'flyby' that brushes a marble and visibly slows it, like the planetary flybys BepiColombo used. Falling toward the Sun speeds a spacecraft up, so after its 8-year trip it had to shed speed to be caught in Mercury's orbit in November 2026. Tie it to the orbiters separating this month, at about 30 seconds.",
+  "reason": "A current space event explained with a household analogy, the pattern behind the Starship-catch film.",
+  "score": 57,
+  "evidence": [
+   {
+    "title": "Latest updates: BepiColombo's arrival at Mercury – ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+   },
+   {
+    "title": "BepiColombo arrives at Mercury – DLR",
+    "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate"
+   }
+  ],
+  "signal": "Live news: BepiColombo entered Mercury orbit on 21 Nov 2026, with orbiter separation scheduled for 9–10 Dec",
+  "hashtags": [
+   "#space",
+   "#BepiColombo",
+   "#science",
+   "#mercury"
+  ],
+  "source": "claude",
+  "createdAt": 1797113531,
+  "lane": "t6zbmxb"
  }
 ]
