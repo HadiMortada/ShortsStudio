@@ -1,324 +1,401 @@
 {
- "updatedAt": 1796065711,
- "films": 19,
+ "updatedAt": 1797113822,
+ "films": 21,
  "early": false,
  "problem": "",
- "summary": "Views on this channel are driven mostly by the topic and its packaging, not by how long people watch. The best mature films are hands-on demos with two near-identical everyday things side by side, where one does something unexpected (shuffled books, swirled bottle, raisin and its twin), plus one tied to live news (Starship). The weakest are invention backstories, abstract space distances, microwave safety warnings and a static balance trick, and Voyager 1 had the channel's best retention but its lowest views.",
+ "summary": "Every one of the 20 grown films landed between 387 and 1,747 views (0.36x to 1.63x normal), so the format, not the execution, is the ceiling. Almost all were 'two near-identical objects, one behaves differently' demos, and retention does not predict views here: Voyager kept viewers best (115.56% watched, replays) yet got 0.41x, while the candle film kept them worst (relative 0.198) yet got 1.30x. The best film, Japan's blue-green traffic light (1.63x), was not a side-by-side experiment at all. It was a surprising fact about something everyone already sees, and it drew far more reactions than…",
  "working": [
   {
-   "lesson": "Side-by-side 'twin' demos with everyday objects, where one copy behaves surprisingly, lead the channel.",
-   "evidence": "Three of the top four mature films use this format: Shuffled Books 513.0 views/day (1,470 views), Water Bottle Vortex 176.1/day (1,283), Raisin 155.6/day (1,095). Paper Bridge (flat vs folded) is next at 152.6/day."
+   "lesson": "A surprising fact about a familiar, real-world thing beats a kitchen experiment",
+   "evidence": "Japan's green light film: 1.63x (1,747 views), 56 likes (next best 24), 3 of the channel's 4 total comments, 70.69% watched"
   },
   {
-   "lesson": "Short, declarative hooks that state the surprising result outright beat questions and 'imagine' setups.",
-   "evidence": "Top-four hooks are 4–8-word statements (\"Starship landed in midair.\", \"The swirled bottle empties first.\"). Two bottom-four films opened with a question (\"How can still water suddenly erupt?\", 66.6/day) or a 10-word 'Imagine…' line (Voyage…"
+   "lesson": "Hidden design in everyday objects people own does slightly better than lab-style demos",
+   "evidence": "Hand warmer 1.16x (2 shares, relative 0.536), fuel-gauge arrow 1.15x, versus ramp-race/toothpick/raisin demos at 0.36x, 0.45x, 1.02x"
   },
   {
-   "lesson": "Technology works when it is tied to a current event, not to history.",
-   "evidence": "Starship Landed in Midair, with news tags (#StarshipFlight15, #spacex), got 167.6/day (1,024 views). The invention-history film 'Microwave Ovens Began With a Melted Candy Bar' is the channel's lowest at 47.4/day (486 views)."
+   "lesson": "A short, declarative hook that states the strange result works better than a question or 'imagine' set-up",
+   "evidence": "'These shuffled books won't pull apart.' 1.44x; 'Only this candle relights from its smoke.' 1.30x; versus 'How can still water suddenly erupt?' 0.56x and 'Imagine sending a message Monday…' 0.41x"
   },
   {
-   "lesson": "Steady mid-video retention goes with the better films among the demo-style videos.",
-   "evidence": "Middle retention for Books was 0.593, Vortex 0.596 and Starship 0.491, versus Toothpick at 0.212 (76.7/day, 35.59% watched, the lowest watched share on the channel)."
-  },
-  {
-   "lesson": "Early signs: the 'everyday object with a hidden reason' angle may be the strongest yet.",
-   "evidence": "At only 0.5 days old, Japan's Blue Traffic Light has 1,022 views and 43 likes, and Cracker Without Holes has 800 views. These are still growing, so they are not counted in the ranking."
+   "lesson": "A visibly impossible-looking result keeps people to the end and gets shared",
+   "evidence": "Shuffled books: best end retention 0.332, 72.48% watched, 2 shares, 1.44x"
   }
  ],
  "notWorking": [
   {
-   "lesson": "High retention alone does not bring views. Abstract space-distance topics stay small even when watched fully.",
-   "evidence": "Voyager 1 Reply had 115.56% watched, afterHook 2.253 and relative 0.543 (all channel bests), but only 444 views and 49.9/day. Summer Isn't Caused by Distance was also low at 88.9/day."
+   "lesson": "The 'two identical objects, one does X' format has hit its ceiling",
+   "evidence": "About 17 of 20 films use it; none passed 1.44x and most sit at 0.93x–1.19x"
   },
   {
-   "lesson": "Microwave topics have underperformed twice.",
-   "evidence": "Microwave Water Superheating got 66.6/day (594 views) and Microwave Candy Bar got 47.4/day (486 views), both in the bottom four."
+   "lesson": "Good retention alone does not unlock distribution",
+   "evidence": "Broth-can race: 66.78% watched, relative 0.443, but only 387 views (0.36x); Voyager: 115.56% watched, afterHook 2.253, but 444 views (0.41x)"
   },
   {
-   "lesson": "Invention-history stories and the one AI-media film did worst.",
-   "evidence": "Melted Candy Bar was the only aiMedia=true film and an origin story: 47.4/day, the lowest of the mature films. This is a single film, so it is an early sign only."
+   "lesson": "Question or 'imagine' openings with nothing happening on screen",
+   "evidence": "Microwave question hook 0.56x (47.84% watched); Voyager 'Imagine…' hook 0.41x"
   },
   {
-   "lesson": "Static 'look, it balances' tricks lose people in the middle.",
-   "evidence": "Toothpick Balance: middle 0.212, end 0.059, relative 0.257, 76.7/day."
+   "lesson": "Small, slow tabletop balance and physics demos",
+   "evidence": "Toothpick balance: 0.45x, 35.12% watched, middle retention 0.208, the weakest curve on the channel"
   },
   {
-   "lesson": "Warning or safety framing ('bad idea', 'can crack') hasn't pulled views.",
-   "evidence": "Frozen Windshield got 127.4/day with end retention 0.066. Microwave Superheating got 66.6/day with end retention 0.072."
+   "lesson": "Space or news tie-ins did not lift views",
+   "evidence": "Starship 0.96x, Voyager 0.41x"
   }
  ],
  "rules": [
-  "Open on two near-identical everyday objects side by side, and have one do the unexpected thing within the first seconds.",
-  "Make the first sentence a plain statement of the surprising result in 8 words or fewer, e.g. \"The swirled bottle empties first.\" Do not use a question or 'Imagine…'.",
-  "Keep the film between 29 and 34 seconds.",
-  "Put a second visible change or test in the middle of the film so the middle doesn't sag the way the toothpick film's did (0.212).",
-  "For technology topics, tie the film to something in this week's news, not to invention history.",
-  "Skip microwave topics, safety warnings and pure space-distance or astronomy explainers for now.",
-  "Use real footage or photos of the objects, not AI-generated media.",
-  "Don't post two films within an hour of each other late on Saturday night."
+  "Open on the strange result itself, full-frame and real, with no set-up, title card or question",
+  "The first line states the oddity as a plain fact in 8 words or fewer, e.g. '[Thing] is actually [surprising thing].'",
+  "Pick subjects the viewer sees every day but never questioned: signs, apps, money, food packaging, cars, keyboards",
+  "Put a 3–5 word caption on the first frame so the oddity reads with the sound off",
+  "Give the reason by second 10, then add one bonus surprise before the end to earn the last 20%",
+  "End on a line that invites a reply (e.g. 'Which country does it differently?'), since the Japan film drew 3 of 4 comments",
+  "Drop question hooks and 'imagine' hooks",
+  "Keep it 25–35 seconds and cut every line that only restates the result"
  ],
  "moreTopics": [
-  "Twin-object kitchen and household demos where one copy behaves surprisingly (friction, fluids, buoyancy)",
-  "Everyday objects with a hidden reason behind their design (traffic lights, crackers)",
-  "Current tech and space events explained with a household analogy (like the Starship catch with tongs)",
-  "Simple fluid tricks (vortex, Coanda spoon)",
-  "Paper and cardboard strength tests"
+  "Country-to-country differences in everyday things (lights, signs, plugs, money)",
+  "Why everyday designs are the way they are (colours, shapes, layouts)",
+  "Hidden markings and features on things people own",
+  "Language quirks behind visible objects",
+  "Everyday products whose real reason is surprising (hand warmers, cans)"
  ],
  "lessTopics": [
-  "Invention origin stories",
-  "Microwave physics and microwave safety",
-  "Abstract space distances and timing (Voyager, seasons)",
-  "Static balance tricks with no change over time",
-  "Winter and kitchen safety warnings"
+  "Tabletop balance and ramp-race physics demos",
+  "Abstract space facts with no visible object (light delay)",
+  "News tie-ins (rocket launches)",
+  "Kitchen safety warnings (microwave, windshield)",
+  "Classic kids' science-fair experiments (raisins, paper bridges)"
  ],
  "hooks": [
+  "Japan's green light is actually blue.",
   "These shuffled books won't pull apart.",
-  "The swirled bottle empties first.",
-  "Starship landed in midair.",
-  "This raisin rises while its twin stays put."
+  "Only this candle relights from its smoke.",
+  "Only the opened warmer gets hot."
  ],
- "bestSeconds": 30,
- "bestTimes": [
-  "Monday 14:00",
-  "Monday 20:00",
-  "Tuesday 18:00"
- ],
+ "bestSeconds": null,
+ "bestTimes": [],
  "experiments": [
-  "Post the same style of twin-object demo on Monday 14:00 and on Saturday 22:00 to separate the posting-time effect from the topic. Right now every slot has only one or two films.",
-  "Make one more news-tied tech film to check whether Starship's 167.6/day came from the news angle, and compare it with a history-angle tech film.",
-  "A/B the hook form on similar demos: a statement of the result versus a question. Only one question hook exists so far."
+  "Run 10 films in the 'Hidden Reason Behind a Default' format and judge them only on vsNormal after 3+ days, against the old format's 0.36x–1.63x range",
+  "Within the new format, test 5 'country difference' films against 5 'why it's designed this way' films to see which half drives comments and views",
+  "Fix the metadata: several films' topic/angle fields describe a different video (the padlock film lists ice cream, the candle film lists ribbon, the hand warmer film lists a bullet train), so future analysis can trust them"
  ],
  "table": [
   {
    "title": "Japan's Green Traffic Lights Are Actually Blue #japan #trafficlight",
    "url": "https://www.youtube.com/shorts/h_DRwxPW0yw",
-   "views": 1022,
-   "viewsPerDay": 2044.0,
-   "likes": 43,
-   "watchedPercent": null,
-   "subscribersGained": null,
-   "ageDays": 0.5,
+   "views": 1747,
+   "vsNormal": 1.63,
+   "hit": false,
+   "viewsPerDay": 140.9,
+   "likes": 56,
+   "watchedPercent": 70.69,
+   "subscribersGained": 2,
+   "ageDays": 12.4,
    "seconds": 35,
-   "afterHook": null
-  },
-  {
-   "title": "Cracker Without Holes Puffs Into a Pillow #kitchenphysics #crackers",
-   "url": "https://www.youtube.com/shorts/KdZKEKRrV5o",
-   "views": 800,
-   "viewsPerDay": 1600.0,
-   "likes": 14,
-   "watchedPercent": null,
-   "subscribersGained": null,
-   "ageDays": 0.5,
-   "seconds": 29,
-   "afterHook": null
+   "afterHook": 1.086
   },
   {
    "title": "Shuffled Books Won't Pull Apart #InterleavedBooks #Friction",
    "url": "https://www.youtube.com/shorts/q644dTq0USM",
-   "views": 1470,
-   "viewsPerDay": 513.0,
-   "likes": 23,
-   "watchedPercent": 63.62,
+   "views": 1548,
+   "vsNormal": 1.44,
+   "hit": false,
+   "viewsPerDay": 103.2,
+   "likes": 24,
+   "watchedPercent": 72.48,
    "subscribersGained": 0,
-   "ageDays": 2.9,
+   "ageDays": 15.0,
    "seconds": 29,
-   "afterHook": 1.098
+   "afterHook": 1.176
+  },
+  {
+   "title": "This Candle Relights Without Touching the Wick 🕯️🔥 #candle #candlescience",
+   "url": "https://www.youtube.com/shorts/mMVNsVUWyD8",
+   "views": 1395,
+   "vsNormal": 1.3,
+   "hit": false,
+   "viewsPerDay": 343.4,
+   "likes": 19,
+   "watchedPercent": 51.68000000000001,
+   "subscribersGained": 0,
+   "ageDays": 4.1,
+   "seconds": 29,
+   "afterHook": 1.046
   },
   {
    "title": "Water Bottle Vortex Makes Water Drain Faster #WaterBottleVortex #KitchenPhysics",
    "url": "https://www.youtube.com/shorts/BHxkkyrZtSM",
    "views": 1283,
-   "viewsPerDay": 176.1,
+   "vsNormal": 1.19,
+   "hit": false,
+   "viewsPerDay": 66.1,
    "likes": 13,
-   "watchedPercent": 61.49,
+   "watchedPercent": 61.199999999999996,
    "subscribersGained": 1,
-   "ageDays": 7.3,
+   "ageDays": 19.4,
    "seconds": 30,
-   "afterHook": 1.09
+   "afterHook": 1.089
   },
   {
-   "title": "Starship Landed in Midair. How? #Starship #StarshipFlight15",
-   "url": "https://www.youtube.com/shorts/MPtJ7mqWZ48",
-   "views": 1024,
-   "viewsPerDay": 167.6,
-   "likes": 14,
-   "watchedPercent": 56.76,
+   "title": "Your Hand Warmer Is Secretly Rusting #handwarmer #rust",
+   "url": "https://www.youtube.com/shorts/CWHdDlZlvXM",
+   "views": 1251,
+   "vsNormal": 1.16,
+   "hit": false,
+   "viewsPerDay": 174.9,
+   "likes": 20,
+   "watchedPercent": 66.91,
+   "subscribersGained": 0,
+   "ageDays": 7.2,
+   "seconds": 32,
+   "afterHook": 1.189
+  },
+  {
+   "title": "Your Fuel Gauge Has a Hidden Arrow #fuelgauge #cartips",
+   "url": "https://www.youtube.com/shorts/999kIXmNsdw",
+   "views": 1231,
+   "vsNormal": 1.15,
+   "hit": false,
+   "viewsPerDay": 167.2,
+   "likes": 9,
+   "watchedPercent": 56.53,
    "subscribersGained": 1,
-   "ageDays": 6.1,
-   "seconds": 34,
-   "afterHook": 1.081
+   "ageDays": 7.4,
+   "seconds": 29,
+   "afterHook": 1.063
+  },
+  {
+   "title": "Cracker Without Holes Puffs Into a Pillow #kitchenphysics #crackers",
+   "url": "https://www.youtube.com/shorts/KdZKEKRrV5o",
+   "views": 1163,
+   "vsNormal": 1.08,
+   "hit": false,
+   "viewsPerDay": 93.8,
+   "likes": 21,
+   "watchedPercent": 52.739999999999995,
+   "subscribersGained": 3,
+   "ageDays": 12.4,
+   "seconds": 29,
+   "afterHook": 1.069
+  },
+  {
+   "title": "Ribbed Can Holds, Smooth Can Crumples #everydayobjects #kitchenscience",
+   "url": "https://www.youtube.com/shorts/KxtgI0su5EE",
+   "views": 1106,
+   "vsNormal": 1.03,
+   "hit": false,
+   "viewsPerDay": 95.7,
+   "likes": 16,
+   "watchedPercent": 66.65,
+   "subscribersGained": 0,
+   "ageDays": 11.6,
+   "seconds": 33,
+   "afterHook": 1.246
   },
   {
    "title": "Why a Raisin Rises in Sparkling Water #DancingRaisins #SparklingWaterExperiment",
    "url": "https://www.youtube.com/shorts/vSZHNieDtnw",
-   "views": 1095,
-   "viewsPerDay": 155.6,
+   "views": 1098,
+   "vsNormal": 1.02,
+   "hit": false,
+   "viewsPerDay": 57.3,
    "likes": 13,
    "watchedPercent": 44.55,
    "subscribersGained": 0,
-   "ageDays": 7.0,
+   "ageDays": 19.2,
    "seconds": 31,
-   "afterHook": 1.046
+   "afterHook": 1.045
   },
   {
-   "title": "Broth Can Beats Solid Can Downhill #physics #kitchenphysics",
-   "url": "https://www.youtube.com/shorts/R5j7IQKGa-Q",
-   "views": 233,
-   "viewsPerDay": 154.9,
-   "likes": 4,
-   "watchedPercent": null,
-   "subscribersGained": null,
-   "ageDays": 1.5,
-   "seconds": 31,
-   "afterHook": null
-  },
-  {
-   "title": "Paper Bridge Test: How Much Can a Fold Hold? #PaperBridge #CorrugatedCardboard",
-   "url": "https://www.youtube.com/shorts/lCHtPBx05GI",
-   "views": 996,
-   "viewsPerDay": 152.6,
-   "likes": 8,
-   "watchedPercent": 53.94,
-   "subscribersGained": 0,
-   "ageDays": 6.5,
+   "title": "Lift ice with ONLY a string and salt 🧂🧊 #science #iceexperiment #kitchenscience",
+   "url": "https://www.youtube.com/shorts/9iOGQqgKa1Q",
+   "views": 1084,
+   "vsNormal": 1.01,
+   "hit": false,
+   "viewsPerDay": 352.7,
+   "likes": 6,
+   "watchedPercent": 64.74,
+   "subscribersGained": 1,
+   "ageDays": 3.1,
    "seconds": 29,
-   "afterHook": 1.094
+   "afterHook": 1.098
   },
   {
-   "title": "Coanda Effect: Why a Spoon Swings Into Water #CoandaEffect #FluidDynamics",
-   "url": "https://www.youtube.com/shorts/NrzP_S8iVYA",
-   "views": 1655,
-   "viewsPerDay": 143.9,
-   "likes": 15,
-   "watchedPercent": 64.49,
-   "subscribersGained": 2,
-   "ageDays": 11.5,
-   "seconds": 34,
-   "afterHook": 1.191
+   "title": "This Match Only Lights on Its Own Box #safetymatch #matches",
+   "url": "https://www.youtube.com/shorts/G69MZLmECRI",
+   "views": 1066,
+   "vsNormal": 0.99,
+   "hit": false,
+   "viewsPerDay": 126.9,
+   "likes": 18,
+   "watchedPercent": 66.37,
+   "subscribersGained": 0,
+   "ageDays": 8.4,
+   "seconds": 27,
+   "afterHook": 1.111
   },
   {
    "title": "Frozen Windshield? Why Hot Water Can Crack It #FrozenWindshield #ThermalShock",
    "url": "https://www.youtube.com/shorts/TMYVE45f8XQ",
-   "views": 1057,
-   "viewsPerDay": 127.4,
+   "views": 1060,
+   "vsNormal": 0.99,
+   "hit": false,
+   "viewsPerDay": 51.9,
    "likes": 18,
    "watchedPercent": 52.33,
    "subscribersGained": 0,
-   "ageDays": 8.3,
+   "ageDays": 20.4,
    "seconds": 31,
    "afterHook": 1.036
   },
   {
-   "title": "Impulse: Why Catching a Thrown Brick Doesn't Hurt #impulse #momentum",
-   "url": "https://www.youtube.com/shorts/tzAkN82HJ5U",
-   "views": 1251,
-   "viewsPerDay": 105.3,
-   "likes": 8,
-   "watchedPercent": 61.69,
+   "title": "When you finally notice the hole under your padlock 😳🔒 #padlock #locks",
+   "url": "https://www.youtube.com/shorts/U5WDh2cP4j8",
+   "views": 1048,
+   "vsNormal": 0.97,
+   "hit": false,
+   "viewsPerDay": 505.4,
+   "likes": 18,
+   "watchedPercent": 59.260000000000005,
    "subscribersGained": 0,
-   "ageDays": 11.9,
-   "seconds": 25,
-   "afterHook": 1.085
+   "ageDays": 2.1,
+   "seconds": 32,
+   "afterHook": 1.073
   },
   {
-   "title": "Raw or Boiled Egg? The Spin Test Never Lies #eggspintest #inertia",
-   "url": "https://www.youtube.com/shorts/ukdpL2ba7gM",
-   "views": 1138,
-   "viewsPerDay": 100.9,
-   "likes": 34,
-   "watchedPercent": 63.24000000000001,
-   "subscribersGained": 1,
-   "ageDays": 11.3,
-   "seconds": 38,
-   "afterHook": 1.055
-  },
-  {
-   "title": "Why Is Ice Slippery? It's Not Pressure #icephysics #whyiceisslippery",
-   "url": "https://www.youtube.com/shorts/nCx0qBRti7c",
-   "views": 1163,
-   "viewsPerDay": 95.0,
-   "likes": 13,
-   "watchedPercent": 58.86,
-   "subscribersGained": 1,
-   "ageDays": 12.2,
-   "seconds": 28,
-   "afterHook": 1.117
-  },
-  {
-   "title": "Water Lasts Longer on a Hotter Pan #LeidenfrostEffect #KitchenPhysics",
-   "url": "https://www.youtube.com/shorts/_3WOGsgIbIw",
-   "views": 981,
-   "viewsPerDay": 93.4,
-   "likes": 9,
-   "watchedPercent": 85.54,
-   "subscribersGained": 0,
-   "ageDays": 10.5,
-   "seconds": 31,
-   "afterHook": 1.342
-  },
-  {
-   "title": "Summer Isn't Caused by Distance to the Sun #seasons #axialtilt",
-   "url": "https://www.youtube.com/shorts/VeQT3HvY33o",
-   "views": 981,
-   "viewsPerDay": 88.9,
+   "title": "Wrapping Paper Only Tears Straight One Way #papergrain #wrappingpaper",
+   "url": "https://www.youtube.com/shorts/WhERK5fB8nE",
+   "views": 1034,
+   "vsNormal": 0.96,
+   "hit": false,
+   "viewsPerDay": 303.9,
    "likes": 7,
-   "watchedPercent": 65.23,
+   "watchedPercent": 45.22,
    "subscribersGained": 1,
-   "ageDays": 11.0,
-   "seconds": 42,
-   "afterHook": 1.145
+   "ageDays": 3.4,
+   "seconds": 29,
+   "afterHook": 1.116
   },
   {
-   "title": "Why Two Utensils Balance on One Toothpick #ToothpickBalance #CenterOfMass",
-   "url": "https://www.youtube.com/shorts/uYhJ9z7qf0E",
-   "views": 482,
-   "viewsPerDay": 76.7,
-   "likes": 3,
-   "watchedPercent": 35.59,
-   "subscribersGained": 0,
-   "ageDays": 6.3,
+   "title": "Starship Landed in Midair. How? #Starship #StarshipFlight15",
+   "url": "https://www.youtube.com/shorts/MPtJ7mqWZ48",
+   "views": 1027,
+   "vsNormal": 0.96,
+   "hit": false,
+   "viewsPerDay": 56.3,
+   "likes": 15,
+   "watchedPercent": 56.67,
+   "subscribersGained": 1,
+   "ageDays": 18.2,
    "seconds": 34,
-   "afterHook": 1.035
+   "afterHook": 1.081
+  },
+  {
+   "title": "A Tiny Hole Keeps Plane Windows Clear #airplanewindow #howitworks",
+   "url": "https://www.youtube.com/shorts/FwtsEC5V2ME",
+   "views": 1012,
+   "vsNormal": 0.94,
+   "hit": false,
+   "viewsPerDay": 87.6,
+   "likes": 8,
+   "watchedPercent": 45.3,
+   "subscribersGained": 0,
+   "ageDays": 11.6,
+   "seconds": 33,
+   "afterHook": 1.067
+  },
+  {
+   "title": "Paper Bridge Test: How Much Can a Fold Hold? #PaperBridge #CorrugatedCardboard",
+   "url": "https://www.youtube.com/shorts/lCHtPBx05GI",
+   "views": 1003,
+   "vsNormal": 0.93,
+   "hit": false,
+   "viewsPerDay": 53.8,
+   "likes": 8,
+   "watchedPercent": 54.1,
+   "subscribersGained": 0,
+   "ageDays": 18.7,
+   "seconds": 29,
+   "afterHook": 1.093
   },
   {
    "title": "Microwave Water Can Stay Still Above 100°C #Superheating #MicrowaveSafety",
    "url": "https://www.youtube.com/shorts/aoF4eyen_3E",
-   "views": 594,
-   "viewsPerDay": 66.6,
+   "views": 599,
+   "vsNormal": 0.56,
+   "hit": false,
+   "viewsPerDay": 28.5,
    "likes": 6,
-   "watchedPercent": 47.22,
+   "watchedPercent": 47.84,
    "subscribersGained": 0,
-   "ageDays": 8.9,
+   "ageDays": 21.1,
    "seconds": 31,
-   "afterHook": 1.042
+   "afterHook": 1.045
+  },
+  {
+   "title": "Why Two Utensils Balance on One Toothpick #ToothpickBalance #CenterOfMass",
+   "url": "https://www.youtube.com/shorts/uYhJ9z7qf0E",
+   "views": 484,
+   "vsNormal": 0.45,
+   "hit": false,
+   "viewsPerDay": 26.3,
+   "likes": 4,
+   "watchedPercent": 35.12,
+   "subscribersGained": 0,
+   "ageDays": 18.4,
+   "seconds": 34,
+   "afterHook": 1.029
   },
   {
    "title": "Why a Voyager 1 Reply Would Take Two Days #Voyager1 #LightDay",
    "url": "https://www.youtube.com/shorts/8xeX2TpYa5M",
    "views": 444,
-   "viewsPerDay": 49.9,
+   "vsNormal": 0.41,
+   "hit": false,
+   "viewsPerDay": 21.1,
    "likes": 6,
    "watchedPercent": 115.56,
    "subscribersGained": 0,
-   "ageDays": 8.9,
+   "ageDays": 21.0,
    "seconds": 31,
    "afterHook": 2.253
   },
   {
-   "title": "Microwave Ovens Began With a Melted Candy Bar #microwave #physics",
-   "url": "https://www.youtube.com/shorts/jifDNKugF60",
-   "views": 486,
-   "viewsPerDay": 47.4,
-   "likes": 6,
-   "watchedPercent": 44.95,
+   "title": "Broth Can Beats Solid Can Downhill #physics #kitchenphysics",
+   "url": "https://www.youtube.com/shorts/R5j7IQKGa-Q",
+   "views": 387,
+   "vsNormal": 0.36,
+   "hit": false,
+   "viewsPerDay": 28.4,
+   "likes": 8,
+   "watchedPercent": 66.78,
    "subscribersGained": 0,
-   "ageDays": 10.2,
+   "ageDays": 13.6,
    "seconds": 31,
-   "afterHook": 1.115
+   "afterHook": 1.154
   }
  ],
+ "plan": {
+  "normal": 1075,
+  "hitBar": 3225,
+  "stage": "switch",
+  "films": 21,
+  "grown": 20,
+  "hits": 0,
+  "hit": null,
+  "sinceHit": null,
+  "directive": "20 films in this format and none reached 3225 views (3x the normal of 1075). Posting more of the same will not break through: CHANGE THE IDEA. Choose a different format from what gets views on Shorts, and give it a fair test of about 10 films."
+ },
+ "format": {
+  "name": "The Hidden Reason Behind a Default",
+  "recipe": "Show something everyone accepts as normal (a colour, a shape, a layout, a number), reveal the strange real reason it is that way, and end with one place or thing where it is different.",
+  "firstFrame": "A close, real photo of the familiar object with the odd detail circled and a 3–5 word caption naming the surprise (e.g. a Japanese 'go' light, visibly blue, captioned 'This is their GREEN').",
+  "why": "The channel's only film outside the side-by-side format, Japan's blue-green light, is its best: 1.63x, 56 likes, 3 comments. Twenty side-by-side demos stayed between 0.36x and 1.44x. 'Default' framing also dominates the most-viewed Shorts listed (3.2M, 3.1M and 2.1M views), though those are memes,…",
+  "since": 1797113822,
+  "previous": ""
+ },
  "by": "Claude",
- "checkedAt": 1796065711
+ "checkedAt": 1797113822
 }
