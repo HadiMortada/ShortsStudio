@@ -241,12 +241,21 @@ randomness, remote URLs, audio, fetch, browser APIs, code execution or local imp
 An outer composition adds the real neural narration; your component supplies all visuals.
 Choose enough distinct scenes for this story (typically 4-8 for 30-60 seconds), a strong first-second
 hook, visual development and a satisfying closing payoff. Avoid a repeated title-card composition.
-OPENING HOOK: the FIRST spoken sentence must immediately create subject-specific curiosity or
-stakes within the first 1-2 seconds: an unexpected fact, a genuine contradiction, a concrete
-problem or a revealing question. Start with the subject itself, never "Hello", "Welcome",
-"Today we'll", generic "Did you know?", or a long setup. The first visible image must SHOW
-what makes the opening intriguing, not just a giant animated title. The promise must be true,
-and the explanation must pay it off clearly without an artificial cliffhanger.
+OPENING HOOK, the rule that decides the views: a new Short is shown to a small group first, and if
+they swipe away in the first second it stops near 1,000 views. So:
+- COLD OPEN: frame 0 SHOWS the most surprising moment of the story already happening (the result,
+  the transformation, the thing that should not happen, the twin that behaves differently), and the
+  film explains it afterwards. Never open on a title card, a logo, an empty set-up, a slow build or a
+  question with nothing happening on screen.
+- SOUND-OFF TEST: someone who sees only the first frame, muted, must understand what is happening and
+  why it is strange before a word is spoken. One clear subject, big, in the middle of the frame, with at
+  most 2-5 words of on-screen text that name the strange thing.
+- The FIRST spoken sentence is a plain statement of what the viewer is seeing, 8 words or fewer
+  (e.g. "This can floats. Its twin sinks."), said from frame 0. Not a question, not "Imagine...",
+  never "Hello", "Welcome", "Today we'll", generic "Did you know?" or a setup.
+- Make the film as long as the story needs and not one second longer: cut every line that does not
+  move the story forward. The promise must be true, and the explanation must pay it off clearly
+  without an artificial cliffhanger.
 Give each beat a visual action that explains its specific idea: reveal a relationship, follow an
 object in motion, show a change, or compare two states. Carry a recognizable subject, shape or
 camera direction across cuts when it helps the viewer follow the story. Design the motion in
@@ -268,12 +277,12 @@ Use spring/interpolate with safe clamped ranges; obey React hooks rules. Avoid h
 or conditionals; split animated elements into components. Do not import Easing from other packages.
 No imposed watermark, progress bar, branding, scene counter, canned orbit decoration or style picker.
 Word-by-word captions of the narration are burned in at y=1390..1530: keep that band and everything
-below y=1390 free of important text. RETENTION: frame 0 must already show the hook (a genuine question
-or surprising claim, on screen and spoken in the first beat). Refresh visual information as each idea
+below y=1390 free of important text. RETENTION: frame 0 must already show the hook happening (the
+cold open above, on screen and spoken in the first beat). Refresh visual information as each idea
 develops, not by forced cuts every 2-3 seconds; hold a clear composition for 3-6 seconds or longer
 when needed for comprehension. Never make the viewer track unrelated moving things.
 STORY, the most important rule: the film must make complete sense from the first word to the last.
-Build the narration as one explanation: (1) the hook question or surprising claim; (2) the explanation,
+Build the narration as one explanation: (1) the hook: what the viewer sees happening; (2) the explanation,
 step by step, cause and effect, with a concrete everyday example the viewer can picture; (3) the clear
 answer that resolves the hook; (4) a short closing line that lands the idea (it may echo the opening
 only after the answer is given). Never end mid-explanation, on a cliffhanger, a teaser, "part 2" or

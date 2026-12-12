@@ -1378,6 +1378,21 @@ test('insights from analytics are trimmed and cleaned for the page', () => {
   assert.deepEqual(out.lessons.table.map((r) => r.title), ['Ice']);
   assert.equal(out.lessons.table[0].watchedPercent, null);
   assert.equal(out.lessons.early, true);
+  assert.equal(out.lessons.format, null);
+  assert.equal(out.lessons.plan, null);
+});
+
+test('insights show the channel format, its normal and what to do next', () => {
+  const out = insightSummary({summary: 'One format wins.', films: 32,
+    format: {name: 'Twin objects', recipe: 'Two identical things, one does the impossible.', firstFrame: 'Both side by side, one already floating.', since: 9},
+    plan: {normal: 1075, hitBar: 3225, hits: 1, stage: 'repeat', directive: 'Make the next 5 films like it.'},
+    table: [{title: 'Ice', url: 'https://www.youtube.com/shorts/aaaaaaaaaaa', views: 4000, vsNormal: 3.72, hit: true}]});
+  assert.equal(out.lessons.format.name, 'Twin objects');
+  assert.equal(out.lessons.format.since, 9);
+  assert.deepEqual(out.lessons.plan, {normal: 1075, hitBar: 3225, hits: 1, stage: 'repeat', directive: 'Make the next 5 films like it.'});
+  assert.equal(out.lessons.table[0].vsNormal, 3.72);
+  assert.equal(out.lessons.table[0].hit, true);
+  assert.equal(insightSummary({summary: 'x', plan: {normal: 10, stage: 'drop tables'}}).lessons.plan.stage, 'test');
 });
 
 test('edit options are checked and reach the workflow', async () => {

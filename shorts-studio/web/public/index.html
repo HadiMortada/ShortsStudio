@@ -2906,13 +2906,20 @@ function renderInsights() {
   const facts = [l.bestSeconds ? `Best length: about ${l.bestSeconds} s` : '', l.bestTimes.length ? 'Best times: ' + l.bestTimes.join(', ') : ''].filter(Boolean);
   const films = (l.table || []).map((f) => h('a', {class: 'ins-film', href: f.url, target: '_blank', rel: 'noopener'},
     h('b', {dir: 'auto'}, f.title),
-    h('span', {}, [`${compact(f.views)} views`, f.viewsPerDay !== null ? `${compact(f.viewsPerDay)}/day` : '',
+    h('span', {}, [`${compact(f.views)} views`, f.vsNormal != null ? `${f.vsNormal}× normal${f.hit ? ' · HIT' : ''}`
+      : f.viewsPerDay !== null ? `${compact(f.viewsPerDay)}/day` : '',
       f.watchedPercent !== null ? `watched ${Math.round(f.watchedPercent)}%` : '',
       f.afterHook !== null ? `${Math.min(100, Math.round(f.afterHook * 100))}% stayed past the start` : '',
       f.subscribersGained ? `+${f.subscribersGained} subscribers` : ''].filter(Boolean).join(' · '))));
   $('insightsBody').replaceChildren(...[
     section('In short', h('p', {class: 'ins-summary', dir: 'auto'}, l.summary),
       l.early ? h('p', {class: 'note', style: 'padding-top:0'}, 'Early signs: lessons get more reliable as more films are published.') : null),
+    l.format ? section('Your format', h('p', {class: 'ins-summary', dir: 'auto'}, h('b', {}, l.format.name), ' ', l.format.recipe),
+      l.format.firstFrame ? h('p', {class: 'note', style: 'padding-top:0', dir: 'auto'}, 'First frame: ' + l.format.firstFrame) : null,
+      l.format.why ? h('p', {class: 'note', style: 'padding-top:0', dir: 'auto'}, l.format.why) : null) : null,
+    l.plan ? section('Where you stand', h('p', {class: 'ins-summary'},
+      `Your normal: ${compact(l.plan.normal)} views. A hit: ${compact(l.plan.hitBar)}+ views. Hits so far: ${l.plan.hits}.`),
+      l.plan.directive ? h('p', {class: 'note', style: 'padding-top:0', dir: 'auto'}, l.plan.directive) : null) : null,
     l.rules.length ? section('Every new film follows', list(l.rules),
       h('p', {class: 'note', style: 'padding-top:0'}, 'Autopilot topics and new ideas follow these too.')) : null,
     l.working.length ? section('What works', list(l.working)) : null,

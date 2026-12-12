@@ -630,13 +630,21 @@ export function insightSummary(data) {
   if (!data || typeof data !== 'object') return {lessons: null};
   const table = (Array.isArray(data.table) ? data.table : []).slice(0, 30)
     .filter((r) => r && /^https:\/\/www\.youtube\.com\/shorts\/[\w-]{11}$/.test(String(r.url)))
-    .map((r) => ({title: text(r.title, 150), url: r.url, views: num(r.views), viewsPerDay: num(r.viewsPerDay),
+    .map((r) => ({title: text(r.title, 150), url: r.url, views: num(r.views), vsNormal: num(r.vsNormal), hit: r.hit === true,
+      viewsPerDay: num(r.viewsPerDay),
       watchedPercent: num(r.watchedPercent), afterHook: num(r.afterHook), subscribersGained: num(r.subscribersGained),
       ageDays: num(r.ageDays)}));
   return {lessons: data.summary ? {summary: text(data.summary, 600), films: num(data.films) || 0, early: !!data.early,
     by: text(data.by, 40), working: findings(data.working), notWorking: findings(data.notWorking), rules: list(data.rules, 8, 240),
     moreTopics: list(data.moreTopics, 6, 120), lessTopics: list(data.lessTopics, 6, 120), hooks: list(data.hooks, 4, 200),
-    bestSeconds: num(data.bestSeconds), bestTimes: list(data.bestTimes, 3, 40), experiments: list(data.experiments, 3, 240), table} : null,
+    bestSeconds: num(data.bestSeconds), bestTimes: list(data.bestTimes, 3, 40), experiments: list(data.experiments, 3, 240), table,
+    format: data.format && typeof data.format === 'object' && data.format.name ? {name: text(data.format.name, 80),
+      recipe: text(data.format.recipe, 400), firstFrame: text(data.format.firstFrame, 300), why: text(data.format.why, 300),
+      since: num(data.format.since)} : null,
+    plan: data.plan && typeof data.plan === 'object' && num(data.plan.normal) ? {normal: num(data.plan.normal),
+      hitBar: num(data.plan.hitBar), hits: num(data.plan.hits) || 0,
+      stage: ['repeat', 'keep', 'test', 'switch'].includes(data.plan.stage) ? data.plan.stage : 'test',
+      directive: text(data.plan.directive, 600)} : null} : null,
     updatedAt: num(data.updatedAt), checkedAt: num(data.checkedAt), problem: text(data.problem, 300)};
 }
 async function readInsights(env) {

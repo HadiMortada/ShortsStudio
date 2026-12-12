@@ -182,7 +182,8 @@ class IdeaFilmTests(unittest.TestCase):
             self.assertEqual(result['state'], 'ready')
             # The owner's own film: its topic stays, the review only gives fixes.
             self.assertIn('Do not change the topic', prompts[0])
-            self.assertIn('typical film: 214.0 views/day', prompts[0])
+            self.assertIn('Normal: 1000 views', prompts[0])
+            self.assertIn('1600 views (1.6x normal)', prompts[0])
             self.assertIn('41% stayed past the start', prompts[0])
             self.assertIn('Opening line: "Ice should sink."', prompts[0])
             self.assertIn("BEFORE THIS FILM, CHATGPT STUDIED THE CHANNEL'S LATEST NUMBERS", author.prompts[0])

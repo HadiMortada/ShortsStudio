@@ -740,7 +740,8 @@ async def create(args, *, author, review, render, writers=None, now=None, choose
             if automation is not None and not (idea or saved):
                 try:
                     topic, _ = await asyncio.to_thread(choose_topic, writers, options['autonomous'], automation.history(),
-                                                        options['avoid'], options.get('viewData'))
+                                                        options['avoid'], options.get('viewData'),
+                                                        options.get('lessons', ''))
                     backup_brief = topic['brief']
                 except WriterUnavailable:
                     state = {'state': 'failed', 'message': 'No writer was available to choose a topic today. '

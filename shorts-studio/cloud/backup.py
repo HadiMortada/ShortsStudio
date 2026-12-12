@@ -180,11 +180,12 @@ Return ONLY a JSON object:
 Each scene: {{"type": one of {list(SCENE_TYPES)}, "title": short on-screen text (max 60 chars),
   "say": the exact narration sentence(s) spoken while this scene is on screen, ...}}
 The scene is shown exactly while its "say" line is spoken, so on-screen text must match its own line.
-Retention: the hook scene's line must be a bold question or surprising claim said in the first seconds;
+Retention: the hook scene states the surprising thing plainly in 8 words or fewer, from the first second
+(e.g. "This can floats. Its twin sinks."), not a question; its title names the strange thing in 2-5 words;
 keep every line short; the last line should connect back to the opening so the Short loops naturally.
 Keep the narration and scene text focused on the story. Studio handles the Like & Subscribe ending.
 Type-specific fields:
-- hook: first scene, strong question or surprising line; optional "icon" (one emoji), "subtitle"
+- hook: first scene, the surprising thing stated plainly; optional "icon" (one emoji), "subtitle"
 - statement: "title", optional "highlight" (one key word from title), "subtitle"
 - number: "value" (number), optional "unit" (e.g. "%", "km", "x"), "title" explains the number
 - bars: "items": 2-5 of {{"label", "value"}}, optional "unit"
@@ -212,8 +213,8 @@ Audience: {settings.get('audience', '')}
 Language: {settings.get('language', '')}
 Tone: {settings.get('tone', '')}
 Avoid these recent topics: {json.dumps(recent, ensure_ascii=False)}
-Prefer a concrete question, misconception or story with a strong visual hook, using only
-well-established knowledge.{' Choose the kind of topic the most-viewed Shorts below are about (a fresh angle, not a copy).' + data if data else ''}
+Prefer a surprising thing that can be shown happening in the first second, using only
+well-established knowledge. If THE CHANNEL'S FORMAT is given, the topic must fit it.{' Choose the kind of topic the most-viewed Shorts below are about (a fresh angle, not a copy).' + data if data else ''}
 Return ONLY JSON:
 {{"topic": string, "angle": string, "brief": a 2-4 sentence creative brief in the requested language}}'''
 
@@ -390,7 +391,7 @@ class BackupAuthor:
         return json.dumps(self.design, ensure_ascii=False)
 
 
-def choose_topic(writers, settings, history, avoid=(), views=None):
+def choose_topic(writers, settings, history, avoid=(), views=None, lessons=''):
     from content import find, rules_text
 
     def validate(raw):
@@ -400,4 +401,4 @@ def choose_topic(writers, settings, history, avoid=(), views=None):
             raise ValueError('Topic touches the owner\'s never list')
         return {'topic': text(raw['topic'], 200), 'angle': text(raw.get('angle', ''), 300),
                 'brief': text(raw['brief'], 2000)}
-    return ask(writers, topic_prompt(settings, history, views) + rules_text(avoid), validate)
+    return ask(writers, topic_prompt(settings, history, views) + (lessons or '') + rules_text(avoid), validate)

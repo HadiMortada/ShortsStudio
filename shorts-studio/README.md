@@ -327,6 +327,32 @@ published, Activity notes it, and the film can be published again (the YouTube u
 cleared). A Short you only make private still counts as uploaded. Instagram posts always go up as
 Reels, and YouTube uploads are vertical and short, so YouTube shows them as Shorts.
 
+## Format, hits and the first second (`cloud/strategy.py`)
+
+Shorts that stall near 1,000 views lose their first small test audience in the first second. What
+decides most of the difference is the idea, meaning one format viewers understand in a second, and
+the first frame. Posting time, length and hashtags matter little. So the studio works like this:
+
+- **Your normal**: the median views of your newest 20 films that are at least 3 days old. Each film is
+  compared with it (**× normal**), never by views per day, which only rewards young films. A **hit**
+  is 3× normal or more.
+- **Your format**: the weekly analysis (`lessons.json` → `format`) names one format: a recipe plus
+  what the first frame shows. Every autopilot topic, Up next idea and film uses it with a new idea
+  each time. The format only changes when the numbers say so.
+- **What to do next** (`plan.stage`):
+  - **repeat**: a hit in the last 5 films. The next films copy it with a new twist.
+  - **keep**: the format has had a hit. Keep making it.
+  - **test**: a new format. It is not judged before about 10 films.
+  - **switch**: 20 or more films in the format and no hit. The analysis picks a new format from your
+    best films and the most-viewed Shorts on your subject.
+- **The first second**: every film opens cold on the surprising moment already happening. It must
+  pass the sound-off test: muted, the first frame shows what is happening and why it is strange. The
+  first spoken line is a plain statement of 8 words or fewer, not a question. The visual review
+  fails a first frame that is a title card, an empty set-up or a text-only question, and the film is
+  repaired before upload.
+
+**Insights** shows your format, your normal, the hit bar and what to do next.
+
 ## Autopilot topics
 
 Autopilot runs a list of **topics**. Each topic has its own subject, audience, language, tone,

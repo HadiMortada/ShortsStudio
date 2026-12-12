@@ -193,35 +193,71 @@ def collect(films, source, zone='UTC', opener=urlopen, now=None):
     return rows, ' '.join(dict.fromkeys(problems))
 
 
-def lessons_prompt(rows, settings):
+FORMAT_NEW = '''"format": a NEW format for the next films: {"name": 2-5 words, "recipe": one or two sentences a
+scriptwriter can repeat every time (what is on screen, what the twist is, how it ends), "firstFrame": what
+the viewer sees in the very first frame, muted, "why": the numbers behind the choice}. A format is a recipe
+viewers get in one second (e.g. "a town with one strange rule", "two identical objects, one does
+something impossible", "the hidden reason behind something you use every day"), repeated with a new idea
+every time. Base it on what gets views: this channel's films with the highest vsNormal, and the
+most-viewed Shorts on the subject (if listed). Pick one format, not a mix, and make it the channel's own
+(own visuals, voice and ideas), never a copy of another channel's videos.'''
+FORMAT_KEEP = '''"format": the current format, kept under the same name, with "recipe" and "firstFrame" sharpened by
+what its best films share: {"name", "recipe", "firstFrame", "why"}.'''
+
+
+def lessons_prompt(rows, settings, plan=None, views=None, current=None):
+    """plan: strategy.summary() of these rows; views: the most-viewed Shorts on the subject (trends);
+    current: the channel's format so far ({name, recipe, firstFrame}) or None."""
+    from strategy import FIRST_SECOND, HIT
     deep = any('watchedPercent' in r for r in rows)
+    plan = plan or {}
+    switch = plan.get('stage') == 'switch' or not current
+    if current:
+        fmt = (f'CURRENT FORMAT: {json.dumps(current, ensure_ascii=False)}. Stage: {plan.get("stage")}. '
+               + plan.get('directive', ''))
+    else:
+        fmt = 'The channel has no fixed format yet. ' + plan.get('directive', '')
+    data = ''
+    if views:
+        from trends import prompt_block
+        data = prompt_block(views)
     return f'''You are the analyst for a YouTube Shorts channel that makes short animated explainers.
 Subject: {settings.get('domain') or 'Science and general knowledge'}. Audience: {settings.get('audience', 'General')}.
-Below are the channel's own films with their real numbers (newest first). viewsPerDay is the fairest
-way to compare films of different ages; films under 2 days old are still growing.
+Below are the channel's own films with their real numbers (newest first). vsNormal is the fairest way to
+compare films: views divided by this channel's normal ({plan.get('normal')} views, the median of its newest
+grown films). A HIT is {HIT:g}x normal or more ({plan.get('hitBar')}+ views). Do not rank films by
+viewsPerDay: Shorts get most of their views in the first days, so it only rewards young films. Films
+under 3 days old are still growing.
 {'watchedPercent is the average share of the film watched; stillWatching.afterHook is the share of viewers still watching after the first ~3 seconds (the hook), middle and end are later points, and above 1 means people replayed; relative compares the curve with similar Shorts on YouTube (0.5 is typical).' if deep else 'Only views, likes and comments are available (no watch-time data).'}
 
-Find out why some films get many more views than others. Compare the best quarter with the worst
-quarter: topics, angles, hooks (the first sentence), length, language, voice, real photos vs
-animation, AI media, hashtags, posting day and hour, and (when available) how many people stay past
-the hook and to the end. Only state what the numbers support; with fewer than 5 films, call the
-lessons early signs. Never invent numbers. Write rules a scriptwriter can follow in the next film.
+How Shorts grow: a new Short is shown to a small group first; if they swipe away, it stops near 1,000
+views. Most of the difference comes from the idea (the format) and the first second, not posting time,
+day, length or hashtags. Hits come in streaks, so after a hit the next films should copy its format.
+{fmt}
+
+Find out why some films get more views than others. Compare the films with the highest vsNormal with
+the lowest: topics, formats, angles, hooks (the first sentence and what is on screen first), length,
+real photos vs animation, AI media and (when available) how many people stay past the hook and to the
+end. Only state what the numbers support; with fewer than 5 films, call the lessons early signs. Never
+invent numbers. Write rules a scriptwriter can follow in the next film.
+{FIRST_SECOND}
 
 FILMS:
 {json.dumps(rows, ensure_ascii=False)}
-
+{data}
 Return ONLY JSON: {{"summary": 2-3 plain sentences on what drives views on this channel,
 "working": [{{"lesson": string, "evidence": the numbers behind it}}] (up to 6),
 "notWorking": [{{"lesson": string, "evidence": string}}] (up to 6),
-"rules": [up to 8 short, concrete instructions for the next films, e.g. "Open with a surprising question in the first 2 seconds"],
+"rules": [up to 8 short, concrete instructions for the next films, e.g. "Show the result in the first frame, explain it after"],
+{FORMAT_NEW if switch else FORMAT_KEEP},
 "moreTopics": [up to 6 kinds of topics to make more of], "lessTopics": [up to 6 kinds to make less of],
 "hooks": [up to 4 opening lines from the best films that worked, quoted exactly],
 "bestSeconds": the film length in seconds that works best, or null,
-"bestTimes": [up to 3 posting times like "Friday 18:00", only if the data shows a difference],
+"bestTimes": [up to 3 posting times like "Friday 18:00", only if the data shows a clear difference],
 "experiments": [up to 3 things to try next to learn more]}}'''
 
 
-def clean_lessons(raw, rows, problem=''):
+def clean_lessons(raw, rows, problem='', plan=None, previous=None):
     from backup import text
 
     def items(key, limit, size=240):
@@ -245,15 +281,44 @@ def clean_lessons(raw, rows, problem=''):
         best = best if best and 15 <= best <= 60 else None
     except (TypeError, ValueError):
         best = None
-    top = sorted(rows, key=lambda r: -r['viewsPerDay'])
-    return {'updatedAt': int(time.time()), 'films': len(rows), 'early': len(rows) < 5, 'problem': problem,
-            'summary': text(raw['summary'], 600), 'working': findings('working'), 'notWorking': findings('notWorking'),
-            'rules': rules, 'moreTopics': items('moreTopics', 6, 120), 'lessTopics': items('lessTopics', 6, 120),
-            'hooks': items('hooks', 4, 200), 'bestSeconds': best, 'bestTimes': items('bestTimes', 3, 40),
-            'experiments': items('experiments', 3),
-            'table': [{k: r.get(k) for k in ('title', 'url', 'views', 'viewsPerDay', 'likes', 'watchedPercent',
-                                             'subscribersGained', 'ageDays', 'seconds')}
-                      | {'afterHook': (r.get('stillWatching') or {}).get('afterHook')} for r in top[:30]]}
+    now = int(time.time())
+    plan = plan or {}
+    top = sorted(rows, key=lambda r: (-(r['vsNormal'] if r.get('vsNormal') is not None else -1), -r['viewsPerDay']))
+    out = {'updatedAt': now, 'films': len(rows), 'early': len(rows) < 5, 'problem': problem,
+           'summary': text(raw['summary'], 600), 'working': findings('working'), 'notWorking': findings('notWorking'),
+           'rules': rules, 'moreTopics': items('moreTopics', 6, 120), 'lessTopics': items('lessTopics', 6, 120),
+           'hooks': items('hooks', 4, 200), 'bestSeconds': best, 'bestTimes': items('bestTimes', 3, 40),
+           'experiments': items('experiments', 3),
+           'table': [{k: r.get(k) for k in ('title', 'url', 'views', 'vsNormal', 'hit', 'viewsPerDay', 'likes',
+                                            'watchedPercent', 'subscribersGained', 'ageDays', 'seconds')}
+                     | {'afterHook': (r.get('stillWatching') or {}).get('afterHook')} for r in top[:30]]}
+    if plan:
+        out['plan'] = {k: plan.get(k) for k in ('normal', 'hitBar', 'stage', 'films', 'grown', 'hits', 'hit',
+                                                'sinceHit', 'directive')}
+    fmt = clean_format(raw.get('format'), (previous or {}).get('format'), plan.get('stage'), now)
+    if fmt:
+        out['format'] = fmt
+    return out
+
+
+def clean_format(new, old, stage, now):
+    """The channel's format. It stays the same (and keeps its start date) until the stage is 'switch':
+    a format is only judged after enough films, so the analyst may sharpen its wording, not replace it."""
+    from backup import text
+    old = old if isinstance(old, dict) and text(old.get('name'), 80) else None
+    new = new if isinstance(new, dict) and text(new.get('name'), 80) else None
+
+    def fields(x):
+        return {'name': text(x.get('name'), 80), 'recipe': text(x.get('recipe'), 400),
+                'firstFrame': text(x.get('firstFrame'), 300), 'why': text(x.get('why'), 300)}
+    if old and stage != 'switch':
+        kept = {**old}
+        if new:  # sharpened wording, same format
+            kept.update({k: v for k, v in fields(new).items() if v and k != 'name'})
+        return kept
+    if new:
+        return {**fields(new), 'since': now, 'previous': old.get('name') if old else ''}
+    return old
 
 
 def lessons_block(path=LESSONS):
@@ -275,7 +340,34 @@ def lessons_block(path=LESSONS):
         lines.append('Openings that worked: ' + ' | '.join(f'"{h}"' for h in data['hooks'][:4]))
     if data.get('bestSeconds'):
         lines.append(f'Best length so far: about {data["bestSeconds"]} seconds.')
-    return '\n'.join(lines) + '\n'
+    return '\n'.join(lines) + '\n' + format_block(data)
+
+
+def format_block(data):
+    """The channel's format and what its numbers say to do next ('' before the first analysis with it)."""
+    fmt = data.get('format') if isinstance(data.get('format'), dict) else None
+    plan = data.get('plan') if isinstance(data.get('plan'), dict) else {}
+    lines = []
+    if fmt and fmt.get('name'):
+        lines.append(f'\nTHE CHANNEL\'S FORMAT: "{fmt["name"]}". ' + (fmt.get('recipe') or '')
+                     + (f' First frame: {fmt["firstFrame"]}' if fmt.get('firstFrame') else ''))
+        lines.append('Every film and idea uses this format, with a new idea each time, unless the owner\'s brief '
+                     'asks for something else. Viewers should recognise the format in one second.')
+    if plan.get('normal'):
+        lines.append(f'The channel\'s normal is {plan["normal"]} views; a hit is {plan.get("hitBar")}+ views.')
+    if plan.get('directive') and plan.get('stage') != 'switch':
+        lines.append(plan['directive'])
+    return '\n'.join(lines) + '\n' if lines else ''
+
+
+def saved_views(lane, path=None):
+    """The most-viewed Shorts on a topic's subject, as the ideas step last saved them (or None)."""
+    from trends import TRENDS
+    try:
+        saved = json.loads(Path(path or TRENDS).read_text(encoding='utf-8')).get('lanes', {}).get(lane or 'default')
+    except (OSError, ValueError, AttributeError):
+        return None
+    return saved if isinstance(saved, dict) and saved.get('top') else None
 
 
 async def claude_lessons(prompt):
@@ -300,7 +392,8 @@ def main():
     except (OSError, ValueError):
         pass
     from slots import topics_of
-    first = topics_of(settings)[0][1]
+    from strategy import summary as strategy_summary
+    lane, first = topics_of(settings)[0]
     films = Library(os.environ['GITHUB_REPOSITORY']).index()
     rows, problem = collect(films, os.environ, settings.get('timezone') or 'UTC')
     target = RepositoryFile(LESSONS)
@@ -311,16 +404,22 @@ def main():
         summary('Nothing to learn yet. ' + problem)
         return
     print(f'Read the numbers of {len(rows)} films.', file=sys.stderr)
-    prompt = lessons_prompt(rows, first)
+    current = old.get('format') if isinstance(old.get('format'), dict) and old['format'].get('name') else None
+    plan = strategy_summary(rows, (current or {}).get('since'))
+    print(f'Normal {plan["normal"]} views, {plan["hits"]} hits, stage {plan["stage"]}.', file=sys.stderr)
+    prompt = lessons_prompt(rows, first, plan, saved_views(lane), current)
     import ai
     who = ai.name()
+
+    def clean(raw):
+        return clean_lessons(raw, rows, problem, plan, old)
     try:
         raw = asyncio.run(claude_lessons(prompt))
-        lessons = clean_lessons(raw, rows, problem)
+        lessons = clean(raw)
     except Exception as error:
         print(who + ' could not analyze the films:', str(error)[:300], file=sys.stderr)
         from backup import ask, writers_from_env
-        lessons, _ = ask(writers_from_env(), prompt, lambda raw: clean_lessons(raw, rows, problem))
+        lessons, _ = ask(writers_from_env(), prompt, clean)
         who = 'the free backup writer'
     lessons['by'] = who
     lessons['checkedAt'] = lessons['updatedAt']
@@ -363,12 +462,18 @@ def snapshot(out, source=None, settings_path=SETTINGS):
     return data
 
 
-def numbers_table(rows):
-    """The fresh numbers, newest first, with the channel's typical views per day for comparison."""
-    grown = sorted(r['viewsPerDay'] for r in rows if r.get('ageDays', 0) >= 2) or sorted(r['viewsPerDay'] for r in rows)
-    import statistics
-    typical = round(statistics.median(grown), 1) if grown else 0
-    lines = [f"THIS CHANNEL'S FILMS, READ JUST NOW (newest first; typical film: {typical} views/day):"]
+def numbers_table(rows, since=None):
+    """The fresh numbers, newest first, each against the channel's normal, and what they say to do next."""
+    from strategy import summary as strategy_summary
+    rows = [dict(r) for r in rows]
+    plan = strategy_summary(rows, since)
+    if plan['normal']:
+        head = (f"THIS CHANNEL'S FILMS, READ JUST NOW (newest first). Normal: {plan['normal']} views "
+                f"(median of the newest grown films); a hit is {plan['hitBar']}+ views. Compare films by "
+                "x normal, not views per day.")
+    else:
+        head = "THIS CHANNEL'S FILMS, READ JUST NOW (newest first):"
+    lines = [head]
     for r in rows[:20]:
         extra = [f'{r.get("likes", 0)} likes', f'{r.get("comments", 0)} comments']
         if r.get('watchedPercent') is not None:
@@ -379,8 +484,11 @@ def numbers_table(rows):
         if r.get('subscribersGained'):
             extra.append(f'+{r["subscribersGained"]} subscribers')
         lines.append(f'- "{r.get("title", "")}" ({r.get("ageDays")} days old, {r.get("seconds")} s, posted '
-                     f'{r.get("postedDay", "")} {r.get("postedHour", "")}): {r.get("views")} views, {r.get("viewsPerDay")}/day, '
-                     + ', '.join(extra) + (f'. Opening line: "{r["hook"]}"' if r.get('hook') else ''))
+                     f'{r.get("postedDay", "")} {r.get("postedHour", "")}): {r.get("views")} views'
+                     + (f' ({r["vsNormal"]}x normal{", A HIT" if r.get("hit") else ""})' if r.get('vsNormal') is not None else '')
+                     + ', ' + ', '.join(extra) + (f'. Opening line: "{r["hook"]}"' if r.get('hook') else ''))
+    if plan.get('directive'):
+        lines.append('WHAT THE NUMBERS SAY: ' + plan['directive'])
     return '\n'.join(lines) + '\n'
 
 
@@ -395,11 +503,13 @@ def evidence_text(path=LESSONS, views=None, numbers=None):
         data = {}
     table = data.get('table') if isinstance(data, dict) else None
     rows = numbers.get('rows') if isinstance(numbers, dict) else None
+    fmt = data.get('format') if isinstance(data, dict) and isinstance(data.get('format'), dict) else {}
     if isinstance(rows, list) and rows:
-        parts.append(numbers_table(rows))
+        parts.append(numbers_table(rows, fmt.get('since')))
     elif isinstance(table, list) and table:
-        parts.append("This channel's films, most views per day first:\n" + '\n'.join(
-            f'- "{r.get("title", "")}": {r.get("views")} views, {r.get("viewsPerDay")}/day'
+        parts.append("This channel's films, best first:\n" + '\n'.join(
+            f'- "{r.get("title", "")}": {r.get("views")} views'
+            + (f' ({r["vsNormal"]}x normal)' if r.get('vsNormal') is not None else f', {r.get("viewsPerDay")}/day')
             + (f', watched {r["watchedPercent"]}%' if r.get('watchedPercent') is not None else '')
             + (f', {round(r["afterHook"] * 100)}% stayed past the start' if r.get('afterHook') is not None else '')
             for r in table[:20] if isinstance(r, dict)) + '\n')
@@ -416,8 +526,9 @@ def idea_review_prompt(pool, evidence, settings, brief=''):
                   'about how to make it (hook, title, length, pacing, examples). Leave pick null and remove empty.')
     elif ideas:
         choice = f'''Then judge each idea in the Up next list against the evidence. Pick the ONE idea most likely
-to make viewers stop scrolling, watch to the end and subscribe. Mark an idea for removal only when the
-evidence shows people are not interested in it (it is the kind of topic that got few views here, or
+to make viewers stop scrolling, watch to the end and subscribe. If THE CHANNEL'S FORMAT is given,
+pick an idea in that format, and after a hit one most like the hit. Mark an idea for removal when it does
+not fit the channel's format, or when the evidence shows people are not interested in it (it is the kind of topic that got few views here, or
 nothing like it gets views on Shorts), and say why with the number behind it. Keep ideas you are unsure
 about. If no idea is worth making, set pick to null and describe in "direction" the kind of topic to
 research instead, based on what got views.
@@ -429,11 +540,13 @@ UP NEXT IDEAS:
     return f'''You are the producer of a YouTube Shorts channel. Before the next film is made, study the real
 numbers below and decide how this film gets more views, likes and subscribers than the last ones.
 Subject: {settings.get('domain') or 'General knowledge'}. Audience: {settings.get('audience', 'General')}.
-1. Mistakes: compare the recent films with the channel's best (views per day, likes, comments and, when
-shown, how many stayed past the start and how much was watched). Name what the weaker films did wrong:
-topic, opening line, title, length, pacing, posting time. Only what the numbers support, with the numbers.
+1. Mistakes: compare the recent films with the channel's best (views against the channel's normal,
+likes, comments and, when shown, how many stayed past the start and how much was watched; not views per
+day, which only rewards young films). Name what the weaker films did wrong: format, topic, what the
+first frame showed, opening line, title, length. Shorts that stop near 1,000 views lost the first test
+audience in the first second, so look there first. Only what the numbers support, with the numbers.
 2. Fixes: up to 5 short, concrete instructions the writer must follow in THIS film to avoid those
-mistakes and repeat what worked.
+mistakes and repeat what worked. One of them says exactly what the first frame shows.
 3. {choice}
 Do not search the web; use only this evidence. Never invent numbers.
 {evidence}

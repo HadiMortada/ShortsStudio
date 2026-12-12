@@ -39,14 +39,18 @@ Tone: {settings.get('tone', 'Clear, engaging and factual')}
 {data}Use WebSearch to find what is getting the most views right now on YouTube Shorts, TikTok and Instagram
 Reels in this subject, and what people are curious about (questions people ask, surprising discoveries
 in the news, common myths, seasonal events). {'Build on the real view data above: notice which sub-topics, formats and hooks get the most views, and propose fresh films in those winning patterns (never copy a title). ' if data else ''}Do not invent trends,
-search volumes or view counts. Propose {count} different topics, each a specific question,
-surprising fact, myth or story with a strong visual hook that works in 20-40 seconds, using only
-well-established knowledge. Vary sub-topics. Avoid these recent topics: {json.dumps(recent, ensure_ascii=False)}
+search volumes or view counts. Propose {count} different topics, each a specific surprising thing
+that can be SHOWN happening, that works in 20-40 seconds, using only well-established knowledge.
+If THE CHANNEL'S FORMAT is given below, every idea uses that format with a new idea, so viewers
+recognise it in one second; vary the subject, not the format. One-second test: a viewer who sees
+only the first frame, muted, gets what is happening and why it is strange. Drop ideas that fail it.
+Avoid these recent topics: {json.dumps(recent, ensure_ascii=False)}
 and these already queued: {json.dumps(queued, ensure_ascii=False)}.
-Rank by how many views each is likely to get: proven demand first, then how likely it is to make a
-viewer stop scrolling and watch to the end.
+Rank by how many views each is likely to get: proven demand first, then how likely the first frame
+is to make a viewer stop scrolling, then how likely they are to watch to the end.
 {lessons}Return ONLY JSON: {{"ideas": [{{"topic": short title in the requested language,
-"angle": the hook in one line, "brief": a 2-4 sentence creative brief in the requested language,
+"angle": the hook in one line, "brief": a 2-4 sentence creative brief in the requested language
+that starts with "First frame:" and the surprising moment already happening on screen,
 "reason": why it should interest people, one line, "score": 1-100,
 "signal": the real demand it rides, one short line with a number only if you saw it (e.g. "Similar Short:
 2.1M views this month"; empty if none),
