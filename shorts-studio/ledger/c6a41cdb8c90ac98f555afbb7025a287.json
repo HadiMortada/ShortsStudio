@@ -1,5 +1,9 @@
 {
- "state": "upload_started",
+ "state": "posted",
  "startedAt": 1797114646.952214,
- "privacy": "public"
+ "privacy": "public",
+ "url": "https://www.youtube.com/shorts/XN6CVF063-8",
+ "videoId": "XN6CVF063-8",
+ "finishedAt": 1797114649.3162692,
+ "scheduledFor": null
 }
