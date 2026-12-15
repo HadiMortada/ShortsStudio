@@ -1,128 +1,146 @@
 {
- "updatedAt": 1797113822,
+ "updatedAt": 1797298528,
  "films": 21,
  "early": false,
  "problem": "",
- "summary": "Every one of the 20 grown films landed between 387 and 1,747 views (0.36x to 1.63x normal), so the format, not the execution, is the ceiling. Almost all were 'two near-identical objects, one behaves differently' demos, and retention does not predict views here: Voyager kept viewers best (115.56% watched, replays) yet got 0.41x, while the candle film kept them worst (relative 0.198) yet got 1.30x. The best film, Japan's blue-green traffic light (1.63x), was not a side-by-side experiment at all. It was a surprising fact about something everyone already sees, and it drew far more reactions than…",
+ "summary": "None of the 21 films is a hit. All sit between 0.36x and 1.63x normal, and 18 of 21 fall between 0.93x and 1.30x, so almost every film stalls in YouTube's first test group of about 1,000 viewers. The two best films, Japan's blue-green light (1.63x) and Shuffled Books (1.44x), also had the highest share watched (70.65% and 72.48%). Japan's light drew far more reaction than anything else (56 likes and 3 comments; no other film passed 24 likes), which points to an idea with a human or cultural surprise rather than another kitchen side-by-side demo. With only one film in the current format, these…",
  "working": [
   {
-   "lesson": "A surprising fact about a familiar, real-world thing beats a kitchen experiment",
-   "evidence": "Japan's green light film: 1.63x (1,747 views), 56 likes (next best 24), 3 of the channel's 4 total comments, 70.69% watched"
+   "lesson": "A surprising reason rooted in people (language, culture, a country) beat every physics demo.",
+   "evidence": "Japan's Green Traffic Lights Are Actually Blue: 1,751 views (1.63x), 56 likes, 3 comments, 70.65% watched. The next best like count on the channel is 24 (Shuffled Books). Twenty side-by-side demos ranged from 0.36x to 1.44x."
   },
   {
-   "lesson": "Hidden design in everyday objects people own does slightly better than lab-style demos",
-   "evidence": "Hand warmer 1.16x (2 shares, relative 0.536), fuel-gauge arrow 1.15x, versus ramp-race/toothpick/raisin demos at 0.36x, 0.45x, 1.02x"
+   "lesson": "Keeping people to the end goes with the best results: the top two films are the two most-watched.",
+   "evidence": "Shuffled Books: 72.48% watched, end 0.332, relative 0.521, 1.44x. Japan: 70.65% watched, 1.63x. Every film under 46% watched stayed at or below 1.02x: Toothpick 35.12% (0.45x), Raisin 44.55% (1.02x), Wrapping Paper 45.25% (0.96x), Plane Wi…"
   },
   {
-   "lesson": "A short, declarative hook that states the strange result works better than a question or 'imagine' set-up",
-   "evidence": "'These shuffled books won't pull apart.' 1.44x; 'Only this candle relights from its smoke.' 1.30x; versus 'How can still water suddenly erupt?' 0.56x and 'Imagine sending a message Monday…' 0.41x"
+   "lesson": "A result that is physically 'impossible' and visible in one still frame works best among the demos.",
+   "evidence": "Shuffled Books, 'won't pull apart' (1.44x). Candle relights from its smoke (1.30x, 19 likes). Rice fork lifts the whole jar (1.21x at only 2.1 days old, still growing). Swirled bottle empties first (1.19x)."
   },
   {
-   "lesson": "A visibly impossible-looking result keeps people to the end and gets shared",
-   "evidence": "Shuffled books: best end retention 0.332, 72.48% watched, 2 shares, 1.44x"
+   "lesson": "Short, declarative hooks that name the strange result hold viewers past the first seconds.",
+   "evidence": "Every film except Voyager has afterHook between 1.029 and 1.246. The top films used one-line claims: 'Japan's green light is actually blue.' (1.085) and 'These shuffled books won't pull apart.' (1.176)."
+  },
+  {
+   "lesson": "A 'hidden thing in an object you own' angle gets people to engage, but it has not lifted views yet.",
+   "evidence": "Hand Warmer: 1.17x, 20 likes, 2 shares, 66.91% watched, relative 0.536. Fuel Gauge: 1.15x. Padlock: 0.98x, 18 likes. All three are average for views, with likes above most demos."
   }
  ],
  "notWorking": [
   {
-   "lesson": "The 'two identical objects, one does X' format has hit its ceiling",
-   "evidence": "About 17 of 20 films use it; none passed 1.44x and most sit at 0.93x–1.19x"
+   "lesson": "The two-identical-objects side-by-side demo has hit a ceiling.",
+   "evidence": "Twenty such films ranged from 0.36x to 1.44x with no hit, and most cluster between 0.93x and 1.21x."
   },
   {
-   "lesson": "Good retention alone does not unlock distribution",
-   "evidence": "Broth-can race: 66.78% watched, relative 0.443, but only 387 views (0.36x); Voyager: 115.56% watched, afterHook 2.253, but 444 views (0.41x)"
+   "lesson": "Opening on a hypothetical ('Imagine…') instead of a visible thing fails, even if the few viewers who stay love it.",
+   "evidence": "Voyager 1: 'Imagine sending a message Monday and hearing back Wednesday.' 444 views (0.41x), even though watched was 115.56% and afterHook was 2.253. The small audience replayed it, but it was not pushed further."
   },
   {
-   "lesson": "Question or 'imagine' openings with nothing happening on screen",
-   "evidence": "Microwave question hook 0.56x (47.84% watched); Voyager 'Imagine…' hook 0.41x"
+   "lesson": "Results that need motion or time to read (a race, a slow balance) do badly in the first frame.",
+   "evidence": "Broth Can race: 389 views (0.36x), even with 66.78% watched. Toothpick balance: 484 views (0.45x), 35.12% watched. These are the channel's three lowest films alongside Voyager."
   },
   {
-   "lesson": "Small, slow tabletop balance and physics demos",
-   "evidence": "Toothpick balance: 0.45x, 35.12% watched, middle retention 0.208, the weakest curve on the channel"
+   "lesson": "Films without real photos did slightly worse; this is a weak sign because there are only 4 such films.",
+   "evidence": "No real photos: Toothpick 0.45x, Paper Bridge 0.93x, Raisin 1.02x, Vortex 1.19x. The real-photo films' median is about 1.0x and includes both top films."
   },
   {
-   "lesson": "Space or news tie-ins did not lift views",
-   "evidence": "Starship 0.96x, Voyager 0.41x"
+   "lesson": "Endings lose almost everyone, which limits replays.",
+   "evidence": "end is below 0.20 in 15 of 21 films (for example Candle 0.094, Plane Window 0.078, Windshield 0.066). Only Shuffled Books (0.332), Voyager (0.352), Hand Warmer (0.265), Ribbed Can (0.263) and Match (0.246) kept more."
   }
  ],
  "rules": [
-  "Open on the strange result itself, full-frame and real, with no set-up, title card or question",
-  "The first line states the oddity as a plain fact in 8 words or fewer, e.g. '[Thing] is actually [surprising thing].'",
-  "Pick subjects the viewer sees every day but never questioned: signs, apps, money, food packaging, cars, keyboards",
-  "Put a 3–5 word caption on the first frame so the oddity reads with the sound off",
-  "Give the reason by second 10, then add one bonus surprise before the end to earn the last 20%",
-  "End on a line that invites a reply (e.g. 'Which country does it differently?'), since the Japan film drew 3 of 4 comments",
-  "Drop question hooks and 'imagine' hooks",
-  "Keep it 25–35 seconds and cut every line that only restates the result"
+  "First frame: a real, close photo of the familiar object with the odd detail circled and a 3–5 word caption that names the surprise. It must make sense muted.",
+  "Open with a flat claim that names the strange fact, like 'Japan's green light is actually blue.' Never open with 'Imagine…', a question or a set-up.",
+  "Prefer reasons that come from people (a word, a law, a history, a country) over pure physics. Japan's language reason got 56 likes against 24 at most for the rest.",
+  "The surprise must be visible in one still image. Do not use races, slow processes or anything that needs time to read.",
+  "Reveal the reason by the middle, then end on one place or thing where it is different, shown as a real photo.",
+  "Cut any line that only repeats the claim. Target 70%+ watched, as the top two films did.",
+  "Make the last frame echo the first frame, so a replay feels natural.",
+  "Use real photos, not illustrations, for the object and for the 'different place' ending."
  ],
  "moreTopics": [
-  "Country-to-country differences in everyday things (lights, signs, plugs, money)",
-  "Why everyday designs are the way they are (colours, shapes, layouts)",
-  "Hidden markings and features on things people own",
-  "Language quirks behind visible objects",
-  "Everyday products whose real reason is surprising (hand warmers, cans)"
+  "Colours or shapes that differ by country because of language or history (signs, lights, plugs, mailboxes)",
+  "Everyday numbers and layouts with an odd origin (keyboard order, clock faces, paper sizes)",
+  "Hidden design details in objects people own (fuel arrow, padlock hole, hand warmer), told as 'why it is this way'",
+  "Defaults that are a historical accident and are still used today",
+  "Objects where one country or place does it differently, shown with a real photo"
  ],
  "lessTopics": [
-  "Tabletop balance and ramp-race physics demos",
-  "Abstract space facts with no visible object (light delay)",
-  "News tie-ins (rocket launches)",
-  "Kitchen safety warnings (microwave, windshield)",
-  "Classic kids' science-fair experiments (raisins, paper bridges)"
+  "Two-identical-objects kitchen physics demos",
+  "Races or slow processes whose result can't be read in one frame",
+  "Space topics opened with a hypothetical (Voyager 0.41x)",
+  "Balance or trick setups shown as illustrations instead of real photos (Toothpick 0.45x)",
+  "Car-care warnings framed as tips (Windshield 0.99x, end 0.066)"
  ],
  "hooks": [
   "Japan's green light is actually blue.",
   "These shuffled books won't pull apart.",
   "Only this candle relights from its smoke.",
-  "Only the opened warmer gets hot."
+  "The swirled bottle empties first."
  ],
  "bestSeconds": null,
  "bestTimes": [],
  "experiments": [
-  "Run 10 films in the 'Hidden Reason Behind a Default' format and judge them only on vsNormal after 3+ days, against the old format's 0.36x–1.63x range",
-  "Within the new format, test 5 'country difference' films against 5 'why it's designed this way' films to see which half drives comments and views",
-  "Fix the metadata: several films' topic/angle fields describe a different video (the padlock film lists ice cream, the candle film lists ribbon, the hand warmer film lists a bullet train), so future analysis can trust them"
+  "Make the next ~10 films in the Hidden Reason format, keeping the first-frame style fixed, and split them between human-origin reasons (language, history) and engineering reasons (padlock-style). This shows which kind carries the format.",
+  "Test the ending: on half the films, end on an image that matches the first frame. Compare end and watchedPercent, since most films keep fewer than 20% to the end.",
+  "Test a tighter cut of about 20–24 seconds against the usual 29–35. The young 24-second Rice Fork film is already at 1.21x, and length has shown no clear effect so far."
  ],
  "table": [
   {
    "title": "Japan's Green Traffic Lights Are Actually Blue #japan #trafficlight",
    "url": "https://www.youtube.com/shorts/h_DRwxPW0yw",
-   "views": 1747,
+   "views": 1751,
    "vsNormal": 1.63,
    "hit": false,
-   "viewsPerDay": 140.9,
+   "viewsPerDay": 120.4,
    "likes": 56,
-   "watchedPercent": 70.69,
+   "watchedPercent": 70.65,
    "subscribersGained": 2,
-   "ageDays": 12.4,
+   "ageDays": 14.5,
    "seconds": 35,
-   "afterHook": 1.086
+   "afterHook": 1.085
   },
   {
    "title": "Shuffled Books Won't Pull Apart #InterleavedBooks #Friction",
    "url": "https://www.youtube.com/shorts/q644dTq0USM",
-   "views": 1548,
+   "views": 1549,
    "vsNormal": 1.44,
    "hit": false,
-   "viewsPerDay": 103.2,
+   "viewsPerDay": 90.4,
    "likes": 24,
    "watchedPercent": 72.48,
    "subscribersGained": 0,
-   "ageDays": 15.0,
+   "ageDays": 17.1,
    "seconds": 29,
    "afterHook": 1.176
   },
   {
    "title": "This Candle Relights Without Touching the Wick 🕯️🔥 #candle #candlescience",
    "url": "https://www.youtube.com/shorts/mMVNsVUWyD8",
-   "views": 1395,
+   "views": 1400,
    "vsNormal": 1.3,
    "hit": false,
-   "viewsPerDay": 343.4,
+   "viewsPerDay": 225.8,
    "likes": 19,
-   "watchedPercent": 51.68000000000001,
+   "watchedPercent": 52.14,
    "subscribersGained": 0,
-   "ageDays": 4.1,
+   "ageDays": 6.2,
    "seconds": 29,
-   "afterHook": 1.046
+   "afterHook": 1.051
+  },
+  {
+   "title": "Packed Rice Lifts the Whole Jar With One Fork #friction #riceexperiment",
+   "url": "https://www.youtube.com/shorts/XN6CVF063-8",
+   "views": 1297,
+   "vsNormal": 1.21,
+   "hit": false,
+   "viewsPerDay": 609.8,
+   "likes": 8,
+   "watchedPercent": 62.12,
+   "subscribersGained": 0,
+   "ageDays": 2.1,
+   "seconds": 24,
+   "afterHook": 1.083
   },
   {
    "title": "Water Bottle Vortex Makes Water Drain Faster #WaterBottleVortex #KitchenPhysics",
@@ -130,39 +148,39 @@
    "views": 1283,
    "vsNormal": 1.19,
    "hit": false,
-   "viewsPerDay": 66.1,
+   "viewsPerDay": 59.5,
    "likes": 13,
    "watchedPercent": 61.199999999999996,
    "subscribersGained": 1,
-   "ageDays": 19.4,
+   "ageDays": 21.6,
    "seconds": 30,
    "afterHook": 1.089
   },
   {
    "title": "Your Hand Warmer Is Secretly Rusting #handwarmer #rust",
    "url": "https://www.youtube.com/shorts/CWHdDlZlvXM",
-   "views": 1251,
-   "vsNormal": 1.16,
+   "views": 1254,
+   "vsNormal": 1.17,
    "hit": false,
-   "viewsPerDay": 174.9,
+   "viewsPerDay": 135.0,
    "likes": 20,
    "watchedPercent": 66.91,
    "subscribersGained": 0,
-   "ageDays": 7.2,
+   "ageDays": 9.3,
    "seconds": 32,
    "afterHook": 1.189
   },
   {
    "title": "Your Fuel Gauge Has a Hidden Arrow #fuelgauge #cartips",
    "url": "https://www.youtube.com/shorts/999kIXmNsdw",
-   "views": 1231,
+   "views": 1234,
    "vsNormal": 1.15,
    "hit": false,
-   "viewsPerDay": 167.2,
+   "viewsPerDay": 129.9,
    "likes": 9,
    "watchedPercent": 56.53,
    "subscribersGained": 1,
-   "ageDays": 7.4,
+   "ageDays": 9.5,
    "seconds": 29,
    "afterHook": 1.063
   },
@@ -172,11 +190,11 @@
    "views": 1163,
    "vsNormal": 1.08,
    "hit": false,
-   "viewsPerDay": 93.8,
+   "viewsPerDay": 80.0,
    "likes": 21,
    "watchedPercent": 52.739999999999995,
    "subscribersGained": 3,
-   "ageDays": 12.4,
+   "ageDays": 14.5,
    "seconds": 29,
    "afterHook": 1.069
   },
@@ -186,11 +204,11 @@
    "views": 1106,
    "vsNormal": 1.03,
    "hit": false,
-   "viewsPerDay": 95.7,
+   "viewsPerDay": 80.8,
    "likes": 16,
    "watchedPercent": 66.65,
    "subscribersGained": 0,
-   "ageDays": 11.6,
+   "ageDays": 13.7,
    "seconds": 33,
    "afterHook": 1.246
   },
@@ -200,25 +218,25 @@
    "views": 1098,
    "vsNormal": 1.02,
    "hit": false,
-   "viewsPerDay": 57.3,
+   "viewsPerDay": 51.5,
    "likes": 13,
    "watchedPercent": 44.55,
    "subscribersGained": 0,
-   "ageDays": 19.2,
+   "ageDays": 21.3,
    "seconds": 31,
    "afterHook": 1.045
   },
   {
    "title": "Lift ice with ONLY a string and salt 🧂🧊 #science #iceexperiment #kitchenscience",
    "url": "https://www.youtube.com/shorts/9iOGQqgKa1Q",
-   "views": 1084,
+   "views": 1085,
    "vsNormal": 1.01,
    "hit": false,
-   "viewsPerDay": 352.7,
+   "viewsPerDay": 208.2,
    "likes": 6,
    "watchedPercent": 64.74,
    "subscribersGained": 1,
-   "ageDays": 3.1,
+   "ageDays": 5.2,
    "seconds": 29,
    "afterHook": 1.098
   },
@@ -228,11 +246,11 @@
    "views": 1066,
    "vsNormal": 0.99,
    "hit": false,
-   "viewsPerDay": 126.9,
+   "viewsPerDay": 101.1,
    "likes": 18,
    "watchedPercent": 66.37,
    "subscribersGained": 0,
-   "ageDays": 8.4,
+   "ageDays": 10.5,
    "seconds": 27,
    "afterHook": 1.111
   },
@@ -242,53 +260,53 @@
    "views": 1060,
    "vsNormal": 0.99,
    "hit": false,
-   "viewsPerDay": 51.9,
+   "viewsPerDay": 47.0,
    "likes": 18,
    "watchedPercent": 52.33,
    "subscribersGained": 0,
-   "ageDays": 20.4,
+   "ageDays": 22.6,
    "seconds": 31,
    "afterHook": 1.036
   },
   {
    "title": "When you finally notice the hole under your padlock 😳🔒 #padlock #locks",
    "url": "https://www.youtube.com/shorts/U5WDh2cP4j8",
-   "views": 1048,
-   "vsNormal": 0.97,
+   "views": 1052,
+   "vsNormal": 0.98,
    "hit": false,
-   "viewsPerDay": 505.4,
+   "viewsPerDay": 249.8,
    "likes": 18,
-   "watchedPercent": 59.260000000000005,
+   "watchedPercent": 59.72,
    "subscribersGained": 0,
-   "ageDays": 2.1,
+   "ageDays": 4.2,
    "seconds": 32,
-   "afterHook": 1.073
+   "afterHook": 1.071
   },
   {
    "title": "Wrapping Paper Only Tears Straight One Way #papergrain #wrappingpaper",
    "url": "https://www.youtube.com/shorts/WhERK5fB8nE",
-   "views": 1034,
+   "views": 1035,
    "vsNormal": 0.96,
    "hit": false,
-   "viewsPerDay": 303.9,
+   "viewsPerDay": 186.8,
    "likes": 7,
-   "watchedPercent": 45.22,
+   "watchedPercent": 45.25,
    "subscribersGained": 1,
-   "ageDays": 3.4,
+   "ageDays": 5.5,
    "seconds": 29,
-   "afterHook": 1.116
+   "afterHook": 1.115
   },
   {
    "title": "Starship Landed in Midair. How? #Starship #StarshipFlight15",
    "url": "https://www.youtube.com/shorts/MPtJ7mqWZ48",
    "views": 1027,
-   "vsNormal": 0.96,
+   "vsNormal": 0.95,
    "hit": false,
-   "viewsPerDay": 56.3,
+   "viewsPerDay": 50.4,
    "likes": 15,
    "watchedPercent": 56.67,
    "subscribersGained": 1,
-   "ageDays": 18.2,
+   "ageDays": 20.4,
    "seconds": 34,
    "afterHook": 1.081
   },
@@ -298,11 +316,11 @@
    "views": 1012,
    "vsNormal": 0.94,
    "hit": false,
-   "viewsPerDay": 87.6,
+   "viewsPerDay": 73.9,
    "likes": 8,
    "watchedPercent": 45.3,
    "subscribersGained": 0,
-   "ageDays": 11.6,
+   "ageDays": 13.7,
    "seconds": 33,
    "afterHook": 1.067
   },
@@ -312,27 +330,13 @@
    "views": 1003,
    "vsNormal": 0.93,
    "hit": false,
-   "viewsPerDay": 53.8,
+   "viewsPerDay": 48.2,
    "likes": 8,
    "watchedPercent": 54.1,
    "subscribersGained": 0,
-   "ageDays": 18.7,
+   "ageDays": 20.8,
    "seconds": 29,
    "afterHook": 1.093
-  },
-  {
-   "title": "Microwave Water Can Stay Still Above 100°C #Superheating #MicrowaveSafety",
-   "url": "https://www.youtube.com/shorts/aoF4eyen_3E",
-   "views": 599,
-   "vsNormal": 0.56,
-   "hit": false,
-   "viewsPerDay": 28.5,
-   "likes": 6,
-   "watchedPercent": 47.84,
-   "subscribersGained": 0,
-   "ageDays": 21.1,
-   "seconds": 31,
-   "afterHook": 1.045
   },
   {
    "title": "Why Two Utensils Balance on One Toothpick #ToothpickBalance #CenterOfMass",
@@ -340,11 +344,11 @@
    "views": 484,
    "vsNormal": 0.45,
    "hit": false,
-   "viewsPerDay": 26.3,
+   "viewsPerDay": 23.6,
    "likes": 4,
    "watchedPercent": 35.12,
    "subscribersGained": 0,
-   "ageDays": 18.4,
+   "ageDays": 20.6,
    "seconds": 34,
    "afterHook": 1.029
   },
@@ -354,48 +358,48 @@
    "views": 444,
    "vsNormal": 0.41,
    "hit": false,
-   "viewsPerDay": 21.1,
+   "viewsPerDay": 19.2,
    "likes": 6,
    "watchedPercent": 115.56,
    "subscribersGained": 0,
-   "ageDays": 21.0,
+   "ageDays": 23.2,
    "seconds": 31,
    "afterHook": 2.253
   },
   {
    "title": "Broth Can Beats Solid Can Downhill #physics #kitchenphysics",
    "url": "https://www.youtube.com/shorts/R5j7IQKGa-Q",
-   "views": 387,
+   "views": 389,
    "vsNormal": 0.36,
    "hit": false,
-   "viewsPerDay": 28.4,
+   "viewsPerDay": 24.7,
    "likes": 8,
    "watchedPercent": 66.78,
    "subscribersGained": 0,
-   "ageDays": 13.6,
+   "ageDays": 15.8,
    "seconds": 31,
    "afterHook": 1.154
   }
  ],
  "plan": {
-  "normal": 1075,
-  "hitBar": 3225,
-  "stage": "switch",
-  "films": 21,
-  "grown": 20,
+  "normal": 1076,
+  "hitBar": 3226,
+  "stage": "test",
+  "films": 1,
+  "grown": 0,
   "hits": 0,
   "hit": null,
   "sinceHit": null,
-  "directive": "20 films in this format and none reached 3225 views (3x the normal of 1075). Posting more of the same will not break through: CHANGE THE IDEA. Choose a different format from what gets views on Shorts, and give it a fair test of about 10 films."
+  "directive": "This format has 1 films so far and no hit yet. Keep it consistent: do not judge it before about 10 films. A hit is 3226+ views (3x the normal)."
  },
  "format": {
   "name": "The Hidden Reason Behind a Default",
-  "recipe": "Show something everyone accepts as normal (a colour, a shape, a layout, a number), reveal the strange real reason it is that way, and end with one place or thing where it is different.",
-  "firstFrame": "A close, real photo of the familiar object with the odd detail circled and a 3–5 word caption naming the surprise (e.g. a Japanese 'go' light, visibly blue, captioned 'This is their GREEN').",
-  "why": "The channel's only film outside the side-by-side format, Japan's blue-green light, is its best: 1.63x, 56 likes, 3 comments. Twenty side-by-side demos stayed between 0.36x and 1.44x. 'Default' framing also dominates the most-viewed Shorts listed (3.2M, 3.1M and 2.1M views), though those are memes,…",
+  "recipe": "Pick something everyone treats as normal and can picture instantly (a colour, a shape, a layout, a number). State the odd fact in the first line as a flat claim. Reveal that the real reason is a human one (a word, an old rule, a historical accident, a country's choice), not just physics. End with one real place or object where it is different, and make the closing image echo the opening so people…",
+  "firstFrame": "A close, real photo of the familiar object, filling the centre of the frame, with the odd detail circled. Optionally put the expected version next to it so the difference is obvious without sound. Add a 3–5 word caption naming the surprise (e.g. Japan's 'go' light, visibly blue, captioned 'This is…",
+  "why": "The channel's best film, Japan's blue-green light, is the only one built this way: 1.63x, 56 likes, 3 comments and 70.65% watched. Twenty side-by-side demos stayed between 0.36x and 1.44x. Note: the trending 'default' Shorts (3.2M, 3.1M, 2.1M views) are memes and gaming clips that only share the wo…",
   "since": 1797113822,
   "previous": ""
  },
  "by": "Claude",
- "checkedAt": 1797113822
+ "checkedAt": 1797298528
 }
