@@ -671,38 +671,6 @@
   "createdAt": 1795035180
  },
  {
-  "id": "345c322990ab",
-  "topic": "Half of Japan Runs on Different Electricity",
-  "angle": "Japan's power is split in two: 50 Hz in the east, 60 Hz in the west, because two cities bought generators from different countries in the 1890s.",
-  "brief": "First frame: a real close photo of a Japanese appliance label with '50Hz / 60Hz' circled, next to a small photo map of Japan split into two colours, with the caption 'Japan has two electricities'. Open with: 'Half of Japan runs on different electricity.' By the middle, show that Tokyo bought German AEG generators in 1895 (50 Hz) and Osaka bought American General Electric ones two years later (60 Hz), and that joining the two was dismissed as too costly in 1939 and 1945. End on a real photo of the Fuji River, where the two grids meet, and finish on the same circled label.",
-  "reason": "A country-choice reason with real people and real dates, the type of story this channel's Japan film did best with, and still true in every Japanese home today.",
-  "score": 84,
-  "evidence": [
-   {
-    "title": "Japan Times: Japan's incompatible power grids",
-    "url": "https://japantimes.co.jp/news/2011/07/19/reference/japans-incompatible-power-grids"
-   },
-   {
-    "title": "IEEE Spectrum: Why Japan's fragmented grid can't cope",
-    "url": "https://spectrum.ieee.org/why-japans-fragmented-grid-cant-cope"
-   },
-   {
-    "title": "Massimo (Rainmaker1973) on X: Japan runs on two frequencies",
-    "url": "https://x.com/Rainmaker1973/status/2111726039034712138"
-   }
-  ],
-  "signal": "Several YouTube Shorts and a Rainmaker1973 X post already cover this split",
-  "hashtags": [
-   "#japan",
-   "#didyouknow",
-   "#history",
-   "#electricity"
-  ],
-  "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
- },
- {
   "id": "fd9b9181fd94",
   "topic": "The New Year's Ball Was Built for Ships",
   "angle": "The ball that drops on New Year's Eve copies a 'time ball' that ships used to set their clocks.",
@@ -727,8 +695,8 @@
    "#didyouknow"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "c485aed85332",
@@ -759,8 +727,8 @@
    "#didyouknow"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "5280b975082b",
@@ -791,8 +759,8 @@
    "#culture"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "6868e300d2c5",
@@ -823,8 +791,8 @@
    "#design"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "f423cd82b708",
@@ -855,8 +823,8 @@
    "#didyouknow"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "f0b8ca320a63",
@@ -883,8 +851,8 @@
    "#design"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "dcbcbbcef31e",
@@ -911,8 +879,8 @@
    "#usa"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "d72effecce96",
@@ -939,8 +907,8 @@
    "#didyouknow"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  },
  {
   "id": "c6c1b1b91214",
@@ -967,7 +935,7 @@
    "#design"
   ],
   "source": "claude",
-  "createdAt": 1798235306,
-  "lane": "ttawot5"
+  "lane": "ttawot5",
+  "createdAt": 1798235306
  }
 ]
