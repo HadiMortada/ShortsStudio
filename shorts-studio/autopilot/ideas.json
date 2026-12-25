@@ -669,5 +669,305 @@
   "source": "claude",
   "lane": "t5gm1mx",
   "createdAt": 1795035180
+ },
+ {
+  "id": "345c322990ab",
+  "topic": "Half of Japan Runs on Different Electricity",
+  "angle": "Japan's power is split in two: 50 Hz in the east, 60 Hz in the west, because two cities bought generators from different countries in the 1890s.",
+  "brief": "First frame: a real close photo of a Japanese appliance label with '50Hz / 60Hz' circled, next to a small photo map of Japan split into two colours, with the caption 'Japan has two electricities'. Open with: 'Half of Japan runs on different electricity.' By the middle, show that Tokyo bought German AEG generators in 1895 (50 Hz) and Osaka bought American General Electric ones two years later (60 Hz), and that joining the two was dismissed as too costly in 1939 and 1945. End on a real photo of the Fuji River, where the two grids meet, and finish on the same circled label.",
+  "reason": "A country-choice reason with real people and real dates, the type of story this channel's Japan film did best with, and still true in every Japanese home today.",
+  "score": 84,
+  "evidence": [
+   {
+    "title": "Japan Times: Japan's incompatible power grids",
+    "url": "https://japantimes.co.jp/news/2011/07/19/reference/japans-incompatible-power-grids"
+   },
+   {
+    "title": "IEEE Spectrum: Why Japan's fragmented grid can't cope",
+    "url": "https://spectrum.ieee.org/why-japans-fragmented-grid-cant-cope"
+   },
+   {
+    "title": "Massimo (Rainmaker1973) on X: Japan runs on two frequencies",
+    "url": "https://x.com/Rainmaker1973/status/2111726039034712138"
+   }
+  ],
+  "signal": "Several YouTube Shorts and a Rainmaker1973 X post already cover this split",
+  "hashtags": [
+   "#japan",
+   "#didyouknow",
+   "#history",
+   "#electricity"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "fd9b9181fd94",
+  "topic": "The New Year's Ball Was Built for Ships",
+  "angle": "The ball that drops on New Year's Eve copies a 'time ball' that ships used to set their clocks.",
+  "brief": "First frame: a real photo of the red time ball on its mast on top of the Royal Observatory, Greenwich, circled, next to the Times Square ball, with the caption 'This ball was for ships'. Open with: 'The New Year's Eve ball started as a clock for ships.' By the middle, explain that from 1833 Greenwich dropped the ball at exactly 1 p.m. so ship captains on the Thames could set their chronometers, and that Times Square's 1907 ball drop was partly inspired by it. End on a real photo of the Greenwich ball, which still drops every day, so the last frame matches the first.",
+  "reason": "Perfect timing six days before New Year's Eve, and the reason is a forgotten human habit rather than physics.",
+  "score": 81,
+  "evidence": [
+   {
+    "title": "Times Square: History of New Year's Eve & the Times Square Ball",
+    "url": "https://timessquarenyc.org/nye/nye-history-times-square-ball"
+   },
+   {
+    "title": "Worn & Wound: The horological origins of the New Year's ball drop",
+    "url": "https://wornandwound.com/time-balls-horological-origins-new-years-ball-drop/"
+   }
+  ],
+  "signal": "Seasonal: Times Square ball drop on Dec 31",
+  "hashtags": [
+   "#newyearseve",
+   "#timessquare",
+   "#history",
+   "#didyouknow"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "c485aed85332",
+  "topic": "Britain's Red Post Boxes Used to Be Green",
+  "angle": "UK post boxes were green until 1874, when people kept failing to find them.",
+  "brief": "First frame: a real photo of a Victorian green pillar box beside a modern red one, with the green one circled and the caption 'Post boxes used to be green'. Open with: 'Britain's post boxes used to be green.' By the middle, explain that green blended into hedges, people complained they could not find the boxes, and in 1874 London started painting them red. End on a real photo of an Irish post box, repainted green after independence in 1922, so the closing image echoes the green opening.",
+  "reason": "Mailbox colours are one of this channel's proven view-getting topics, and this one has a twist: the 'classic' colour was a fix for a complaint.",
+  "score": 79,
+  "evidence": [
+   {
+    "title": "Wikipedia: Pillar box",
+    "url": "https://en.wikipedia.org/wiki/Pillar_box"
+   },
+   {
+    "title": "The Postal Museum: The history of letter boxes",
+    "url": "https://www.postalmuseum.org/?p=24940"
+   },
+   {
+    "title": "Irish Times: Design Moment: Green post box, c1922",
+    "url": "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/design-moment-green-post-box-c1922-1.3004436"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#history",
+   "#uk",
+   "#ireland",
+   "#didyouknow"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "5280b975082b",
+  "topic": "The Elevator With No Floor 4",
+  "angle": "Many buildings in Hong Kong have no 4th floor because 'four' sounds like 'death'.",
+  "brief": "First frame: a real close photo of a lift button panel that goes 3, 5, 6, with the gap circled and the caption 'This lift skips 4'. Open with: 'This building has no fourth floor.' By the middle, explain that in Chinese, and in Japanese and Korean too, the word for 'four' sounds like the word for 'death', so builders leave it out, and some Hong Kong towers skip every floor in the 40s. End on a real photo of a Western lift panel that skips 13 instead, then go back to the first panel.",
+  "reason": "A language reason, the type that got this channel its most likes, shown in one still photo of a lift panel.",
+  "score": 77,
+  "evidence": [
+   {
+    "title": "Wikipedia: Tetraphobia",
+    "url": "https://en.wikipedia.org/wiki/Tetraphobia"
+   },
+   {
+    "title": "Language Log: Number taboos in a Chinese elevator",
+    "url": "https://languagelog.ldc.upenn.edu/nll/?p=67110"
+   },
+   {
+    "title": "Zolima CityMag: Why is four so unlucky in Hong Kong?",
+    "url": "https://zolimacitymag.com/hong-kong-numerology-why-is-four-so-unlucky/"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#hongkong",
+   "#language",
+   "#didyouknow",
+   "#culture"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "6868e300d2c5",
+  "topic": "Stop Signs Are Octagons So You Know Them From Behind",
+  "angle": "The stop sign has 8 sides so drivers can recognise it even from the back, but Japan's is a triangle.",
+  "brief": "First frame: a real photo of the plain grey back of a stop sign, its octagon outline circled, with the caption 'You know this from behind'. Open with: 'You can read a stop sign from behind.' By the middle, explain that the unique eight-sided shape tells drivers facing the back that the other road has to stop, and that the 1968 Vienna Convention made the red octagon the world standard. End on a real photo of Japan's red upside-down triangle '止まれ' sign, adopted in 1963, before that convention, then return to the octagon.",
+  "reason": "Everyone knows the shape, nobody knows why, and the Japan ending fits what this channel's audience already responds to.",
+  "score": 75,
+  "evidence": [
+   {
+    "title": "Wikipedia: Stop sign",
+    "url": "https://en.wikipedia.org/wiki/Stop_sign"
+   },
+   {
+    "title": "Wikipedia: Road signs in Japan",
+    "url": "https://en.wikipedia.org/wiki/Road_signs_in_Japan"
+   },
+   {
+    "title": "Mental Floss: Why do stop signs have eight sides?",
+    "url": "https://www.mentalfloss.com/transportation/roads/why-do-stop-signs-have-eight-sides"
+   }
+  ],
+  "signal": "Japan's triangle stop sign appears in TikTok 'signs you need to know' videos for tourists",
+  "hashtags": [
+   "#japan",
+   "#roadsigns",
+   "#didyouknow",
+   "#design"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "f423cd82b708",
+  "topic": "The Traffic Light With Green on Top",
+  "angle": "One US traffic light hangs upside down because Irish residents would not put red over green.",
+  "brief": "First frame: a real photo of the Tipperary Hill light in Syracuse with its top green lamp circled, next to a normal red-on-top light, with the caption 'Green is on top here'. Open with: 'This traffic light is upside down on purpose.' By the middle, tell the local history: residents of the Irish neighbourhood saw red above green as Britain over Ireland and kept breaking the lights with stones until the city gave in during the 1920s. The city's traffic code now requires green on top. End on a real photo of the nearby statue of the stone throwers, and finish on the same light.",
+  "reason": "The first frame shows the oddity instantly, and the reason is purely about people and history.",
+  "score": 73,
+  "evidence": [
+   {
+    "title": "Atlas Obscura: Upside-Down Traffic Signal, Syracuse",
+    "url": "https://atlasobscura.com/places/upside-down-traffic-signal"
+   },
+   {
+    "title": "Wikipedia: Tipperary Hill",
+    "url": "https://en.wikipedia.org/wiki/Tipperary_Hill"
+   },
+   {
+    "title": "Jalopnik: America's only upside-down traffic light",
+    "url": "https://jalopnik.com/2060232/tipperary-hill-traffic-light-upside-down/"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#trafficlight",
+   "#history",
+   "#irish",
+   "#didyouknow"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "f0b8ca320a63",
+  "topic": "Pencils Are Yellow Because of China",
+  "angle": "Pencils turned yellow because a pencil maker used the colour to signal top-quality graphite from the East.",
+  "brief": "First frame: a real close photo of a yellow pencil next to a bare wood one, the yellow paint circled, with the caption 'Yellow meant luxury'. Open with: 'Pencils are yellow because of a marketing trick.' By the middle, explain that in the late 1880s the Koh-I-Noor company painted its premium pencils yellow, a colour linked with royalty in China, where the best graphite was said to come from, and rivals copied it. End on a real photo of Britain's red-and-black striped pencils, then cut back to the yellow one.",
+  "reason": "A default almost everyone has held, with a story about branding and history behind it.",
+  "score": 69,
+  "evidence": [
+   {
+    "title": "Mental Floss: Why pencils are yellow",
+    "url": "https://www.mentalfloss.com/history/why-pencils-are-yellow"
+   },
+   {
+    "title": "Reader's Digest: Why are pencils yellow?",
+    "url": "https://www.rd.com/article/why-are-pencils-yellow/"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#pencil",
+   "#history",
+   "#didyouknow",
+   "#design"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "dcbcbbcef31e",
+  "topic": "School Bus Yellow Was Picked From 50 Paint Strips",
+  "angle": "America's school bus colour was chosen at one 1939 meeting, from 50 strips of paint hung on a wall.",
+  "brief": "First frame: a real close photo of a yellow school bus with its paint circled and the caption 'This yellow was voted on'. Open with: 'School bus yellow was chosen at one meeting.' By the middle, explain that in 1939 Frank Cyr hung 50 shades from lemon to orange-red at a Columbia University conference, and the group picked the one where black lettering is easiest to read at dawn and dusk. It is still not required by federal law. End on a real photo of a UK school coach that looks like an ordinary coach with a 'School Bus' sign, then return to the yellow bus.",
+  "reason": "An everyday default with a specific, well-documented human decision behind it.",
+  "score": 65,
+  "evidence": [
+   {
+    "title": "Smithsonian: How school buses became yellow",
+    "url": "https://www.smithsonianmag.com/history/history-how-school-buses-became-yellow-180973041/"
+   },
+   {
+    "title": "Wikipedia: Frank W. Cyr",
+    "url": "https://en.wikipedia.org/wiki/Frank_W._Cyr"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#schoolbus",
+   "#history",
+   "#didyouknow",
+   "#usa"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "d72effecce96",
+  "topic": "Golf Has 18 Holes by Accident",
+  "angle": "Golf has 18 holes because one Scottish club merged some short holes in 1764.",
+  "brief": "First frame: a real photo of a golf scorecard with '18' circled and the caption '18 holes was an accident'. Open with: 'Golf has 18 holes by accident.' By the middle, explain that in 1764 the golfers at St Andrews decided some holes were too short and merged them, cutting the round from 22 to 18, and other courses slowly copied the Old Course. End on a real photo of one of St Andrews' shared double greens with two flags on a single green, then go back to the scorecard.",
+  "reason": "A number everyone accepts, and the reason is a small local decision that became a world standard.",
+  "score": 61,
+  "evidence": [
+   {
+    "title": "Golf Digest: Why does a golf course have 18 holes?",
+    "url": "https://www.golfdigest.com/story/did-you-know-why-does-a-golf-course-have-18-holes"
+   },
+   {
+    "title": "Wikipedia: Old Course at St Andrews",
+    "url": "https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#golf",
+   "#history",
+   "#standrews",
+   "#didyouknow"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
+ },
+ {
+  "id": "c6c1b1b91214",
+  "topic": "Fold A4 in Half and It Keeps Its Shape",
+  "angle": "Each half of an A4 sheet has exactly the same shape as the whole sheet, and US Letter paper doesn't.",
+  "brief": "First frame: a real photo of an A4 sheet folded in half, with an outline of the full sheet laid over the half so they match, the matching corners circled, and the caption 'The half is the same shape'. Open with: 'Fold A4 in half and you get a smaller A4.' By the middle, explain that a German scientist suggested this ratio in a 1786 letter and Germany made it the DIN 476 standard in 1922, which became the A sizes most of the world uses. End on a real photo of a folded US Letter sheet whose half doesn't match, then return to the A4 fold.",
+  "reason": "A paper size people handle every day, shown with a single fold that anyone can check at home.",
+  "score": 57,
+  "evidence": [
+   {
+    "title": "Markus Kuhn: International standard paper sizes",
+    "url": "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html"
+   },
+   {
+    "title": "Wikipedia: ISO A4",
+    "url": "https://www.wikiwand.com/en/articles/ISO_A4"
+   }
+  ],
+  "signal": "",
+  "hashtags": [
+   "#paper",
+   "#a4",
+   "#didyouknow",
+   "#design"
+  ],
+  "source": "claude",
+  "createdAt": 1798235306,
+  "lane": "ttawot5"
  }
 ]
