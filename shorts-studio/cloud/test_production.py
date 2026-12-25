@@ -215,8 +215,7 @@ class SyncTests(unittest.TestCase):
             async def voice(text, selected, path):
                 spoken.append(text)
                 path.write_bytes(text.encode())
-            lengths = {'Earth turns.': 1.5, 'Day becomes night.': 2.0, 'Then day again.': 1.25,
-                       'Subscribe for a new one every day!': 1.9}
+            lengths = {'Earth turns.': 1.5, 'Day becomes night.': 2.0, 'Then day again.': 1.25}
             def probe(path):
                 return lengths[path.read_text()]
             def join(parts, gap, output):
@@ -231,23 +230,19 @@ class SyncTests(unittest.TestCase):
             await manager.task
             self.assertEqual(manager.status(job['id'])['state'], 'ready')
             # One continuous take first; this voice gives no word timings, so each beat is recorded
-            # and measured instead. Then the narrator's subscribe line, after the closing pause.
+            # and measured instead. Nothing is spoken after the story's last line.
             self.assertEqual(spoken, ['Earth turns. Day becomes night. Then day again.',
-                                      'Earth turns.', 'Day becomes night.', 'Then day again.',
-                                      'Subscribe for a new one every day!'])
-            self.assertEqual(joined, [(3, 0.25), (2, 0.8)])
-            self.assertEqual(seen['film']['ctaSpan'], [6.05, 7.95])
-            self.assertEqual(seen['film']['endCardSeconds'], 2.5)
-            self.assertEqual(render_config(seen['film'], 8.55)['endCard'], 2.5)
+                                      'Earth turns.', 'Day becomes night.', 'Then day again.'])
+            self.assertEqual(joined, [(3, 0.25)])
+            self.assertEqual(render_config(seen['film'], 8.25)['endCard'], 2.2)
             self.assertEqual(seen['cues'], [
                 {'start': 0.0, 'end': 1.5, 'text': 'Earth turns.'},
                 {'start': 1.75, 'end': 3.75, 'text': 'Day becomes night.'},
                 {'start': 4.0, 'end': 5.25, 'text': 'Then day again.'}])
             # The film ends just after the last word and the Like & Subscribe card, not at the requested 30 seconds.
-            self.assertEqual(seen['seconds'], 8.55)
+            self.assertEqual(seen['seconds'], 8.25)
             self.assertEqual(seen['audio'], b'joined')
-            self.assertEqual(manager.status(job['id'])['seconds'], 8.55)
-            self.assertFalse((manager.root / job['id'] / 'cta.mp3').exists())
+            self.assertEqual(manager.status(job['id'])['seconds'], 8.25)
             self.assertFalse(list((manager.root / job['id']).glob('beat-*.mp3')))
         with tempfile.TemporaryDirectory() as root:
             asyncio.run(scenario(root))
@@ -275,7 +270,7 @@ class SyncTests(unittest.TestCase):
             await manager.task
             self.assertEqual(manager.status(job['id'])['state'], 'ready')
             self.assertEqual(spoken[0], "Why does ice float? It's lighter than water. So it stays on top!")
-            self.assertEqual(len(spoken), 2)  # the one take, then the subscribe line
+            self.assertEqual(len(spoken), 1)  # the one take, and nothing after it
             self.assertEqual([(c['start'], c['end']) for c in seen['cues']], [(0.0, 1.1), (1.6, 2.9), (3.4, 4.4)])
             self.assertEqual(seen['words'][4]['text'], "It's")
         with tempfile.TemporaryDirectory() as root:
@@ -301,6 +296,10 @@ class SyncTests(unittest.TestCase):
         self.assertIn('Never end mid-explanation', prompt)
         self.assertIn('real person talking to one friend', prompt)
         self.assertNotIn('connects back to the opening so the loop', prompt)
+        self.assertIn('But there was a problem.', prompt)
+        self.assertIn('the last sentence is a statement', prompt)
+        self.assertIn('worded so the answer is yes or no', prompt)
+        self.assertNotIn('occasional rhetorical question', prompt)
 
     def test_prompt_asks_for_cue_driven_scenes(self):
         prompt = author_prompt('Tides', 30)
@@ -450,9 +449,8 @@ class VoiceFallbackTests(unittest.TestCase):
         state, used, seen = run({'en-US-GuyNeural'})
         self.assertEqual(state['state'], 'ready')
         # The whole film is recorded again with the backup voice, never a mix of voices.
-        # ...and the subscribe line is said by that same backup voice.
         # (This voice gives no word timings: one take is tried, then each beat is recorded.)
-        self.assertEqual(used, [('online', 'en-US-AndrewMultilingualNeural')] + [('online', 'en-US-GuyNeural')] * 4)
+        self.assertEqual(used, [('online', 'en-US-AndrewMultilingualNeural')] + [('online', 'en-US-GuyNeural')] * 3)
         self.assertNotIn('voiceNote', seen)
 
         state, used, seen = run(set())
@@ -512,47 +510,156 @@ class EndCardTests(unittest.TestCase):
             self.assertEqual(asyncio.run(scenario(root, {})), {'seconds': 8.0, 'endCard': True})
 
 
-class SubscribeTests(unittest.TestCase):
-    def test_spoken_line_comes_from_the_writer_or_a_language_default(self):
-        from production import cta_line
-        self.assertEqual(cta_line({'cta': '  Subscribe for a physics secret  every day! ', 'language': 'en'}),
-                         'Subscribe for a physics secret every day!')
-        self.assertEqual(cta_line({'cta': 'word ' * 20, 'language': 'ar-LB'}), 'اشترك ليصلك كل يوم شيء جديد!')
-        self.assertEqual(cta_line({'language': 'en-US'}), 'Subscribe for a new one every day!')
-        self.assertEqual(cta_line({'language': 'de'}), '')
-        self.assertEqual(parse_design(json.dumps({**design(), 'cta': 'Subscribe!'}))['cta'], 'Subscribe!')
-        self.assertEqual(cta_line({'cta': 'Like and subscribe! Like and subscribe!', 'language': 'en'}),
-                         'Subscribe for a new one every day!')
-        self.assertEqual(cta_line({'cta': 'Abonnez-vous !', 'narration': 'À bientôt. Abonnez-vous.', 'language': 'fr'}),
-                         '')
+class StorytellingTests(unittest.TestCase):
+    BEATS = ["Japan's green light is actually blue.", 'Is it a mistake? No. One old word covered both colors.',
+             'But the rules said green. So Japan chose the bluest green allowed.', 'One word changed the streets.']
 
-    def test_existing_spoken_request_does_not_get_appended_again(self):
-        async def scenario(root, language, narration):
-            spoken, rendered = [], {}
+    def test_a_film_never_stops_on_a_question_or_a_comment_request(self):
+        from production import end_on_statement
+        self.assertEqual(end_on_statement(['Water drains out.', 'So that hole is a drain. Does yours have one? Tell me in the comments.']),
+                         ['Water drains out.', 'So that hole is a drain.'])
+        self.assertEqual(end_on_statement(['هكذا يطفو الجليد. هل كنت تعرف؟']), ['هكذا يطفو الجليد.'])
+        # A scene keeps its words even when they are only a question; other scenes are never touched.
+        self.assertEqual(end_on_statement(['Why? Look.', 'What else floats?']), ['Why? Look.', 'What else floats?'])
+        film = parse_design(json.dumps({**design(), 'beats': ['Ice floats.', "It's lighter. Did you know?"]}))
+        self.assertEqual((film['beats'][-1], film['narration']), ("It's lighter.", "Ice floats. It's lighter."))
 
+    def test_sentences_keep_names_and_trailing_off_together(self):
+        from production import sentences
+        self.assertEqual(sentences('Dr. Lee tried it. So they called it... ao. Done!'),
+                         ['Dr. Lee tried it.', 'So they called it... ao.', 'Done!'])
+        self.assertEqual(sentences('It is 3.5 meters wide.'), ['It is 3.5 meters wide.'])
+
+    def test_the_question_the_answer_and_the_ending_get_their_own_delivery(self):
+        from production import DELIVERY, plan_delivery
+        plan = plan_delivery(self.BEATS, 'So Japan chose the bluest green allowed')
+        self.assertEqual([k for k, _ in plan], ['tell', 'question', 'answer', 'tell', 'answer', 'close'])
+        self.assertEqual(' '.join(t for _, t in plan), ' '.join(self.BEATS))
+        self.assertEqual(plan_delivery(['One line.']), [('tell', 'One line.')])
+        self.assertLess(int(DELIVERY['close'][0][:-1]), int(DELIVERY['tell'][0][:-1]))
+        self.assertGreater(DELIVERY['answer'][2], DELIVERY['tell'][2])
+
+    @staticmethod
+    def narrator(calls, timed=True):
+        """A free voice that takes direction: 0.3 s a word, with 0.2 s of silence before and 0.8 s after."""
+        async def voice(text, selected, path, rate='-2%', pitch='+0Hz'):
+            calls.append((text, rate, pitch))
+            words = text.split()
+            path.write_bytes(str(1.0 + 0.3 * len(words)).encode())
+            if timed:
+                path.with_suffix('.words.json').write_text(json.dumps([
+                    {'text': w.strip('.?!'), 'start': 0.2 + 0.3 * i, 'end': 0.5 + 0.3 * i} for i, w in enumerate(words)]))
+        voice.directed = True
+        return voice
+
+    def film(self, voice, takes=None):
+        seen = {}
+
+        async def scenario(root):
             async def author(_):
-                return json.dumps({**design(), 'language': language, 'narration': narration, 'beats': [narration]})
-
-            async def voice(text, selected, path):
-                spoken.append(text)
-                path.write_bytes(b'voice')
+                return json.dumps({**design(), 'beats': self.BEATS, 'reveal': 'So Japan chose the bluest green allowed.'})
 
             def render(image, film, audio, seconds, output):
-                rendered.update(film)
+                seen.update(film, seconds=seconds)
                 output.write_bytes(b'video')
 
-            manager = ProductionManager(root, author, object(), synth=voice, render=render, probe=lambda _: 2)
-            job = manager.start('Earth', 15, 'auto')
+            def join_takes(parts, output):
+                if takes is not None:
+                    takes.extend(parts)
+                output.write_bytes(b'whole')
+            manager = ProductionManager(root, author, object(), synth=voice, render=render, sound=None, join_takes=join_takes,
+                                        probe=lambda p: float(p.read_text()), join=lambda parts, gap, out: out.write_bytes(b'j'))
+            job = manager.start('Japan', 30, 'auto', options={'endCard': False})
             await manager.task
-            self.assertEqual(manager.status(job['id'])['state'], 'ready')
-            self.assertTrue(rendered['endCard'])
-            self.assertNotIn('ctaSpan', rendered)
-            self.assertEqual(spoken, [narration])
+            self.assertEqual(manager.status(job['id'])['state'], 'ready', manager.status(job['id']).get('message'))
+            self.assertFalse(list((manager.root / job['id']).glob('take-*')))
+        with tempfile.TemporaryDirectory() as root:
+            asyncio.run(scenario(root))
+        return seen
 
-        for language, narration in [('en', 'Earth turns. Like & subscribe!'), ('ar', 'تدور الأرض. اِشتركوا في القناة!')]:
-            with self.subTest(language=language), tempfile.TemporaryDirectory() as root:
-                asyncio.run(scenario(root, language, narration))
+    def test_scenes_and_captions_follow_the_directed_reading(self):
+        from production import DELIVERY
+        calls, takes = [], []
+        seen = self.film(self.narrator(calls), takes)
+        self.assertEqual([c[1:] for c in calls],
+                         [DELIVERY[k][:2] for k in ('tell', 'question', 'answer', 'tell', 'answer', 'close')])
+        self.assertEqual([c['text'] for c in seen['cues']], self.BEATS)
+        self.assertEqual(len(seen['words']), sum(len(b.split()) for b in self.BEATS))
+        starts = [w['start'] for w in seen['words']]
+        self.assertEqual(starts, sorted(starts))
+        # The captions match the joined sound: every take's first word sits just after its pause.
+        clock = 0
+        for (text, *_), (_, start, end, pause) in zip(calls, takes):
+            clock += pause
+            word = next(w for w in seen['words'] if w['start'] >= clock - 0.001)
+            self.assertAlmostEqual(word['start'], clock + 0.05, places=2)
+            self.assertEqual(word['text'], text.split()[0].strip('.?!'))
+            clock += end - start
+        # The picture holds briefly after the last word, and nothing else is said.
+        self.assertAlmostEqual(seen['seconds'], seen['cues'][-1]['end'] + 0.8, places=2)
 
+    def test_without_word_timings_the_voice_reads_as_before(self):
+        calls = []
+        seen = self.film(self.narrator(calls, timed=False))
+        self.assertEqual([c['text'] for c in seen['cues']], self.BEATS)
+        self.assertIn((' '.join(self.BEATS), '-2%', '+0Hz'), calls)
+
+    def test_a_busy_voice_service_still_moves_to_the_next_voice(self):
+        from production import VoiceUnavailable
+        used = []
+        good = self.narrator([])
+
+        async def voice(text, selected, path, **how):
+            used.append(selected)
+            if selected == used[0]:
+                raise VoiceUnavailable('busy')
+            await good(text, selected, path, **how)
+        voice.directed = True
+        self.film(voice)
+        self.assertEqual(used.count(used[0]), 1)
+        self.assertEqual(len(set(used)), 2)
+
+    def test_the_free_voice_receives_the_speed_and_pitch(self):
+        import sys
+        import types
+        from production import neural_voice
+        seen = {}
+
+        class Communicate:
+            def __init__(self, text, voice, **how):
+                seen.update(how)
+
+            async def stream(self):
+                yield {'type': 'audio', 'data': b'x' * 2000}
+        with tempfile.TemporaryDirectory() as root, patch.dict(sys.modules, {'edge_tts': types.SimpleNamespace(Communicate=Communicate)}):
+            asyncio.run(neural_voice('Done.', 'en-US-GuyNeural', Path(root) / 'a.mp3', rate='-12%', pitch='-5Hz'))
+        self.assertEqual((seen['rate'], seen['pitch']), ('-12%', '-5Hz'))
+        self.assertTrue(neural_voice.directed)
+
+    @unittest.skipUnless(__import__('shutil').which('ffmpeg'), 'needs FFmpeg')
+    def test_takes_are_joined_with_exact_pauses(self):
+        import subprocess
+        from array import array
+        from production import join_takes, media_seconds
+        with tempfile.TemporaryDirectory() as root:
+            tone, out = Path(root) / 'tone.mp3', Path(root) / 'out.mp3'
+            # 0.5 s of silence, 1 s of sound, 0.8 s of silence: like a real recording.
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=frequency=300:duration=1:sample_rate=24000',
+                            '-af', 'adelay=500:all=1,apad=pad_dur=0.8', str(tone)], check=True)
+            join_takes([(tone, 0.5, 1.5, 0.0), (tone, 0.5, 1.5, 0.6)], out)
+            self.assertAlmostEqual(media_seconds(out), 2.6, delta=0.1)
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(out), '-f', 's16le', '-ac', '1', '-ar', '24000', '-'],
+                                 check=True, capture_output=True).stdout
+            pcm = array('h', raw)
+
+            def loud(a, b):
+                return max(abs(x) for x in pcm[int(a * 24000):int(b * 24000)])
+            self.assertGreater(loud(0.2, 0.8), 1000)
+            self.assertLess(loud(1.1, 1.5), 200)
+            self.assertGreater(loud(1.8, 2.4), 1000)
+
+
+class SubscribeTests(unittest.TestCase):
     def test_youtube_description_links_to_the_subscribe_confirmation(self):
         from unittest.mock import MagicMock
         from youtube import channel_id, subscribe_line

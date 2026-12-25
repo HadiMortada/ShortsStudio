@@ -244,9 +244,13 @@ the latest version of the editor.
   checked in English and Arabic. A film that breaks a rule is rewritten once, and if it still does,
   it is stopped and never saved or posted. Topic ideas that touch the list are dropped. Medicines
   are allowed; only recreational and illegal drugs are blocked.
-- **Every film ends with a Like & Subscribe card**: about 2 seconds after the last word, the Like
+- **The voice tells a story.** Scripts go hook, problem, turn, answer, then a short final statement; a
+  closing question or "tell me in the comments" is left out. The free voice reads the middle at normal
+  speed, lifts a question, pauses before the answer, and slows down for the last line (`DELIVERY` in
+  `cloud/production.py`). Nothing is spoken after the story ends.
+- **Films can end with a silent Like & Subscribe card**: about 2 seconds after the last word, the Like
   button fills and Subscribe turns to Subscribed with a ringing bell (in Arabic for Arabic films).
-  Turn it off in Settings → Like & Subscribe ending.
+  Turn it on or off in Settings → Like & Subscribe ending.
 - **Retries cost no Claude usage.** Autopilot tries a post time twice at most. When the first try
   got as far as Claude's finished film and then failed (voice, render), the second try reuses that
   film from the first run's files and only redoes the failed steps. Claude is not asked again.

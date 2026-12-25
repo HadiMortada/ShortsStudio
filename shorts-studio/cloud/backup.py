@@ -165,7 +165,9 @@ Return ONLY a JSON object:
   "language": BCP-47 code of the brief's language (e.g. "en", "ar"),
   "narration": the whole voice-over (all scenes' "say" lines joined), like a real person explaining to a
                friend: "you", contractions, short connected sentences. It must explain the idea completely:
-               hook, explanation step by step, the clear answer, a closing line. Never stop mid-explanation,
+               hook, the problem (what does not add up), explanation step by step, the clear answer, and a
+               short final statement of 10 words or fewer. At most one question, in the middle, answerable
+               with yes or no and answered at once. The last sentence is never a question. Never stop mid-explanation,
                about {int(word_limit(seconds, 'en') * 0.95)} words for English or {int(word_limit(seconds, 'ar') * 0.95)} for Arabic,
                never more than {word_limit(seconds, 'en')} / {word_limit(seconds, 'ar')}; the film is exactly as long as this,
   "palette": one of {list(PALETTES)},

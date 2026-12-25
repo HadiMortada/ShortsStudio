@@ -43,7 +43,7 @@ DELIVERABLES = ('video.mp4', 'video.png', 'design.json', 'sources.json', 'topic.
 
 
 DESIGN_FIELDS = ('title', 'direction', 'language', 'narration', 'source', 'description', 'sources', 'assets',
-                 'beats', 'youtube', 'cta')
+                 'beats', 'youtube', 'reveal')
 
 
 def saved_film(folder):
